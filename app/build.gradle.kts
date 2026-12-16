@@ -127,6 +127,18 @@ dependencies {
     testImplementation(libs.junit)
 }
 
+// Give the release APK a recognisable file name on the Releases page:
+// OfflinePora-<version>-release.apk (the debug build keeps the default name).
+androidComponents {
+    onVariants(selector().withBuildType("release")) { variant ->
+        val name = (project.findProperty("offlineporaVersionName") as String?)?.takeIf { it.isNotBlank() } ?: "0.1.0"
+        variant.outputs.forEach { output ->
+            val o = output as? com.android.build.api.variant.impl.VariantOutputImpl ?: return@forEach
+            o.outputFileName.set("OfflinePora-$name-release.apk")
+        }
+    }
+}
+
 // A failing unit test must say which assertion failed and what it saw.
 tasks.withType(org.gradle.api.tasks.testing.Test::class.java).configureEach {
     testLogging {
