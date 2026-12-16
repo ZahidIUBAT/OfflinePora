@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQNZPCRB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>১.৪: পদার্থবিজ্ঞানের উদ্দেশ্য — ভৌত রাশি এবং তাদের পরিমাপ — নবম-দশম শ্রেণি পদার্থবিজ্ঞান, অধ্যায় ১</title>
+  <meta name="description" content="পদার্থবিজ্ঞানের উদ্দেশ্য: প্রকৃতির মৌলিক বল, ক্ষুদ্র পরমাণু থেকে বিশাল মহাবিশ্ব পর্যন্ত রহস্য উদ্ঘাটন — তিন ভাগে সাজানো উদ্দেশ্য সহজ বাংলায়।">
+  <meta property="og:title" content="১.৪: পদার্থবিজ্ঞানের উদ্দেশ্য — ভৌত রাশি এবং তাদের পরিমাপ — নবম-দশম শ্রেণি পদার্থবিজ্ঞান, অধ্যায় ১">
+  <meta property="og:description" content="পদার্থবিজ্ঞানের উদ্দেশ্য: প্রকৃতির মৌলিক বল, ক্ষুদ্র পরমাণু থেকে বিশাল মহাবিশ্ব পর্যন্ত রহস্য উদ্ঘাটন — তিন ভাগে সাজানো উদ্দেশ্য সহজ বাংলায়।">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="bn_BD">
+  <link rel="canonical" href="https://porashona.bd/book/class-9/physics/section-1/bhoutik-rashi-ebong-tader-porimap/lesson/podarthobigyaner-uddeshyo">
+  <meta property="og:site_name" content="পড়াশোনা">
+  <meta property="og:url" content="https://porashona.bd/book/class-9/physics/section-1/bhoutik-rashi-ebong-tader-porimap/lesson/podarthobigyaner-uddeshyo">
+  <meta property="og:image" content="https://porashona.bd/shared/og/class-9-physics-1.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="১.৪: পদার্থবিজ্ঞানের উদ্দেশ্য — ভৌত রাশি এবং তাদের পরিমাপ — নবম-দশম শ্রেণি পদার্থবিজ্ঞান, অধ্যায় ১">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#13233a">
+  <link rel="prev" href="/book/class-9/physics/section-1/bhoutik-rashi-ebong-tader-porimap/lesson/podarthobigyaner-kromobikash">
+  <link rel="next" href="/book/class-9/physics/section-1/bhoutik-rashi-ebong-tader-porimap/lesson/bhoutik-rashi-ebong-tader-porimap">
+  <link rel="icon" type="image/svg+xml" href="../../../../../../shared/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="../../../../../../shared/css/base.css">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+  <meta name="pb-points" content="force,zoom">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/shared/icons/pwa/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="পড়াশোনা">
+</head>
+<body data-lesson="podarthobigyaner-uddeshyo">
+  <a class="skip" href="#main">মূল পাঠে যাও</a>
+
+  <header class="topbar">
+    <nav class="crumbs" aria-label="অবস্থান">
+      <a href="../../../../../../#shelf">পড়াশোনা</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-9">শ্রেণি ৯–১০</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-9/physics">পদার্থবিজ্ঞান</a><span aria-hidden="true">›</span>
+      <a href="intro">অধ্যায় ১</a><span aria-hidden="true">›</span><span aria-current="page">১.৪: পদার্থবিজ্ঞানের উদ্দেশ্য</span>
+    </nav>
+    <div class="vbar" title="পাঠ যত এগোবে, ভার্নিয়ার স্কেল তত সরবে — পাঠটি দেখো">
+      <svg id="vbar-svg" viewBox="0 0 150 26" width="150" height="26" aria-hidden="true"></svg>
+      <span class="vread" id="vread">০.০০ cm</span><span class="badges" id="badges">যন্ত্র: ০</span>
+    </div>
+  </header>
+
+  <div class="chapter-strip wrap">
+    <p class="cs-chapter"><a href="intro">নবম-দশম শ্রেণি · পদার্থবিজ্ঞান · প্রথম অধ্যায়: ভৌত রাশি এবং তাদের পরিমাপ Physical Quantities And Their Measurement</a></p>
+    <p class="cs-count">৯ অংশের ৪ নম্বর</p>
+  </div>
+  <main id="main">
+
+    <section id="aims" class="block lesson-part" aria-labelledby="aims-title">
+      <div class="wrap">
+        <p class="part-tag">১.৪</p>
+        <h2 id="aims-title">পদার্থবিজ্ঞানের উদ্দেশ্য (Objectives of Physics)</h2>
+        <p>পদার্থবিজ্ঞান শক্তি এবং বলের উপস্থিতিতে সময়ের সাথে বস্তুর অবস্থান পরিবর্তন ব্যাখ্যা করে। ক্ষুদ্র পরমাণু থেকে বিশাল বিশ্বব্রহ্মাণ্ডের রহস্য উদ্ঘাটনই এর উদ্দেশ্য — বোঝার সুবিধার জন্য তিন ভাগে ভাগ করা যায়।</p>
+        <div class="grid2">
+          <div class="card u-K" id="force-card">
+            <span class="stamp">যন্ত্র পেলে</span>
+            <h3>১.৪.১ প্রকৃতির রহস্য উদ্ঘাটন: বলগুলো এক হচ্ছে</h3>
+            <svg id="force-svg" class="figbox" viewBox="0 0 360 250" role="img" aria-label="চৌম্বকত্ব ও বিদ্যুৎ মিলে বিদ্যুৎ চৌম্বকীয় বল, তার সাথে দুর্বল নিউক্লিয় বল মিলে ইলেকট্রো উইক ফোর্স; মহাকর্ষ ও নিউক্লিয়ার বল ভবিষ্যতে"></svg>
+            <div class="row-btns"><button class="btn btn-main" type="button" id="force-step">পরের ধাপ</button></div>
+            <p class="work" id="force-work" aria-live="polite"></p>
+          </div>
+          <div class="card u-mol" id="zoom-card">
+            <span class="stamp">যন্ত্র পেলে</span>
+            <h3>বস্তুর ভেতরে ঢুকে দেখো</h3>
+            <div class="slider-row"><label for="zoom-r">জুম</label><input type="range" id="zoom-r" min="0" max="5" value="0"></div>
+            <svg id="zoom-svg" class="figbox" viewBox="0 0 360 210" role="img" aria-label="বস্তু থেকে অণু, পরমাণু, নিউক্লিয়াস, প্রোটন-নিউট্রন এবং কোয়ার্ক পর্যন্ত জুম"></svg>
+            <p class="work" id="zoom-work" aria-live="polite"></p>
+          </div>
+        </div>
+        <div class="grid2">
+          <div class="defbox"><p><b>১.৪.২ প্রকৃতির নিয়মগুলো জানা:</b> উপর থেকে কিছু ছাড়লে নিচে পড়ে — মাধ্যাকর্ষণ আছে বললেই যথেষ্ট নয়। নির্দিষ্ট ভরের বস্তু অন্যটিকে কতটুকু বল দিয়ে আকর্ষণ করে, দূরত্বে তা কীভাবে বদলায় — নিউটন মহাকর্ষ সূত্র দিয়ে নিখুঁতভাবে বলেছেন। সেই একই সূত্রে পড়ন্ত বস্তু আর সূর্যকে ঘিরে পৃথিবীর প্রদক্ষিণ দুটোই ব্যাখ্যা হয়। তাত্ত্বিক গবেষণা আর পরীক্ষা-নিরীক্ষা — এই দুই ধারায় নিয়ম খোঁজাই মূল উদ্দেশ্য।</p></div>
+          <div class="defbox"><p><b>১.৪.৩ প্রাকৃতিক নিয়ম থেকে প্রযুক্তি:</b> আইনস্টাইনের E = mc² — ভরকে শক্তিতে রূপান্তর করা যায়। ১৯৩৮ সালে অটোহান ও স্ট্রেসম্যান নিউক্লিয়াস ভেঙে দেখান, কমে যাওয়া ভর শক্তি হয়ে বেরোয়। এ থেকে নিউক্লিয়ার বোমা (হিরোশিমা-নাগাসাকি) যেমন হয়েছে, তেমনি নিউক্লিয়ার বিদ্যুৎ কেন্দ্র — রূপপুরেও হতে যাচ্ছে। অর্ধপরিবাহীতে বিশেষ মৌল মিশিয়ে ট্রানজিস্টর — ইলেকট্রনিকসের অভাবনীয় উন্নতি।</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="lesson-pager wrap" aria-label="এই অধ্যায়ের অংশগুলো">
+    <p class="lp-row"><a class="lp-prev" rel="prev" href="podarthobigyaner-kromobikash">← আগের অংশ: ১.৩: পদার্থবিজ্ঞানের ক্রমবিকাশ</a><a class="lp-next" rel="next" href="bhoutik-rashi-ebong-tader-porimap">পরের অংশ: ১.৫: ভৌত রাশি এবং তাদের পরিমাপ →</a></p>
+    <p class="lp-label">এই অধ্যায়ের সব অংশ</p>
+    <ol class="lp-list">
+      <li><a href="intro">ভূমিকা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="podarthobigyan-o-tar-porisor">১.১–১.২: পদার্থবিজ্ঞান ও তার পরিসর</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="podarthobigyaner-kromobikash">১.৩: পদার্থবিজ্ঞানের ক্রমবিকাশ</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><span aria-current="page">১.৪: পদার্থবিজ্ঞানের উদ্দেশ্য</span></li>
+      <li><a href="bhoutik-rashi-ebong-tader-porimap">১.৫: ভৌত রাশি এবং তাদের পরিমাপ</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="porimaper-jontropati">১.৬: পরিমাপের যন্ত্রপাতি</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="porimaper-truti-o-nirbhulota">১.৭: পরিমাপের ত্রুটি ও নির্ভুলতা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="moulik-bonam-lobdho-rashi">এক নজরে: মৌলিক বনাম লব্ধ রাশি</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="mcq">নমুনা প্রশ্ন: অনুশীলন ও সারসংক্ষেপ</a></li>
+    </ol>
+  </nav>
+  <p class="credit wrap">তথ্যসূত্র: জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB), নবম-দশম শ্রেণি পদার্থবিজ্ঞান (২০২৬), প্রথম অধ্যায়।</p>
+
+  <script type="module" src="../assets/main.js"></script>
+  <script src="/shared/js/search.js" defer></script>
+  <script src="/shared/js/pwa.js" defer></script>
+  <script src="/account/report.js" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"36b93cb9ee4d4722b8a41215466a009f","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

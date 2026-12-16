@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQNZPCRB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>১.২ – ১.৪: দেশীয় ও আন্তর্জাতিক রীতি — স্বাভাবিক সংখ্যা ও ভগ্নাংশ — ষষ্ঠ শ্রেণি গণিত, অধ্যায় ১ — পড়াশোনা</title>
+  <meta name="description" content="দেশীয় ও আন্তর্জাতিক রীতিতে সংখ্যা পড়া: অযুত, লক্ষ, নিযুত, কোটি আর মিলিয়ন, বিলিয়ন — কমা বসানো আর কথায় লেখার ইন্টারঅ্যাকটিভ অনুশীলন।">
+  <meta property="og:title" content="১.২ – ১.৪: দেশীয় ও আন্তর্জাতিক রীতি — স্বাভাবিক সংখ্যা ও ভগ্নাংশ — ষষ্ঠ শ্রেণি গণিত, অধ্যায় ১ — পড়াশোনা">
+  <meta property="og:description" content="দেশীয় ও আন্তর্জাতিক রীতিতে সংখ্যা পড়া: অযুত, লক্ষ, নিযুত, কোটি আর মিলিয়ন, বিলিয়ন — কমা বসানো আর কথায় লেখার ইন্টারঅ্যাকটিভ অনুশীলন।">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="bn_BD">
+  <link rel="canonical" href="https://porashona.bd/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/deshiyo-o-antorjatik-riti">
+  <meta property="og:site_name" content="পড়াশোনা">
+  <meta property="og:url" content="https://porashona.bd/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/deshiyo-o-antorjatik-riti">
+  <meta property="og:image" content="https://porashona.bd/shared/og/class-6-math-1.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="১.২ – ১.৪: দেশীয় ও আন্তর্জাতিক রীতি — স্বাভাবিক সংখ্যা ও ভগ্নাংশ — ষষ্ঠ শ্রেণি গণিত, অধ্যায় ১ — পড়াশোনা">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f7f1e1">
+  <link rel="prev" href="/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/ongkopaton-o-sthaniyo-man">
+  <link rel="next" href="/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/moulik-jougik-o-shohomoulik">
+  <link rel="icon" type="image/svg+xml" href="../../../../../../shared/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="../../../../../../shared/css/base.css">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+  <meta name="pb-points" content="dg,nr">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/shared/icons/pwa/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="পড়াশোনা">
+</head>
+<body data-lesson="deshiyo-o-antorjatik-riti">
+  <a class="skip" href="#main">মূল পাঠে যাও</a>
+
+  <header class="topbar">
+    <nav class="crumbs" aria-label="অবস্থান">
+      <a href="../../../../../../#shelf">পড়াশোনা</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-6">শ্রেণি ৬</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-6/math">গণিত</a><span aria-hidden="true">›</span>
+      <a href="intro">অধ্যায় ১</a><span aria-hidden="true">›</span><span aria-current="page">১.২ – ১.৪: দেশীয় ও আন্তর্জাতিক রীতি</span>
+    </nav>
+    <div class="stampbar" title="প্রতিটি কাজ শেষ করলে খাতায় একটি সিল পড়ে">
+      <svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-pencil"/></svg>
+      <span id="stamps">খাতায় ০টি সিল</span>
+    </div>
+  </header>
+
+  <div class="chapter-strip wrap">
+    <p class="cs-chapter"><a href="intro">ষষ্ঠ শ্রেণি · গণিত · প্রথম অধ্যায়: স্বাভাবিক সংখ্যা ও ভগ্নাংশ</a></p>
+    <p class="cs-count">১৪ অংশের ৩ নম্বর</p>
+  </div>
+  <main id="main">
+
+    <section id="s-desi" class="block wrap lesson-part" aria-labelledby="t12">
+      <p class="part-tag">পাতা ২ · ১.২ – ১.৪</p>
+      <h2 id="t12">দেশীয় ও আন্তর্জাতিক রীতিতে সংখ্যা পড়া</h2>
+      <p><b>দেশীয় রীতি:</b> ডান দিক থেকে প্রথম স্থান একক, তারপর দশক, শতক, হাজার, অযুত, লক্ষ, নিযুত ও কোটি। অযুত ও হাজার মিলিয়ে যত হাজার, নিযুত ও লক্ষ মিলিয়ে যত লক্ষ পড়া হয় (যেমন নিযুতে ৮ আর লক্ষে ৩ থাকলে "তিরাশি লক্ষ")। কোটির বামের সব ঘর কোটির সাথে মিলিয়ে পড়া হয়। কমা বসাতে ডান দিক থেকে প্রথমে তিন অঙ্ক পরে একটি কমা, এরপর দুই অঙ্ক পর পর কমা।</p>
+      <p><b>আন্তর্জাতিক রীতি:</b> একক, দশক, শতক, তারপর হাজার (তিন ঘর), মিলিয়ন (তিন ঘর), বিলিয়ন। এখানে ডান দিক থেকে তিন অঙ্ক পর পর কমা বসে।</p>
+
+      <div class="widget sheet" id="nr-widget">
+        <h3><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-book"/></svg> সংখ্যা-পাঠক যন্ত্র</h3>
+        <p class="small muted">সংখ্যা লেখো (সর্বোচ্চ ১২ অঙ্ক)। ওপরের সারিতে দেশীয় ঘর, নিচের সারিতে আন্তর্জাতিক ঘর — দুই রীতির কমা আর কথায় লেখা একসাথে দেখো।</p>
+        <div class="row-ctrl">
+          <label class="inp">সংখ্যা: <input id="nr-input" inputmode="numeric" maxlength="12" value="৯৮৭৫৪৭৩২১" aria-label="সংখ্যা লেখো"></label>
+          <div class="chips" id="nr-presets"></div>
+        </div>
+        <div class="nr-scroll"><div id="nr-grid" class="nr-grid"></div></div>
+        <div class="nr-out">
+          <p><span class="tag desi">দেশীয়</span> <b id="nr-desi-num" class="num-big"></b><br><span id="nr-desi-words"></span></p>
+          <p><span class="tag intl">আন্তর্জাতিক</span> <b id="nr-intl-num" class="num-big"></b><br><span id="nr-intl-words"></span></p>
+        </div>
+      </div>
+
+      <div class="grid2">
+        <div class="sheet mini">
+          <h3>দুই রীতির সম্পর্ক (১.৪)</h3>
+          <ul class="tight">
+            <li><b>১ মিলিয়ন = ১০ লক্ষ</b> (নিযুতের ঘর)</li>
+            <li><b>১ বিলিয়ন = ১০০ কোটি</b></li>
+            <li>৫ মিলিয়ন = ৫০ লক্ষ; ৫০০ কোটি = ৫ বিলিয়ন</li>
+          </ul>
+          <svg id="rel-svg" class="rel-svg" viewBox="0 0 420 150" role="img" aria-label="দশটি লক্ষের থলে মিলে একটি মিলিয়নের বস্তা; একশটি কোটির থলে মিলে একটি বিলিয়ন"></svg>
+        </div>
+        <div class="sheet mini">
+          <h3>বইয়ের উদাহরণ</h3>
+          <ol class="tight">
+            <li>৯৮৭৫৪৭৩২১ → ৯৮,৭৫,৪৭,৩২১ → আটানব্বই কোটি পঁচাত্তর লক্ষ সাতচল্লিশ হাজার তিনশ একুশ।</li>
+            <li>সাত কোটি পাঁচ লক্ষ নব্বই হাজার সাত → ৭,০৫,৯০,০০৭।</li>
+            <li>সাত অঙ্কের বৃহত্তম সংখ্যা ৯৯,৯৯,৯৯৯; ক্ষুদ্রতম ১০,০০,০০০।</li>
+            <li>২০৪৩৪০৪৩২০০৪ → ২০৪,৩৪০,৪৩২,০০৪ → দুইশ চার বিলিয়ন তিনশ চল্লিশ মিলিয়ন চারশ বত্রিশ হাজার চার।</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="widget sheet" id="dg-widget">
+        <h3><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-game"/></svg> অঙ্ক-কার্ডের ধাঁধা</h3>
+        <p class="small muted">প্রতিটি অঙ্ক একবার করে ব্যবহার করে সংখ্যা বানাও। কার্ডে চাপ দিলে সেটা পরের খালি ঘরে বসবে, ঘরে চাপ দিলে কার্ড ফেরত আসবে।</p>
+        <div class="row-ctrl">
+          <div class="chips" id="dg-sets"></div>
+          <div class="seg" role="tablist" aria-label="লক্ষ্য" id="dg-goal"></div>
+        </div>
+        <div id="dg-slots" class="dg-slots"></div>
+        <div id="dg-cards" class="dg-cards"></div>
+        <div class="row-ctrl">
+          <button type="button" class="btn" id="dg-check">মিলিয়ে দেখো</button>
+          <button type="button" class="btn ghost" id="dg-show">উত্তর দেখাও</button>
+          <button type="button" class="btn ghost" id="dg-clear">মুছে ফেলো</button>
+        </div>
+        <p id="dg-msg" class="msg" aria-live="polite"></p>
+      </div>
+      <div class="remember"><b>মনে রাখো</b> বৃহত্তম সংখ্যা: বড় থেকে ছোট অঙ্ক সাজাও। ক্ষুদ্রতম: ছোট থেকে বড় — কিন্তু ০ কখনো সবার বামে বসবে না (৮, ০, ৭, ৫, ৩, ৪ → বৃহত্তম ৮,৭৫,৪৩০; ক্ষুদ্রতম ৩,০৪,৫৭৮)।</div>
+    </section>
+  </main>
+
+  <nav class="lesson-pager wrap" aria-label="এই অধ্যায়ের অংশগুলো">
+    <p class="lp-row"><a class="lp-prev" rel="prev" href="ongkopaton-o-sthaniyo-man">← আগের অংশ: ১.১: অঙ্কপাতন ও স্থানীয় মান</a><a class="lp-next" rel="next" href="moulik-jougik-o-shohomoulik">পরের অংশ: ১.৫ – ১.৬: মৌলিক, যৌগিক ও সহমৌলিক সংখ্যা →</a></p>
+    <p class="lp-label">এই অধ্যায়ের সব অংশ</p>
+    <ol class="lp-list">
+      <li><a href="intro">ভূমিকা</a></li>
+      <li><a href="ongkopaton-o-sthaniyo-man">১.১: অঙ্কপাতন ও স্থানীয় মান</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><span aria-current="page">১.২ – ১.৪: দেশীয় ও আন্তর্জাতিক রীতি</span><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="moulik-jougik-o-shohomoulik">১.৫ – ১.৬: মৌলিক, যৌগিক ও সহমৌলিক সংখ্যা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="bibhajyota">১.৭: বিভাজ্যতা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="goshagu-o-loshagu">১.৮ – ১.১০: গ.সা.গু. ও ল.সা.গু.</a></li>
+      <li><a href="shadharon-bhognangsho-o-tulona">১.১১ – ১.১২: সাধারণ ভগ্নাংশ ও তুলনা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="bhognangsher-jog-biyog-gun-bhag">১.১৩ – ১.১৫: ভগ্নাংশের যোগ, বিয়োগ, গুণ ও ভাগ</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="bhognangsher-goshagu-loshagu">১.১৬ – ১.১৮: ভগ্নাংশের গ.সা.গু. ও ল.সা.গু.</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="bhognangsher-shorolikoron">১.১৯: ভগ্নাংশের সরলীকরণ</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="doshomik-bhognangsho">১.২০ – ১.২৩: দশমিক ভগ্নাংশ</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="goshagu-na-loshagu">কখন গ.সা.গু., কখন ল.সা.গু.?</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="nije-kore-dekho">নিজে করে দেখো</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="mcq">অনুশীলনী: যাচাই ও সারসংক্ষেপ</a></li>
+    </ol>
+  </nav>
+  <p class="credit wrap">তথ্যসূত্র: জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB), ষষ্ঠ শ্রেণি গণিত (২০২৬), প্রথম অধ্যায়।</p>
+
+  <script type="module" src="../assets/main.js"></script>
+  <script src="/shared/js/search.js" defer></script>
+  <script src="/shared/js/pwa.js" defer></script>
+  <script src="/account/report.js" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"36b93cb9ee4d4722b8a41215466a009f","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

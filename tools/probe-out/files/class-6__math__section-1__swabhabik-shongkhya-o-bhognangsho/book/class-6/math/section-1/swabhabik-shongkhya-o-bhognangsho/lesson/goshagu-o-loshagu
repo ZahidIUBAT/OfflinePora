@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQNZPCRB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>১.৮ – ১.১০: গ.সা.গু. ও ল.সা.গু. — স্বাভাবিক সংখ্যা ও ভগ্নাংশ — ষষ্ঠ শ্রেণি গণিত, অধ্যায় ১ — পড়াশোনা</title>
+  <meta name="description" content="গ.সা.গু. ও ল.সা.গু.: মৌলিক গুণনীয়কের থলে, ভাগ প্রক্রিয়ায় গ.সা.গু., ইউক্লিডীয় প্রক্রিয়ায় ল.সা.গু. আর তিন ঝুড়ির ফল ও চারটি ঘণ্টার বাস্তব সমস্যা।">
+  <meta property="og:title" content="১.৮ – ১.১০: গ.সা.গু. ও ল.সা.গু. — স্বাভাবিক সংখ্যা ও ভগ্নাংশ — ষষ্ঠ শ্রেণি গণিত, অধ্যায় ১ — পড়াশোনা">
+  <meta property="og:description" content="গ.সা.গু. ও ল.সা.গু.: মৌলিক গুণনীয়কের থলে, ভাগ প্রক্রিয়ায় গ.সা.গু., ইউক্লিডীয় প্রক্রিয়ায় ল.সা.গু. আর তিন ঝুড়ির ফল ও চারটি ঘণ্টার বাস্তব সমস্যা।">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="bn_BD">
+  <link rel="canonical" href="https://porashona.bd/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/goshagu-o-loshagu">
+  <meta property="og:site_name" content="পড়াশোনা">
+  <meta property="og:url" content="https://porashona.bd/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/goshagu-o-loshagu">
+  <meta property="og:image" content="https://porashona.bd/shared/og/class-6-math-1.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="১.৮ – ১.১০: গ.সা.গু. ও ল.সা.গু. — স্বাভাবিক সংখ্যা ও ভগ্নাংশ — ষষ্ঠ শ্রেণি গণিত, অধ্যায় ১ — পড়াশোনা">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f7f1e1">
+  <link rel="prev" href="/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/bibhajyota">
+  <link rel="next" href="/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/shadharon-bhognangsho-o-tulona">
+  <link rel="icon" type="image/svg+xml" href="../../../../../../shared/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="../../../../../../shared/css/base.css">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+  <meta name="pb-points" content="bk,bl,eu,ld,vn">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/shared/icons/pwa/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="পড়াশোনা">
+</head>
+<body data-lesson="goshagu-o-loshagu">
+  <a class="skip" href="#main">মূল পাঠে যাও</a>
+
+  <header class="topbar">
+    <nav class="crumbs" aria-label="অবস্থান">
+      <a href="../../../../../../#shelf">পড়াশোনা</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-6">শ্রেণি ৬</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-6/math">গণিত</a><span aria-hidden="true">›</span>
+      <a href="intro">অধ্যায় ১</a><span aria-hidden="true">›</span><span aria-current="page">১.৮ – ১.১০: গ.সা.গু. ও ল.সা.গু.</span>
+    </nav>
+    <div class="stampbar" title="প্রতিটি কাজ শেষ করলে খাতায় একটি সিল পড়ে">
+      <svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-pencil"/></svg>
+      <span id="stamps">খাতায় ০টি সিল</span>
+    </div>
+  </header>
+
+  <div class="chapter-strip wrap">
+    <p class="cs-chapter"><a href="intro">ষষ্ঠ শ্রেণি · গণিত · প্রথম অধ্যায়: স্বাভাবিক সংখ্যা ও ভগ্নাংশ</a></p>
+    <p class="cs-count">১৪ অংশের ৬ নম্বর</p>
+  </div>
+  <main id="main">
+
+    <section id="s-gcd" class="block wrap lesson-part" aria-labelledby="t18">
+      <p class="part-tag">পাতা ৫ · ১.৮ – ১.১০</p>
+      <h2 id="t18">গ.সা.গু. ও ল.সা.গু.</h2>
+      <p>১২ এর গুণনীয়ক ১, ২, ৩, ৪, ৬, ১২ আর ৩০ এর গুণনীয়ক ১, ২, ৩, ৫, ৬, ১০, ১৫, ৩০। সাধারণ গুণনীয়ক ১, ২, ৩, ৬ — এদের মধ্যে সবচেয়ে বড় ৬।</p>
+      <div class="def"><b>গরিষ্ঠ সাধারণ গুণনীয়ক (গ.সা.গু.):</b> দুই বা ততোধিক সংখ্যার সাধারণ গুণনীয়কগুলোর মধ্যে সবচেয়ে বড় গুণনীয়ককে ঐ সংখ্যাগুলোর গরিষ্ঠ সাধারণ গুণনীয়ক (গ.সা.গু.) বলে।</div>
+      <p>৪, ৬, ৮ এর গুণিতক লিখলে সাধারণ গুণিতক পাই ২৪, ৪৮, … — সবচেয়ে ছোট ২৪।</p>
+      <div class="def"><b>লঘিষ্ঠ সাধারণ গুণিতক (ল.সা.গু.):</b> দুই বা ততোধিক সংখ্যার ক্ষুদ্রতম সাধারণ গুণিতককে লঘিষ্ঠ সাধারণ গুণিতক (ল.সা.গু.) বলে।</div>
+
+      <div class="widget sheet" id="vn-widget">
+        <h3><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-math"/></svg> মৌলিক গুণনীয়কের থলে</h3>
+        <p class="small muted">দুটি সংখ্যাকে মৌলিক গুণনীয়কে ভাঙো। সাধারণ গুণনীয়কগুলো মাঝের ঘরে যায়। <b>গ.সা.গু. = সাধারণ মৌলিক গুণনীয়কগুলোর গুণফল</b>; ল.সা.গু. = সব ঘরের গুণনীয়কের গুণফল (প্রতিটি মৌলিক সংখ্যা যতবার সবচেয়ে বেশি এসেছে ততবার)।</p>
+        <div class="row-ctrl">
+          <label class="inp">প্রথম: <input id="vn-a" inputmode="numeric" maxlength="4" value="১২"></label>
+          <label class="inp">দ্বিতীয়: <input id="vn-b" inputmode="numeric" maxlength="4" value="৩০"></label>
+          <div class="chips" id="vn-presets"></div>
+        </div>
+        <svg id="vn-svg" class="vn-svg" viewBox="0 0 600 300" role="img" aria-label="দুটি সংখ্যার মৌলিক গুণনীয়কের ভেন চিত্র"></svg>
+        <div id="vn-out" class="vn-out" aria-live="polite"></div>
+      </div>
+
+      <div class="grid2">
+        <div class="widget sheet" id="ld-widget">
+          <h3>ভাগ প্রক্রিয়ায় গ.সা.গু.</h3>
+          <p class="small muted">বড় সংখ্যাকে ছোটটি দিয়ে ভাগ করো, তারপর ভাজককে ভাগশেষ দিয়ে — ভাগশেষ ০ হলে শেষ ভাজকটিই গ.সা.গু.।</p>
+          <div class="chips" id="ld-presets"></div>
+          <div id="ld-steps" class="ld-steps" aria-live="polite"></div>
+          <div class="row-ctrl"><button type="button" class="btn" id="ld-next">পরের ধাপ</button><button type="button" class="btn ghost" id="ld-reset">আবার</button></div>
+        </div>
+        <div class="widget sheet" id="eu-widget">
+          <h3>ইউক্লিডীয় প্রক্রিয়ায় ল.সা.গু.</h3>
+          <p class="small muted">সংখ্যাগুলো কমা দিয়ে এক সারিতে লিখি। অন্তত দুটিকে ভাগ করে এমন মৌলিক সংখ্যা দিয়ে ভাগ করি; যেগুলো ভাগ হয় না সেগুলো অপরিবর্তিত নিচে লিখি। নিচের সারি পরস্পর সহমৌলিক হলে থামি।</p>
+          <div class="chips" id="eu-presets"></div>
+          <div id="eu-ladder" class="eu-ladder" aria-live="polite"></div>
+          <div class="row-ctrl"><button type="button" class="btn" id="eu-next">পরের ধাপ</button><button type="button" class="btn ghost" id="eu-reset">আবার</button></div>
+        </div>
+      </div>
+
+      <div class="def"><b>সম্পর্ক (১.১০):</b> দুইটি সংখ্যার গুণফল = সংখ্যাদ্বয়ের গ.সা.গু. × সংখ্যাদ্বয়ের ল.সা.গু.। যেমন ১০ × ৩০ = ১০ × ৩০ (১০ ও ৩০ এর গ.সা.গু. ১০, ল.সা.গু. ৩০)।</div>
+
+      <h3 class="sub-title">বাস্তব সমস্যা</h3>
+      <div class="grid2">
+        <div class="widget sheet" id="bk-widget">
+          <h3><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-basket"/></svg> তিন ঝুড়ির ফল (উদাহরণ ১০)</h3>
+          <p>১ম ঝুড়িতে ১৫৯টি আম, ২য় ঝুড়িতে ২২৭টি জাম, ৩য় ঝুড়িতে ৪০১টি লিচু। সর্বাধিক কতজন বালকের মধ্যে সমানভাবে ভাগ করলে ৩টি আম, ৬টি জাম ও ১১টি লিচু অবশিষ্ট থাকবে?</p>
+          <ol class="steps" id="bk-steps">
+            <li>অবশিষ্ট বাদ দিই: ১৫৯ − ৩ = ১৫৬, ২২৭ − ৬ = ২২১, ৪০১ − ১১ = ৩৯০।</li>
+            <li>১৫৬ = ২ × ২ × ৩ × ১৩, ২২১ = ১৩ × ১৭, ৩৯০ = ২ × ৩ × ৫ × ১৩।</li>
+            <li>সাধারণ মৌলিক গুণনীয়ক শুধু ১৩ → গ.সা.গু. = ১৩।</li>
+            <li>সর্বাধিক <b>১৩ জন</b> বালক। প্রত্যেকে পাবে ১২টি আম, ১৭টি জাম, ৩০টি লিচু।</li>
+          </ol>
+          <svg id="bk-svg" class="bk-svg" viewBox="0 0 460 170" role="img" aria-label="১৩ জন বালকের প্রত্যেকের সামনে সমান ফল এবং পাশে অবশিষ্ট ৩টি আম, ৬টি জাম, ১১টি লিচু"></svg>
+          <button type="button" class="btn" id="bk-play">ভাগ করে দেখাও</button>
+        </div>
+        <div class="widget sheet" id="bl-widget">
+          <h3><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-bell"/></svg> চারটি ঘণ্টা (অনুশীলনী ১.৩, প্রশ্ন ১২)</h3>
+          <p>চারটি ঘণ্টা একসাথে বেজে যথাক্রমে ১০, ২০, ২৪ ও ৩২ সেকেন্ড অন্তর বাজতে লাগল। কত সময় পরে আবার একসাথে বাজবে?</p>
+          <div class="bl-wrap"><svg id="bl-svg" class="bl-svg" viewBox="0 0 520 230" role="img" aria-label="চারটি ঘণ্টার বাজার সময়রেখা; ৪৮০ সেকেন্ডে চারটি একসাথে বাজে"></svg></div>
+          <div class="row-ctrl"><button type="button" class="btn" id="bl-play">সময় চালাও</button><span id="bl-t" class="pill">০ সেকেন্ড</span></div>
+          <p id="bl-msg" class="msg" aria-live="polite">উত্তর হবে ১০, ২০, ২৪, ৩২ এর ল.সা.গু.।</p>
+        </div>
+      </div>
+      <div class="remember"><b>মনে রাখো</b> "সর্বাধিক কতজনে সমান ভাগ" বা "সবচেয়ে বড় টুকরা" → গ.সা.গু.। "কত পরে আবার একসাথে" বা "ক্ষুদ্রতম সংখ্যা যা সবগুলো দিয়ে বিভাজ্য" → ল.সা.গু.। ভাগশেষ থাকলে আগে তা বিয়োগ (গ.সা.গু.) বা যোগ (ল.সা.গু.) করতে হয়।</div>
+    </section>
+  </main>
+
+  <nav class="lesson-pager wrap" aria-label="এই অধ্যায়ের অংশগুলো">
+    <p class="lp-row"><a class="lp-prev" rel="prev" href="bibhajyota">← আগের অংশ: ১.৭: বিভাজ্যতা</a><a class="lp-next" rel="next" href="shadharon-bhognangsho-o-tulona">পরের অংশ: ১.১১ – ১.১২: সাধারণ ভগ্নাংশ ও তুলনা →</a></p>
+    <p class="lp-label">এই অধ্যায়ের সব অংশ</p>
+    <ol class="lp-list">
+      <li><a href="intro">ভূমিকা</a></li>
+      <li><a href="ongkopaton-o-sthaniyo-man">১.১: অঙ্কপাতন ও স্থানীয় মান</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="deshiyo-o-antorjatik-riti">১.২ – ১.৪: দেশীয় ও আন্তর্জাতিক রীতি</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="moulik-jougik-o-shohomoulik">১.৫ – ১.৬: মৌলিক, যৌগিক ও সহমৌলিক সংখ্যা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="bibhajyota">১.৭: বিভাজ্যতা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><span aria-current="page">১.৮ – ১.১০: গ.সা.গু. ও ল.সা.গু.</span></li>
+      <li><a href="shadharon-bhognangsho-o-tulona">১.১১ – ১.১২: সাধারণ ভগ্নাংশ ও তুলনা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="bhognangsher-jog-biyog-gun-bhag">১.১৩ – ১.১৫: ভগ্নাংশের যোগ, বিয়োগ, গুণ ও ভাগ</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="bhognangsher-goshagu-loshagu">১.১৬ – ১.১৮: ভগ্নাংশের গ.সা.গু. ও ল.সা.গু.</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="bhognangsher-shorolikoron">১.১৯: ভগ্নাংশের সরলীকরণ</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="doshomik-bhognangsho">১.২০ – ১.২৩: দশমিক ভগ্নাংশ</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="goshagu-na-loshagu">কখন গ.সা.গু., কখন ল.সা.গু.?</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="nije-kore-dekho">নিজে করে দেখো</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="mcq">অনুশীলনী: যাচাই ও সারসংক্ষেপ</a></li>
+    </ol>
+  </nav>
+  <p class="credit wrap">তথ্যসূত্র: জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB), ষষ্ঠ শ্রেণি গণিত (২০২৬), প্রথম অধ্যায়।</p>
+
+  <script type="module" src="../assets/main.js"></script>
+  <script src="/shared/js/search.js" defer></script>
+  <script src="/shared/js/pwa.js" defer></script>
+  <script src="/account/report.js" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"36b93cb9ee4d4722b8a41215466a009f","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

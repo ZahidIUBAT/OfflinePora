@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQNZPCRB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>১.২০ – ১.২৩: দশমিক ভগ্নাংশ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ — ষষ্ঠ শ্রেণি গণিত, অধ্যায় ১ — পড়াশোনা</title>
+  <meta name="description" content="দশমিক ভগ্নাংশের যোগ, বিয়োগ, গুণ ও ভাগ: দশমিক বিন্দু নিচে নিচে সাজানো, শূন্য বসানো আর গুণ-ভাগে দশমিকের স্থান ঠিক করা।">
+  <meta property="og:title" content="১.২০ – ১.২৩: দশমিক ভগ্নাংশ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ — ষষ্ঠ শ্রেণি গণিত, অধ্যায় ১ — পড়াশোনা">
+  <meta property="og:description" content="দশমিক ভগ্নাংশের যোগ, বিয়োগ, গুণ ও ভাগ: দশমিক বিন্দু নিচে নিচে সাজানো, শূন্য বসানো আর গুণ-ভাগে দশমিকের স্থান ঠিক করা।">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="bn_BD">
+  <link rel="canonical" href="https://porashona.bd/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/doshomik-bhognangsho">
+  <meta property="og:site_name" content="পড়াশোনা">
+  <meta property="og:url" content="https://porashona.bd/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/doshomik-bhognangsho">
+  <meta property="og:image" content="https://porashona.bd/shared/og/class-6-math-1.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="১.২০ – ১.২৩: দশমিক ভগ্নাংশ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ — ষষ্ঠ শ্রেণি গণিত, অধ্যায় ১ — পড়াশোনা">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f7f1e1">
+  <link rel="prev" href="/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/bhognangsher-shorolikoron">
+  <link rel="next" href="/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/goshagu-na-loshagu">
+  <link rel="icon" type="image/svg+xml" href="../../../../../../shared/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="../../../../../../shared/css/base.css">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+  <meta name="pb-points" content="dc,rc">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/shared/icons/pwa/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="পড়াশোনা">
+</head>
+<body data-lesson="doshomik-bhognangsho">
+  <a class="skip" href="#main">মূল পাঠে যাও</a>
+
+  <header class="topbar">
+    <nav class="crumbs" aria-label="অবস্থান">
+      <a href="../../../../../../#shelf">পড়াশোনা</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-6">শ্রেণি ৬</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-6/math">গণিত</a><span aria-hidden="true">›</span>
+      <a href="intro">অধ্যায় ১</a><span aria-hidden="true">›</span><span aria-current="page">১.২০ – ১.২৩: দশমিক ভগ্নাংশ</span>
+    </nav>
+    <div class="stampbar" title="প্রতিটি কাজ শেষ করলে খাতায় একটি সিল পড়ে">
+      <svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-pencil"/></svg>
+      <span id="stamps">খাতায় ০টি সিল</span>
+    </div>
+  </header>
+
+  <div class="chapter-strip wrap">
+    <p class="cs-chapter"><a href="intro">ষষ্ঠ শ্রেণি · গণিত · প্রথম অধ্যায়: স্বাভাবিক সংখ্যা ও ভগ্নাংশ</a></p>
+    <p class="cs-count">১৪ অংশের ১১ নম্বর</p>
+  </div>
+  <main id="main">
+
+    <section id="s-dec" class="block wrap lesson-part" aria-labelledby="t120">
+      <p class="part-tag">পাতা ১০ · ১.২০ – ১.২৩</p>
+      <h2 id="t120">দশমিক ভগ্নাংশের যোগ, বিয়োগ, গুণ ও ভাগ</h2>
+      <p>১০.৫, ২.০৮ ও ১৬.৭৪৫ যোগ করতে হবে। ১৬.৭৪৫ এ সহস্রাংশের ঘরে ৫ আছে, কিন্তু ১০.৫ এ শতাংশ ও সহস্রাংশের ঘর খালি — সেখানে শূন্য ধরে ১০.৫০০ লিখি; একইভাবে ২.০৮০। তারপর নিচে নিচে সাজিয়ে যোগ করি: ২৯.৩২৫।</p>
+      <div class="def"><b>যোগ ও বিয়োগ:</b> দশমিক ভগ্নাংশের যোগের ক্ষেত্রে প্রদত্ত সংখ্যাগুলো এমনভাবে সাজাতে হবে যেন দশমিক বিন্দুগুলো অবস্থান বরাবর নিচে নিচে পড়ে। বিয়োগও একইভাবে সাজিয়ে করতে হয়।</div>
+      <div class="widget sheet" id="dc-widget">
+        <h3><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-bag"/></svg> দশমিকের হিসাবখাতা</h3>
+        <div class="seg" role="tablist" aria-label="প্রক্রিয়া" id="dc-op"></div>
+        <div class="row-ctrl" id="dc-inputs"></div>
+        <div id="dc-board" class="dc-board" aria-live="polite"></div>
+        <ul id="dc-notes" class="tight dc-notes"></ul>
+        <button type="button" class="btn" id="dc-go">হিসাব করো</button>
+      </div>
+      <div class="rules two">
+        <div class="rule"><b>গুণ</b> দশমিক বিন্দু বাদ দিয়ে সাধারণ গুণের মতো গুণ করি। গুণ্য ও গুণকে দশমিক বিন্দুর পর মোট যতগুলো অঙ্ক, গুণফলের ডান দিক থেকে তত অঙ্কের বামে দশমিক বিন্দু বসাই (দরকার হলে বামে শূন্য বসিয়ে)। ০.০৬৫৭ × .৭৫ = .০৪৯২৭৫।</div>
+        <div class="rule"><b>ভাগ</b> পূর্ণ সংখ্যার মতো ভাগ করি। পূর্ণ সংখ্যার ভাগ শেষ হলেই ভাগফলে দশমিক বিন্দু বসাই, কারণ তখন দশমাংশকে ভাগ করা হচ্ছে; প্রত্যেক ভাগশেষের ডানে ০ বসিয়ে ভাগ চালাই। ৮০৮.৯ ÷ ২৫ = ৩২.৩৫৬।</div>
+      </div>
+
+      <h3 class="sub-title">দশমিকের গ.সা.গু. ও ল.সা.গু. (১.২৪)</h3>
+      <div class="widget sheet" id="dg2-widget">
+        <p>২, ১.২ ও .০৮ এর গ.সা.গু. ও ল.সা.গু.:</p>
+        <ol class="steps" id="dg2-steps">
+          <li>ডানে শূন্য বসিয়ে দশমিক বিন্দুর পরের অঙ্ক সমান করি: ২.০০, ১.২০, .০৮।</li>
+          <li>পূর্ণসংখ্যা মনে করি: ২০০, ১২০, ৮ → গ.সা.গু. ৮, ল.সা.গু. ৬০০।</li>
+          <li>প্রতিটিতে দশমিকের পর ২টি অঙ্ক ছিল, তাই ডান থেকে ২ অঙ্ক পরে বিন্দু: গ.সা.গু. <b>.০৮</b>, ল.সা.গু. <b>৬.০০</b>।</li>
+          <li>বিকল্প: ২ = <span class="fr"><i>২</i><i>১</i></span>, ১.২ = <span class="fr"><i>৬</i><i>৫</i></span>, .০৮ = <span class="fr"><i>২</i><i>২৫</i></span> → গ.সা.গু. = <span class="fr"><i>২</i><i>২৫</i></span> = .০৮, ল.সা.গু. = <span class="fr"><i>৬</i><i>১</i></span> = ৬।</li>
+        </ol>
+      </div>
+
+      <div class="widget sheet receipt" id="rc-widget">
+        <h3><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-newspaper"/></svg> আজিম সাহেবের রসিদ (উদাহরণ ৫)</h3>
+        <p>আজিম সাহেব প্রতি কেজি ৩০.৭৫ টাকা দরে ৫০ কুইন্টাল চাল, প্রতি কেজি ২০.২৫ টাকা দরে ৫ কুইন্টাল পেঁয়াজ ও প্রতি কেজি ১৭.৫০ টাকা দরে ১৭ কুইন্টাল গম বিক্রি করলেন। প্রাপ্ত টাকা থেকে ১,১০,০০০.০০ টাকা ব্যাংকে জমা দিলেন। তাঁর কাছে কত টাকা রইল? (১ কুইন্টাল = ১০০ কেজি)</p>
+        <table class="ledger" id="rc-table">
+          <thead><tr><th>পণ্য</th><th>হিসাব</th><th>টাকা</th></tr></thead>
+          <tbody>
+            <tr><td>চাল</td><td>৩০.৭৫ × ১০০ × ৫০</td><td class="r">১,৫৩,৭৫০.০০</td></tr>
+            <tr><td>পেঁয়াজ</td><td>২০.২৫ × ১০০ × ৫</td><td class="r">১০,১২৫.০০</td></tr>
+            <tr><td>গম</td><td>১৭.৫০ × ১০০ × ১৭</td><td class="r">২৯,৭৫০.০০</td></tr>
+            <tr class="sum"><td colspan="2">মোট প্রাপ্তি</td><td class="r">১,৯৩,৬২৫.০০</td></tr>
+            <tr><td colspan="2">ব্যাংকে জমা</td><td class="r">− ১,১০,০০০.০০</td></tr>
+            <tr class="sum big"><td colspan="2">হাতে রইল</td><td class="r">৮৩,৬২৫.০০</td></tr>
+          </tbody>
+        </table>
+        <button type="button" class="btn" id="rc-play">রসিদ লেখো</button>
+      </div>
+      <div class="remember"><b>মনে রাখো</b> যোগ-বিয়োগে বিন্দু নিচে নিচে; গুণে বিন্দুর পরের অঙ্ক গুনে যোগ করো; ভাগে পূর্ণ অংশ শেষ হলেই ভাগফলে বিন্দু।</div>
+    </section>
+  </main>
+
+  <nav class="lesson-pager wrap" aria-label="এই অধ্যায়ের অংশগুলো">
+    <p class="lp-row"><a class="lp-prev" rel="prev" href="bhognangsher-shorolikoron">← আগের অংশ: ১.১৯: ভগ্নাংশের সরলীকরণ</a><a class="lp-next" rel="next" href="goshagu-na-loshagu">পরের অংশ: কখন গ.সা.গু., কখন ল.সা.গু.? →</a></p>
+    <p class="lp-label">এই অধ্যায়ের সব অংশ</p>
+    <ol class="lp-list">
+      <li><a href="intro">ভূমিকা</a></li>
+      <li><a href="ongkopaton-o-sthaniyo-man">১.১: অঙ্কপাতন ও স্থানীয় মান</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="deshiyo-o-antorjatik-riti">১.২ – ১.৪: দেশীয় ও আন্তর্জাতিক রীতি</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="moulik-jougik-o-shohomoulik">১.৫ – ১.৬: মৌলিক, যৌগিক ও সহমৌলিক সংখ্যা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="bibhajyota">১.৭: বিভাজ্যতা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="goshagu-o-loshagu">১.৮ – ১.১০: গ.সা.গু. ও ল.সা.গু.</a></li>
+      <li><a href="shadharon-bhognangsho-o-tulona">১.১১ – ১.১২: সাধারণ ভগ্নাংশ ও তুলনা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="bhognangsher-jog-biyog-gun-bhag">১.১৩ – ১.১৫: ভগ্নাংশের যোগ, বিয়োগ, গুণ ও ভাগ</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="bhognangsher-goshagu-loshagu">১.১৬ – ১.১৮: ভগ্নাংশের গ.সা.গু. ও ল.সা.গু.</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="bhognangsher-shorolikoron">১.১৯: ভগ্নাংশের সরলীকরণ</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><span aria-current="page">১.২০ – ১.২৩: দশমিক ভগ্নাংশ</span><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="goshagu-na-loshagu">কখন গ.সা.গু., কখন ল.সা.গু.?</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="nije-kore-dekho">নিজে করে দেখো</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="mcq">অনুশীলনী: যাচাই ও সারসংক্ষেপ</a></li>
+    </ol>
+  </nav>
+  <p class="credit wrap">তথ্যসূত্র: জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB), ষষ্ঠ শ্রেণি গণিত (২০২৬), প্রথম অধ্যায়।</p>
+
+  <script type="module" src="../assets/main.js"></script>
+  <script src="/shared/js/search.js" defer></script>
+  <script src="/shared/js/pwa.js" defer></script>
+  <script src="/account/report.js" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"36b93cb9ee4d4722b8a41215466a009f","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

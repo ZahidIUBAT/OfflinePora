@@ -20,7 +20,7 @@
   ],
   "fetched": 26,
   "remaining_queue": 0,
-  "elapsed": 9.7,
+  "elapsed": 11.4,
   "total_bytes": 425515,
   "bytes_by_ext": {
    "text/html": 216887,
@@ -46,9 +46,9 @@
   "external": {
    "cdn.jsdelivr.net": 17,
    "fonts.googleapis.com": 16,
-   "static.cloudflareinsights.com": 14,
    "www.googletagmanager.com": 14,
-   "fonts.gstatic.com": 14
+   "fonts.gstatic.com": 14,
+   "static.cloudflareinsights.com": 14
   },
   "files": {
    "/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/assets/main.js": {
@@ -276,7 +276,7 @@
   ],
   "fetched": 20,
   "remaining_queue": 0,
-  "elapsed": 1.4,
+  "elapsed": 3.1,
   "total_bytes": 282924,
   "bytes_by_ext": {
    ".js": 90328,
@@ -300,11 +300,11 @@
    "/shared/js/${url}5e.json": 1
   },
   "external": {
-   "fonts.googleapis.com": 9,
    "cdn.jsdelivr.net": 9,
-   "static.cloudflareinsights.com": 7,
+   "fonts.googleapis.com": 9,
    "www.googletagmanager.com": 7,
-   "fonts.gstatic.com": 7
+   "fonts.gstatic.com": 7,
+   "static.cloudflareinsights.com": 7
   },
   "files": {
    "/book/class-1/math/section-1/tulona-kori/assets/main.js": {
@@ -487,7 +487,7 @@
   ],
   "fetched": 146,
   "remaining_queue": 0,
-  "elapsed": 9.0,
+  "elapsed": 6.5,
   "total_bytes": 3891637,
   "bytes_by_ext": {
    ".m4a": 3588657,
@@ -513,9 +513,9 @@
   },
   "external": {
    "fonts.googleapis.com": 14,
-   "static.cloudflareinsights.com": 10,
    "www.googletagmanager.com": 10,
    "fonts.gstatic.com": 10,
+   "static.cloudflareinsights.com": 10,
    "cdn.jsdelivr.net": 1
   },
   "files": {
@@ -1712,7 +1712,7 @@
   ],
   "fetched": 25,
   "remaining_queue": 0,
-  "elapsed": 2.4,
+  "elapsed": 2.9,
   "total_bytes": 415104,
   "bytes_by_ext": {
    "text/html": 236242,
@@ -1733,8 +1733,8 @@
    "/shared/js/${url}5e.json": 1
   },
   "external": {
-   "fonts.googleapis.com": 17,
    "cdn.jsdelivr.net": 17,
+   "fonts.googleapis.com": 17,
    "www.googletagmanager.com": 15,
    "fonts.gstatic.com": 15
   },
@@ -1958,7 +1958,7 @@
   ],
   "fetched": 22,
   "remaining_queue": 0,
-  "elapsed": 2.3,
+  "elapsed": 1.6,
   "total_bytes": 348195,
   "bytes_by_ext": {
    "text/html": 142375,
@@ -1985,9 +1985,9 @@
   "external": {
    "cdn.jsdelivr.net": 12,
    "fonts.googleapis.com": 11,
-   "static.cloudflareinsights.com": 9,
    "www.googletagmanager.com": 9,
-   "fonts.gstatic.com": 9
+   "fonts.gstatic.com": 9,
+   "static.cloudflareinsights.com": 9
   },
   "files": {
    "/book/class-9/physics/section-1/bhoutik-rashi-ebong-tader-porimap/assets/), to = $(": {

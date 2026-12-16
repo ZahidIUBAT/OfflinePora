@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQNZPCRB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>১.৬: পরিমাপের যন্ত্রপাতি — ভৌত রাশি এবং তাদের পরিমাপ — নবম-দশম শ্রেণি পদার্থবিজ্ঞান, অধ্যায় ১</title>
+  <meta name="description" content="পরিমাপের যন্ত্রপাতি: মিটার স্কেল, ভার্নিয়ার স্কেল, স্ক্রু গজ, তুলা যন্ত্র আর থামা ঘড়ি — ভার্নিয়ার ধ্রুবক ও পাঠ নেওয়া সিমুলেটরে হাতে-কলমে।">
+  <meta property="og:title" content="১.৬: পরিমাপের যন্ত্রপাতি — ভৌত রাশি এবং তাদের পরিমাপ — নবম-দশম শ্রেণি পদার্থবিজ্ঞান, অধ্যায় ১">
+  <meta property="og:description" content="পরিমাপের যন্ত্রপাতি: মিটার স্কেল, ভার্নিয়ার স্কেল, স্ক্রু গজ, তুলা যন্ত্র আর থামা ঘড়ি — ভার্নিয়ার ধ্রুবক ও পাঠ নেওয়া সিমুলেটরে হাতে-কলমে।">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="bn_BD">
+  <link rel="canonical" href="https://porashona.bd/book/class-9/physics/section-1/bhoutik-rashi-ebong-tader-porimap/lesson/porimaper-jontropati">
+  <meta property="og:site_name" content="পড়াশোনা">
+  <meta property="og:url" content="https://porashona.bd/book/class-9/physics/section-1/bhoutik-rashi-ebong-tader-porimap/lesson/porimaper-jontropati">
+  <meta property="og:image" content="https://porashona.bd/shared/og/class-9-physics-1.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="১.৬: পরিমাপের যন্ত্রপাতি — ভৌত রাশি এবং তাদের পরিমাপ — নবম-দশম শ্রেণি পদার্থবিজ্ঞান, অধ্যায় ১">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#13233a">
+  <link rel="prev" href="/book/class-9/physics/section-1/bhoutik-rashi-ebong-tader-porimap/lesson/bhoutik-rashi-ebong-tader-porimap">
+  <link rel="next" href="/book/class-9/physics/section-1/bhoutik-rashi-ebong-tader-porimap/lesson/porimaper-truti-o-nirbhulota">
+  <link rel="icon" type="image/svg+xml" href="../../../../../../shared/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="../../../../../../shared/css/base.css">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+  <meta name="pb-points" content="inv,sg,sw,vc">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/shared/icons/pwa/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="পড়াশোনা">
+</head>
+<body data-lesson="porimaper-jontropati">
+  <a class="skip" href="#main">মূল পাঠে যাও</a>
+
+  <header class="topbar">
+    <nav class="crumbs" aria-label="অবস্থান">
+      <a href="../../../../../../#shelf">পড়াশোনা</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-9">শ্রেণি ৯–১০</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-9/physics">পদার্থবিজ্ঞান</a><span aria-hidden="true">›</span>
+      <a href="intro">অধ্যায় ১</a><span aria-hidden="true">›</span><span aria-current="page">১.৬: পরিমাপের যন্ত্রপাতি</span>
+    </nav>
+    <div class="vbar" title="পাঠ যত এগোবে, ভার্নিয়ার স্কেল তত সরবে — পাঠটি দেখো">
+      <svg id="vbar-svg" viewBox="0 0 150 26" width="150" height="26" aria-hidden="true"></svg>
+      <span class="vread" id="vread">০.০০ cm</span><span class="badges" id="badges">যন্ত্র: ০</span>
+    </div>
+  </header>
+
+  <div class="chapter-strip wrap">
+    <p class="cs-chapter"><a href="intro">নবম-দশম শ্রেণি · পদার্থবিজ্ঞান · প্রথম অধ্যায়: ভৌত রাশি এবং তাদের পরিমাপ Physical Quantities And Their Measurement</a></p>
+    <p class="cs-count">৯ অংশের ৬ নম্বর</p>
+  </div>
+  <main id="main">
+
+    <section id="tools" class="block lesson-part" aria-labelledby="tools-title">
+      <div class="wrap">
+        <p class="part-tag">১.৬</p>
+        <h2 id="tools-title">পরিমাপের যন্ত্রপাতি (Measuring Instruments)</h2>
+        <p>মিটার স্কেলে সাধারণত মিলিমিটার পর্যন্ত দাগ থাকে, তাই 0.364 m (৩৬ সেমি ৪ মিমি) পর্যন্ত মাপা যায় — 0.3643 m বলা যায় না। অন্য পাশে থাকে ইঞ্চির দাগ; এক ইঞ্চি = <b>2.54 cm</b>। আরও সূক্ষ্মভাবে মাপতে লাগে ভার্নিয়ার স্কেল।</p>
+
+        <div class="card u-m" id="vc-card">
+          <span class="stamp">যন্ত্র পেলে</span>
+          <h3>স্লাইড বা ভার্নিয়ার ক্যালিপার্স (চিত্র ১.০৬, ১.০৭)</h3>
+          <p>৯ মিলিমিটার দৈর্ঘ্যকে ভার্নিয়ারে দশ ভাগ করা হয়েছে — প্রতি ভাগ 9/10 mm, অর্থাৎ ১ মিলিমিটার থেকে 1/10 mm কম। ভার্নিয়ারের শুরু যত সংখ্যক 1/10 mm সরে থাকবে, তত নম্বর দাগটি মূল স্কেলের কোনো দাগের সাথে মিলে যাবে (<b>সমপাতন</b>)।</p>
+          <div class="tabs" id="vc-mode" role="tablist" aria-label="ধরন"></div>
+          <svg id="vc-svg" class="figbox" viewBox="0 0 640 240" role="img" aria-label="ভার্নিয়ার ক্যালিপার্স: মূল স্কেল, ভার্নিয়ার স্কেল ও চোয়ালের মাঝে বস্তু; যে দাগ মিলেছে তা উজ্জ্বল"></svg>
+          <div class="slider-row" id="vc-row"><label for="vc-r">বস্তুর দৈর্ঘ্য</label><input type="range" id="vc-r" min="0" max="400" value="103"></div>
+          <div class="conv" id="vc-quiz" hidden><label for="vc-ans">তোমার পাঠ (cm):</label><input type="number" id="vc-ans" step="0.01" min="0" max="5"><button class="btn btn-main" type="button" id="vc-check">যাচাই</button><button class="btn" type="button" id="vc-new">নতুন বস্তু</button></div>
+          <div class="work" id="vc-work" aria-live="polite"></div>
+          <div class="remember"><p class="tt">সূত্র</p><p><b>ভার্নিয়ার ধ্রুবক</b> (Vernier Constant, VC) = মূল স্কেলের ক্ষুদ্রতম ভাগ ÷ ভার্নিয়ারের ভাগসংখ্যা = 1 mm/10 = 0.1 mm = 0.0001 m।<br>দৈর্ঘ্য = প্রধান স্কেল পাঠ M + (ভার্নিয়ার সমপাতন V × VC)।</p></div>
+        </div>
+
+        <div class="grid2">
+          <div class="card u-K" id="sg-card">
+            <span class="stamp">যন্ত্র পেলে</span>
+            <h3>স্ক্রু-গেইজ (Screw Gauge)</h3>
+            <p>পুরো একবার ঘোরালে স্ক্রু যতটুকু (ধরো 1 mm) এগোয় তা <b>পিচ (pitch)</b>। বৃত্তাকার অংশটি সমান ১০০ ভাগে ভাগ করা — প্রতি ঘর ঘোরালে পিচের ১/১০০ ভাগ এগোয়: 1/100 mm = <b>0.01 mm</b> — এটাই স্ক্রু-গেইজের <strong>ন্যূনাঙ্ক</strong>।</p>
+            <div class="slider-row"><label for="sg-r">থিম্বল ঘোরাও</label><input type="range" id="sg-r" min="0" max="800" value="237"></div>
+            <svg id="sg-svg" class="figbox" viewBox="0 0 360 200" role="img" aria-label="স্ক্রু-গেইজের রৈখিক স্কেল ও বৃত্তাকার স্কেল"></svg>
+            <p class="work" id="sg-work" aria-live="polite"></p>
+          </div>
+          <div class="card u-s" id="sw-card">
+            <span class="stamp">যন্ত্র পেলে</span>
+            <h3>১.৬.৩ থামা ঘড়ি: তুমি কত নিখুঁত?</h3>
+            <p>স্টপ ওয়াচ যত সূক্ষ্মভাবে সময় মাপে, হাত দিয়ে আমরা তত সূক্ষ্মভাবে শুরু বা থামাতে পারি না। চেষ্টা করো ঠিক <b>৫.০০ সেকেন্ডে</b> থামাতে (ঘড়ি ৩ সেকেন্ড পর লুকিয়ে যাবে)।</p>
+            <svg id="sw-svg" class="figbox" viewBox="0 0 360 170" role="img" aria-label="ডিজিটাল থামা ঘড়ি"></svg>
+            <div class="row-btns"><button class="btn btn-main" type="button" id="sw-btn">শুরু</button></div>
+            <p class="work" id="sw-work" aria-live="polite"></p>
+            <p class="small muted"><b>১.৬.২ ব্যালান্স:</b> ভর সরাসরি মাপা যায় না — ওজন মেপে ভর বের করা হয়। আগে নিক্তিতে বাটখারার সাথে তুলনা করা হতো; এখন ডিজিটাল ব্যালান্সের সেন্সর নিখুঁতভাবে ভর দেখায় (চিত্র ১.০৯)।</p>
+          </div>
+        </div>
+
+        <div class="card u-A" id="inv-card">
+          <span class="stamp">যন্ত্র পেলে</span>
+          <h3>অনুসন্ধান ১.০১: ম্যাচবাক্সের আয়তন</h3>
+          <p>উদ্দেশ্য: স্লাইড ক্যালিপার্স দিয়ে ম্যাচবাক্সের দৈর্ঘ্য, প্রস্থ ও উচ্চতা মেপে আয়তন বের করা (ক্যালিপার্স না থাকলে চিত্র ১.১১-এর মতো কাগজ দিয়ে বানিয়ে নাও — সেটি ইঞ্চিতে, সেমি পেতে 2.54 দিয়ে গুণ)। ভার্নিয়ারের শূন্য দাগ মূল স্কেলের যে দাগ <b>সম্পূর্ণ অতিক্রম</b> করেছে সেটিই M — কাছের দাগ নয়। নিচে তিনবার করে মাপা একটি নমুনা ছক।</p>
+          <div class="table-wrap"><table class="tbl" id="inv-table"></table></div>
+          <div class="row-btns"><button class="btn btn-main" type="button" id="inv-new">নতুন ম্যাচবাক্স মাপো</button></div>
+          <div class="work" id="inv-work" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="lesson-pager wrap" aria-label="এই অধ্যায়ের অংশগুলো">
+    <p class="lp-row"><a class="lp-prev" rel="prev" href="bhoutik-rashi-ebong-tader-porimap">← আগের অংশ: ১.৫: ভৌত রাশি এবং তাদের পরিমাপ</a><a class="lp-next" rel="next" href="porimaper-truti-o-nirbhulota">পরের অংশ: ১.৭: পরিমাপের ত্রুটি ও নির্ভুলতা →</a></p>
+    <p class="lp-label">এই অধ্যায়ের সব অংশ</p>
+    <ol class="lp-list">
+      <li><a href="intro">ভূমিকা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="podarthobigyan-o-tar-porisor">১.১–১.২: পদার্থবিজ্ঞান ও তার পরিসর</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="podarthobigyaner-kromobikash">১.৩: পদার্থবিজ্ঞানের ক্রমবিকাশ</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="podarthobigyaner-uddeshyo">১.৪: পদার্থবিজ্ঞানের উদ্দেশ্য</a></li>
+      <li><a href="bhoutik-rashi-ebong-tader-porimap">১.৫: ভৌত রাশি এবং তাদের পরিমাপ</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><span aria-current="page">১.৬: পরিমাপের যন্ত্রপাতি</span><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="porimaper-truti-o-nirbhulota">১.৭: পরিমাপের ত্রুটি ও নির্ভুলতা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="moulik-bonam-lobdho-rashi">এক নজরে: মৌলিক বনাম লব্ধ রাশি</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="mcq">নমুনা প্রশ্ন: অনুশীলন ও সারসংক্ষেপ</a></li>
+    </ol>
+  </nav>
+  <p class="credit wrap">তথ্যসূত্র: জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB), নবম-দশম শ্রেণি পদার্থবিজ্ঞান (২০২৬), প্রথম অধ্যায়।</p>
+
+  <script type="module" src="../assets/main.js"></script>
+  <script src="/shared/js/search.js" defer></script>
+  <script src="/shared/js/pwa.js" defer></script>
+  <script src="/account/report.js" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"36b93cb9ee4d4722b8a41215466a009f","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

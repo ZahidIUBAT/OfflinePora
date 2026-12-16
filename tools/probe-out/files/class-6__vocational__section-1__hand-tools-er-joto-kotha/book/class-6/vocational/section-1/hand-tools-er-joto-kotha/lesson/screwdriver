@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <script>/* cdn shim: scripts/lib/cdn-vocational.mjs */(function(){if(location.hostname!=='cdn.porashona.bd')return;var S='https://porashona.bd',V=/^\/(?:shared\/css|shared\/js|shared\/icons|shared\/i18n|account)\/|^\/book\/(?:class-6\/(?:vocational)|class-7\/(?:vocational)|class-9\/(?:agrobased\-food\-1|agrobased\-food\-2|building\-maintenance\-1|building\-maintenance\-2|general\-electronics\-1|general\-electronics\-2|wood\-working\-1|wood\-working\-2|automobile\-electric\-basics\-1|automobile\-electric\-basics\-2|it\-support\-iot\-basics\-1|it\-support\-iot\-basics\-2|civil\-construction\-safety\-1|civil\-construction\-safety\-2|mechanical\-drafting\-cad\-1|mechanical\-drafting\-cad\-2|civil\-drafting\-cad\-1|civil\-drafting\-cad\-2|apparel\-manufacturing\-basics\-1|apparel\-manufacturing\-basics\-2|dyeing\-printing\-finishing\-1|dyeing\-printing\-finishing\-2|electrical\-maintenance\-works\-1|electrical\-maintenance\-works\-2|farm\-machinery\-1|farm\-machinery\-2|fish\-culture\-breeding\-1|fish\-culture\-breeding\-2|food\-processing\-preservation\-1|food\-processing\-preservation\-2|general\-mechanics\-1|general\-mechanics\-2|livestock\-rearing\-farming\-1|livestock\-rearing\-farming\-2|machine\-operation\-basics\-1|machine\-operation\-basics\-2|poultry\-rearing\-farming\-1|poultry\-rearing\-farming\-2|patient\-care\-technique\-1|patient\-care\-technique\-2|general\-electrical\-works\-1|general\-electrical\-works\-2|plumbing\-pipe\-fittings\-1|plumbing\-pipe\-fittings\-2|refrigeration\-air\-conditioning\-1|refrigeration\-air\-conditioning\-2|fruit\-vegetable\-cultivation\-1|fruit\-vegetable\-cultivation\-2|weaving\-1|weaving\-2|welding\-fabrication\-1|welding\-fabrication\-2|architectural\-drafting\-cad\-1|architectural\-drafting\-cad\-2|knitting\-1|knitting\-2|shrimp\-culture\-breeding\-1|shrimp\-culture\-breeding\-2|engineering\-drawing|computer\-application\-1|agrobased\-food\-3|agrobased\-food\-4|building\-maintenance\-3|building\-maintenance\-4|general\-electronics\-3|general\-electronics\-4|wood\-working\-3|wood\-working\-4|automobile\-electric\-basics\-3|automobile\-electric\-basics\-4|it\-support\-iot\-basics\-3|it\-support\-iot\-basics\-4|civil\-construction\-safety\-3|civil\-construction\-safety\-4|mechanical\-drafting\-cad\-3|mechanical\-drafting\-cad\-4|civil\-drafting\-cad\-3|civil\-drafting\-cad\-4|apparel\-manufacturing\-basics\-3|apparel\-manufacturing\-basics\-4|dyeing\-printing\-finishing\-3|dyeing\-printing\-finishing\-4|electrical\-maintenance\-works\-3|electrical\-maintenance\-works\-4|farm\-machinery\-3|farm\-machinery\-4|fish\-culture\-breeding\-3|fish\-culture\-breeding\-4|food\-processing\-preservation\-3|food\-processing\-preservation\-4|general\-mechanics\-3|general\-mechanics\-4|livestock\-rearing\-farming\-3|livestock\-rearing\-farming\-4|machine\-operation\-basics\-3|machine\-operation\-basics\-4|poultry\-rearing\-farming\-3|poultry\-rearing\-farming\-4|patient\-care\-technique\-3|patient\-care\-technique\-4|general\-electrical\-works\-3|general\-electrical\-works\-4|plumbing\-pipe\-fittings\-3|plumbing\-pipe\-fittings\-4|refrigeration\-air\-conditioning\-3|refrigeration\-air\-conditioning\-4|fruit\-vegetable\-cultivation\-3|fruit\-vegetable\-cultivation\-4|weaving\-3|weaving\-4|welding\-fabrication\-3|welding\-fabrication\-4|architectural\-drafting\-cad\-3|architectural\-drafting\-cad\-4|knitting\-3|knitting\-4|shrimp\-culture\-breeding\-3|self\-employment\-entrepreneurship|computer\-application\-2|shrimp\-culture\-breeding\-4))\/|^\/5e\//;window.PB_SITE=S;function fix(u){try{var x=new URL(u,location.href);if(x.origin===location.origin&&!V.test(x.pathname))return S+x.pathname+x.search+x.hash}catch(e){}return null}var f=window.fetch;window.fetch=function(i,o){var s=typeof i==="string"||i instanceof URL,r=fix(s?String(i):i&&i.url);if(r){i=s?r:new Request(r,i);o=Object.assign({},o,{credentials:"include"})}return f.call(this,i,o)};function nav(e){var a=e.target&&e.target.closest&&e.target.closest("a[href]");if(!a||a.getAttribute("href").charAt(0)==="#")return;var r=fix(a.href);if(r)a.href=r}["click","auxclick","contextmenu"].forEach(function(t){document.addEventListener(t,nav,true)})})();</script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQNZPCRB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>অনুসন্ধানমূলক কাজ ২: ক্রু ড্রাইভার পরীক্ষা — হ্যান্ড টুলস এর যত কথা — ষষ্ঠ শ্রেণি কর্মমুখী প্রকৌশল শিক্ষা-১, অধ্যায় ১ — পড়াশোনা</title>
+  <meta name="description" content="ক্রু ড্রাইভার পরীক্ষা: ফ্লাট হেড আর স্টার হেড স্ক্রুর মাথা চিনে ঠিক ড্রাইভার বাছাই, কম্বাইন্ড সুইচের স্ক্রু পর্যবেক্ষণের কাজের ধারা আর বইয়ের ছক।">
+  <meta property="og:title" content="অনুসন্ধানমূলক কাজ ২: ক্রু ড্রাইভার পরীক্ষা — হ্যান্ড টুলস এর যত কথা — ষষ্ঠ শ্রেণি কর্মমুখী প্রকৌশল শিক্ষা-১, অধ্যায় ১ — পড়াশোনা">
+  <meta property="og:description" content="ক্রু ড্রাইভার পরীক্ষা: ফ্লাট হেড আর স্টার হেড স্ক্রুর মাথা চিনে ঠিক ড্রাইভার বাছাই, কম্বাইন্ড সুইচের স্ক্রু পর্যবেক্ষণের কাজের ধারা আর বইয়ের ছক।">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="bn_BD">
+  <link rel="canonical" href="https://cdn.porashona.bd/book/class-6/vocational/section-1/hand-tools-er-joto-kotha/lesson/screwdriver">
+  <meta property="og:site_name" content="পড়াশোনা">
+  <meta property="og:url" content="https://cdn.porashona.bd/book/class-6/vocational/section-1/hand-tools-er-joto-kotha/lesson/screwdriver">
+  <meta property="og:image" content="https://porashona.bd/shared/og/class-6-vocational-1.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="অনুসন্ধানমূলক কাজ ২: ক্রু ড্রাইভার পরীক্ষা — হ্যান্ড টুলস এর যত কথা — ষষ্ঠ শ্রেণি কর্মমুখী প্রকৌশল শিক্ষা-১, অধ্যায় ১ — পড়াশোনা">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#d9482b">
+  <link rel="prev" href="/book/class-6/vocational/section-1/hand-tools-er-joto-kotha/lesson/shreni">
+  <link rel="next" href="/book/class-6/vocational/section-1/hand-tools-er-joto-kotha/lesson/dokan">
+  <link rel="icon" type="image/svg+xml" href="../../../../../../shared/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="../../../../../../shared/css/base.css">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+  <meta name="pb-points" content="screw">
+  <link rel="apple-touch-icon" href="https://porashona.bd/shared/icons/pwa/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="পড়াশোনা">
+</head>
+<body data-lesson="screwdriver">
+  <a class="skip" href="#main">মূল পাঠে যাও</a>
+
+  <header class="topbar">
+    <nav class="crumbs" aria-label="অবস্থান">
+      <a href="../../../../../../#shelf">পড়াশোনা</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-6">শ্রেণি ৬</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-6/vocational">কর্মমুখী প্রকৌশল</a><span aria-hidden="true">›</span>
+      <a href="intro">অধ্যায় ১</a><span aria-hidden="true">›</span><span aria-current="page">অনুসন্ধানমূলক কাজ ২: ক্রু ড্রাইভার পরীক্ষা</span>
+    </nav>
+    <div class="level" title="প্রতিটি কাজ শেষ করলে অ্যালবামে একটি করে নতুন স্টিকার লাগবে">
+      <svg class="album-mini" id="album-mini" viewBox="0 0 60 40" aria-hidden="true"></svg>
+      <span id="level-txt">স্টিকার: ০/১৯</span>
+    </div>
+  </header>
+
+  <div class="chapter-strip wrap">
+    <p class="cs-chapter"><a href="intro">ষষ্ঠ শ্রেণি · কর্মমুখী প্রকৌশল শিক্ষা-১ · প্রথম অধ্যায়: হ্যান্ড টুলস এর যত কথা</a></p>
+    <p class="cs-count">১৫ অংশের ১০ নম্বর</p>
+  </div>
+  <main id="main">
+
+    <section id="s-screw" class="block wrap" aria-labelledby="s-screw-title">
+      <p class="part-tag">অনুসন্ধানমূলক কাজ ২</p>
+      <h2 id="s-screw-title">ক্রু ড্রাইভার পরীক্ষা</h2>
+      <p>স্ক্রু আটকানো বা খোলার জন্য ক্রু ড্রাইভার ব্যবহার করা হয়। স্ক্রুর মাথার আকারের উপর ভিত্তি করে ক্রু ড্রাইভার দুই ধরনের: <strong>ফ্লাট</strong> আর <strong>স্টার</strong>।</p>
+      <div id="screw-svg" class="screw-wrap"></div>
+      <h3 class="sub-title">কাজের ধারা</h3>
+      <ul class="num-list">
+        <li>ওয়ার্কশপ থেকে একটি কম্বাইন্ড সুইচ সংগ্রহ করো।</li>
+        <li>সুইচটি পর্যবেক্ষণ করে দেখো, এতে কী কী ধরনের স্ক্রু ব্যবহার করা হয়েছে।</li>
+        <li>স্ক্রুগুলো খোলো।</li>
+        <li>কোন ধরনের স্ক্রু খুলতে কোন ধরনের ক্রু ড্রাইভার ব্যবহার করেছ, তা খাতায় লেখো।</li>
+      </ul>
+      <div id="screw-tasks" class="tasks"></div>
+      <details class="qa card">
+        <summary>বইয়ের ছক: স্ক্রুর ধরন ও ক্রু ড্রাইভার (আমাদের উত্তর)</summary>
+        <div class="tbl-wrap"><table class="tbl">
+          <thead><tr><th>স্ক্রুর ধরন</th><th>ক্রু ড্রাইভারের ধরন</th></tr></thead>
+          <tbody>
+            <tr><th>ফ্লাট হেড স্ক্রু</th><td>ফ্লাট ড্রাইভার</td></tr>
+            <tr><th>স্টার হেড স্ক্রু</th><td>স্টার ড্রাইভার</td></tr>
+          </tbody>
+        </table></div>
+        <p>বইয়ের প্রশ্ন: বাড়িতে কী কী ধরনের ক্রু ড্রাইভার দেখেছ? এই খেলায় দুটো ধরনই চেনা হলো; তোমার বাড়ির ড্রাইভার মিলিয়ে নাও।</p>
+      </details>
+    </section>
+  </main>
+
+  <nav class="lesson-pager wrap" aria-label="এই অধ্যায়ের অংশগুলো">
+    <p class="lp-row"><a class="lp-prev" rel="prev" href="shreni">← আগের অংশ: অনুসন্ধানমূলক কাজ ১: হ্যান্ড টুলসের চার শ্রেণি</a><a class="lp-next" rel="next" href="dokan">পরের অংশ: অনুসন্ধানমূলক কাজ ৩: দোকান পরিদর্শন →</a></p>
+    <p class="lp-label">এই অধ্যায়ের সব অংশ</p>
+    <ol class="lp-list">
+      <li><a href="intro">ভূমিকা</a></li>
+      <li><a href="hand-tools-ki">হ্যান্ড টুলস কী</a></li>
+      <li><a href="chini-chobi">ছবি দেখে টুলস চেনো</a></li>
+      <li><a href="mapo-o-dag">মাপো ও দাগ দাও</a></li>
+      <li><a href="kato-o-aghat">কাটো ও আঘাত করো</a></li>
+      <li><a href="dhoro-o-aato">ধরো, আঁটো ও খোলো</a></li>
+      <li><a href="ghoso-chhidro-khodai">ঘষো, ছিদ্র করো ও খোদাই</a></li>
+      <li><a href="nirman-o-brush">নির্মাণের টুলস ও ব্রাশ</a></li>
+      <li><a href="shreni">অনুসন্ধানমূলক কাজ ১: হ্যান্ড টুলসের চার শ্রেণি</a></li>
+      <li><span aria-current="page">অনুসন্ধানমূলক কাজ ২: ক্রু ড্রাইভার পরীক্ষা</span></li>
+      <li><a href="dokan">অনুসন্ধানমূলক কাজ ৩: দোকান পরিদর্শন</a></li>
+      <li><a href="kathher-self">জব ১: কাঠের সেলফ তৈরি</a></li>
+      <li><a href="sangrokkhon">সংরক্ষণ ও সতর্কতা</a></li>
+      <li><a href="tulona">এক নজরে: টেপ ও শ্রেণি</a></li>
+      <li><a href="mcq">অনুশীলনী: যাচাই ও সারসংক্ষেপ</a></li>
+    </ol>
+  </nav>
+  <p class="credit wrap">তথ্যসূত্র: জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB), ষষ্ঠ শ্রেণি কর্মমুখী প্রকৌশল শিক্ষা-১ (২০২৬), প্রথম অধ্যায়।</p>
+
+  <script type="module" src="../assets/main.js"></script>
+  <script src="/shared/js/search.js" defer></script>
+  <script src="/shared/js/pwa.js" defer></script>
+  <script src="/account/report.js" defer></script>
+</body>
+</html>

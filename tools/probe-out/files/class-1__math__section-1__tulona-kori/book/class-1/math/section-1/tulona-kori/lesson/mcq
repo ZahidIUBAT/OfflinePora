@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQNZPCRB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ছবিতে যাচাই ও সারসংক্ষেপ — তুলনা করি — প্রথম শ্রেণি গণিত, অধ্যায় ১ — পড়াশোনা</title>
+  <meta name="description" content="তুলনা করি অধ্যায়ের ছবি-কুইজ: ঠিক ছবিতে চাপ দিয়ে কম-বেশি, ছোট-বড়ো, খাটো-লম্বা, কাছে-দূরে আর হালকা-ভারি যাচাই করো, সঙ্গে আজ যা শিখলাম।">
+  <meta property="og:title" content="ছবিতে যাচাই ও সারসংক্ষেপ — তুলনা করি — প্রথম শ্রেণি গণিত, অধ্যায় ১ — পড়াশোনা">
+  <meta property="og:description" content="তুলনা করি অধ্যায়ের ছবি-কুইজ: ঠিক ছবিতে চাপ দিয়ে কম-বেশি, ছোট-বড়ো, খাটো-লম্বা, কাছে-দূরে আর হালকা-ভারি যাচাই করো, সঙ্গে আজ যা শিখলাম।">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="bn_BD">
+  <link rel="canonical" href="https://porashona.bd/book/class-1/math/section-1/tulona-kori/lesson/mcq">
+  <meta property="og:site_name" content="পড়াশোনা">
+  <meta property="og:url" content="https://porashona.bd/book/class-1/math/section-1/tulona-kori/lesson/mcq">
+  <meta property="og:image" content="https://porashona.bd/shared/og/class-1-math-1.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ছবিতে যাচাই ও সারসংক্ষেপ — তুলনা করি — প্রথম শ্রেণি গণিত, অধ্যায় ১ — পড়াশোনা">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#fff6d8">
+  <link rel="prev" href="/book/class-1/math/section-1/tulona-kori/lesson/kheli">
+  <link rel="icon" type="image/svg+xml" href="../../../../../../shared/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="../../../../../../shared/css/base.css">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+  <meta name="pb-points" content="quiz">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/shared/icons/pwa/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="পড়াশোনা">
+</head>
+<body data-lesson="mcq">
+  <a class="skip" href="#main">মূল পাঠে যাও</a>
+
+  <header class="topbar">
+    <nav class="crumbs" aria-label="অবস্থান">
+      <a href="../../../../../../#shelf">পড়াশোনা</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-1">শ্রেণি ১</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-1/math">গণিত</a><span aria-hidden="true">›</span>
+      <a href="intro">অধ্যায় ১</a><span aria-hidden="true">›</span><span aria-current="page">ছবিতে যাচাই ও সারসংক্ষেপ</span>
+    </nav>
+    <div class="tb-tools">
+      <button type="button" class="snd" id="snd" aria-pressed="false" title="খেলার ছোট্ট শব্দ চালু বা বন্ধ করো">
+        <svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-speaker"/></svg><span id="snd-txt">শব্দ বন্ধ</span>
+      </button>
+      <div class="star-jar" title="প্রতিটি খেলা শেষ করলে টুটুর বয়ামে একটি তারা জমে">
+        <svg class="jar" viewBox="0 0 40 40" aria-hidden="true"><g id="jar-stars"></g><path d="M9 9 H31 V12 Q35 14 35 20 V33 Q35 37 31 37 H9 Q5 37 5 33 V20 Q5 14 9 12 Z" fill="none" stroke="#2a2246" stroke-width="2.2" stroke-linejoin="round"/><rect x="8" y="4" width="24" height="6" rx="2" fill="#22b8a0" stroke="#2a2246" stroke-width="2"/></svg>
+        <span id="jar-txt">তারা: ০</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="chapter-strip wrap">
+    <p class="cs-chapter"><a href="intro">প্রথম শ্রেণি · প্রাথমিক গণিত · প্রথম অধ্যায়: তুলনা করি</a></p>
+    <p class="cs-count">৭ অংশের ৭ নম্বর</p>
+  </div>
+  <main id="main">
+
+    <section id="quiz" class="block lesson-part" aria-labelledby="quiz-title">
+      <div class="wrap">
+        <p class="part-tag">যাচাই</p>
+        <h2 id="quiz-title" class="sec-title">ছবিতে চাপ দাও</h2>
+        <p class="hint">ঠিক ছবিটি বেছে নাও। ভুল হলে আবার চেষ্টা করো।</p>
+        <div class="pq" id="pq"></div>
+        <p class="score-pill" id="score-pill" aria-live="polite">তারা: ০ / ৮</p>
+      </div>
+    </section>
+
+    <section id="summary" class="block lesson-part" aria-labelledby="summary-title">
+      <div class="wrap">
+        <h2 id="summary-title" class="sec-title">আজ যা শিখলাম</h2>
+        <ul class="recap">
+          <li class="g-coral"><span class="pic-slot" data-pic="glass" data-level=".9"></span><span>বেশি ভরা — <b>বেশি</b>, অল্প — <b>কম</b>।</span></li>
+          <li class="g-sun"><span class="pic-slot" data-pic="ball" data-s=".9"></span><span>বড়ো বল, ছোট বল — <b>ছোট-বড়ো</b>।</span></li>
+          <li class="g-mint"><span class="pic-slot" data-pic="palm"></span><span>উঁচু গাছ <b>লম্বা</b>, নিচু গাছ <b>খাটো</b>।</span></li>
+          <li class="g-sky"><span class="pic-slot" data-pic="rickshaw"></span><span>পাশেই — <b>কাছে</b>, অনেক পথ — <b>দূরে</b>।</span></li>
+          <li class="g-grape"><span class="pic-slot" data-pic="jackfruit" data-s=".9"></span><span>কাঁঠাল <b>ভারি</b>, পালক <b>হালকা</b>।</span></li>
+        </ul>
+        <div class="bye"><span class="tutu-slot tutu-big" data-mood="happy" aria-hidden="true"></span><p class="big-line">শাবাশ! এবার চারপাশে তুলনা করো।</p></div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="lesson-pager wrap" aria-label="এই অধ্যায়ের অংশগুলো">
+    <p class="lp-row"><a class="lp-prev" rel="prev" href="kheli">← আগের অংশ: শব্দ-জোড়া ও খেলা</a><a class="lp-next" href="../../../../../../book/class-1/math/section-2/gonona/lesson/intro">পরের অধ্যায়: গণনা →</a></p>
+    <p class="lp-label">এই অধ্যায়ের সব অংশ</p>
+    <ol class="lp-list">
+      <li><a href="intro">ভূমিকা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="kom-beshi">কম-বেশি</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="choto-boro-khato-lomba">ছোট-বড়ো, খাটো-লম্বা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="kache-dure">কাছে-দূরে</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="halka-bhari">হালকা-ভারি</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="kheli">শব্দ-জোড়া ও খেলা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><span aria-current="page">ছবিতে যাচাই ও সারসংক্ষেপ</span></li>
+    </ol>
+  </nav>
+  <p class="credit wrap">তথ্যসূত্র: জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB), প্রথম শ্রেণি প্রাথমিক গণিত (২০২৬), প্রথম অধ্যায়।</p>
+
+  <script type="module" src="../assets/main.js"></script>
+  <script src="/shared/js/search.js" defer></script>
+  <script src="/shared/js/pwa.js" defer></script>
+  <script src="/account/report.js" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"36b93cb9ee4d4722b8a41215466a009f","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQNZPCRB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>১.১: অঙ্কপাতন ও স্থানীয় মান — স্বাভাবিক সংখ্যা ও ভগ্নাংশ — ষষ্ঠ শ্রেণি গণিত, অধ্যায় ১ — পড়াশোনা</title>
+  <meta name="description" content="অঙ্কপাতন ও স্থানীয় মান: দশটি অঙ্ক, স্বকীয় মান আর দশ-গুণোত্তর রীতিতে প্রতিটি স্থানের মান — সংখ্যা লিখে নিজেই ঘরগুলো দেখো।">
+  <meta property="og:title" content="১.১: অঙ্কপাতন ও স্থানীয় মান — স্বাভাবিক সংখ্যা ও ভগ্নাংশ — ষষ্ঠ শ্রেণি গণিত, অধ্যায় ১ — পড়াশোনা">
+  <meta property="og:description" content="অঙ্কপাতন ও স্থানীয় মান: দশটি অঙ্ক, স্বকীয় মান আর দশ-গুণোত্তর রীতিতে প্রতিটি স্থানের মান — সংখ্যা লিখে নিজেই ঘরগুলো দেখো।">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="bn_BD">
+  <link rel="canonical" href="https://porashona.bd/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/ongkopaton-o-sthaniyo-man">
+  <meta property="og:site_name" content="পড়াশোনা">
+  <meta property="og:url" content="https://porashona.bd/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/ongkopaton-o-sthaniyo-man">
+  <meta property="og:image" content="https://porashona.bd/shared/og/class-6-math-1.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="১.১: অঙ্কপাতন ও স্থানীয় মান — স্বাভাবিক সংখ্যা ও ভগ্নাংশ — ষষ্ঠ শ্রেণি গণিত, অধ্যায় ১ — পড়াশোনা">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f7f1e1">
+  <link rel="prev" href="/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/intro">
+  <link rel="next" href="/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/deshiyo-o-antorjatik-riti">
+  <link rel="icon" type="image/svg+xml" href="../../../../../../shared/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="../../../../../../shared/css/base.css">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+  <meta name="pb-points" content="pv">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/shared/icons/pwa/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="পড়াশোনা">
+</head>
+<body data-lesson="ongkopaton-o-sthaniyo-man">
+  <a class="skip" href="#main">মূল পাঠে যাও</a>
+
+  <header class="topbar">
+    <nav class="crumbs" aria-label="অবস্থান">
+      <a href="../../../../../../#shelf">পড়াশোনা</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-6">শ্রেণি ৬</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-6/math">গণিত</a><span aria-hidden="true">›</span>
+      <a href="intro">অধ্যায় ১</a><span aria-hidden="true">›</span><span aria-current="page">১.১: অঙ্কপাতন ও স্থানীয় মান</span>
+    </nav>
+    <div class="stampbar" title="প্রতিটি কাজ শেষ করলে খাতায় একটি সিল পড়ে">
+      <svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-pencil"/></svg>
+      <span id="stamps">খাতায় ০টি সিল</span>
+    </div>
+  </header>
+
+  <div class="chapter-strip wrap">
+    <p class="cs-chapter"><a href="intro">ষষ্ঠ শ্রেণি · গণিত · প্রথম অধ্যায়: স্বাভাবিক সংখ্যা ও ভগ্নাংশ</a></p>
+    <p class="cs-count">১৪ অংশের ২ নম্বর</p>
+  </div>
+  <main id="main">
+
+    <section id="s-ankopaton" class="block wrap lesson-part" aria-labelledby="t11">
+      <p class="part-tag">পাতা ১ · ১.১</p>
+      <h2 id="t11">অঙ্কপাতন ও স্থানীয় মান</h2>
+      <p>১, ২, ৩, ৪, ৫, ৬, ৭, ৮, ৯, ০ — এই দশটি প্রতীককে <strong>অঙ্ক</strong> বলে। এগুলো নিজেরাও সংখ্যা। শূন্য ছাড়া বাকিগুলো স্বাভাবিক সংখ্যা। প্রথম নয়টিকে <strong>সার্থক অঙ্ক</strong> আর শেষেরটিকে শূন্য বলে। প্রতিটি অঙ্কের একটি <strong>স্বকীয় বা নিজস্ব মান</strong> আছে।</p>
+      <p>৯ অপেক্ষা বড় সব সংখ্যাই দুই বা ততোধিক অঙ্ক পাশাপাশি বসিয়ে লেখা হয়।</p>
+      <div class="def"><b>অঙ্কপাতন:</b> কোনো সংখ্যা অঙ্ক দ্বারা লেখাকে অঙ্কপাতন বলে।</div>
+      <p>এই রীতি দশ-ভিত্তিক, তাই একে <strong>দশমিক বা দশ-গুণোত্তর রীতি</strong> বলে। সর্বডানের অঙ্ক তার স্বকীয় মান প্রকাশ করে। ডান থেকে দ্বিতীয় স্থানের অঙ্ক তার দশগুণ (দশক), তৃতীয় স্থানের অঙ্ক শতগুণ (শতক)। এভাবে বামে এক এক স্থান সরলে মান দশগুণ হয়।</p>
+      <div class="def"><b>স্থানীয় মান:</b> সংখ্যায় ব্যবহৃত কোনো অঙ্ক তার অবস্থানের জন্য যে সংখ্যা প্রকাশ করে, তাকে ঐ অঙ্কের স্থানীয় মান বলে।</div>
+
+      <div class="widget sheet" id="pv-widget">
+        <h3><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-math"/></svg> স্থানীয় মানের তাক</h3>
+        <p class="small muted">তিনটি ৩ — কিন্তু তিনটির মান আলাদা! একটা সংখ্যা বেছে নাও অথবা নিজে লেখো, তারপর প্রতিটি অঙ্কে চাপ দাও।</p>
+        <div class="row-ctrl">
+          <div class="chips" id="pv-presets"></div>
+          <label class="inp">নিজের সংখ্যা: <input id="pv-input" inputmode="numeric" maxlength="7" value="৩৩৩" aria-label="সংখ্যা লেখো (সর্বোচ্চ ৭ অঙ্ক)"></label>
+        </div>
+        <div id="pv-board" class="pv-board" aria-live="polite"></div>
+        <p id="pv-expand" class="expand" aria-live="polite"></p>
+      </div>
+      <div class="remember"><b>মনে রাখো</b> একই অঙ্ক যত বামে বসে, তার স্থানীয় মান তত বড় — প্রতি ঘরে দশগুণ। ৩৩৩ = ৩ × ১০০ + ৩ × ১০ + ৩।</div>
+    </section>
+  </main>
+
+  <nav class="lesson-pager wrap" aria-label="এই অধ্যায়ের অংশগুলো">
+    <p class="lp-row"><a class="lp-prev" rel="prev" href="intro">← আগের অংশ: ভূমিকা</a><a class="lp-next" rel="next" href="deshiyo-o-antorjatik-riti">পরের অংশ: ১.২ – ১.৪: দেশীয় ও আন্তর্জাতিক রীতি →</a></p>
+    <p class="lp-label">এই অধ্যায়ের সব অংশ</p>
+    <ol class="lp-list">
+      <li><a href="intro">ভূমিকা</a></li>
+      <li><span aria-current="page">১.১: অঙ্কপাতন ও স্থানীয় মান</span><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="deshiyo-o-antorjatik-riti">১.২ – ১.৪: দেশীয় ও আন্তর্জাতিক রীতি</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="moulik-jougik-o-shohomoulik">১.৫ – ১.৬: মৌলিক, যৌগিক ও সহমৌলিক সংখ্যা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="bibhajyota">১.৭: বিভাজ্যতা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="goshagu-o-loshagu">১.৮ – ১.১০: গ.সা.গু. ও ল.সা.গু.</a></li>
+      <li><a href="shadharon-bhognangsho-o-tulona">১.১১ – ১.১২: সাধারণ ভগ্নাংশ ও তুলনা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="bhognangsher-jog-biyog-gun-bhag">১.১৩ – ১.১৫: ভগ্নাংশের যোগ, বিয়োগ, গুণ ও ভাগ</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="bhognangsher-goshagu-loshagu">১.১৬ – ১.১৮: ভগ্নাংশের গ.সা.গু. ও ল.সা.গু.</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="bhognangsher-shorolikoron">১.১৯: ভগ্নাংশের সরলীকরণ</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="doshomik-bhognangsho">১.২০ – ১.২৩: দশমিক ভগ্নাংশ</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="goshagu-na-loshagu">কখন গ.সা.গু., কখন ল.সা.গু.?</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="nije-kore-dekho">নিজে করে দেখো</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="mcq">অনুশীলনী: যাচাই ও সারসংক্ষেপ</a></li>
+    </ol>
+  </nav>
+  <p class="credit wrap">তথ্যসূত্র: জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB), ষষ্ঠ শ্রেণি গণিত (২০২৬), প্রথম অধ্যায়।</p>
+
+  <script type="module" src="../assets/main.js"></script>
+  <script src="/shared/js/search.js" defer></script>
+  <script src="/shared/js/pwa.js" defer></script>
+  <script src="/account/report.js" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"36b93cb9ee4d4722b8a41215466a009f","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

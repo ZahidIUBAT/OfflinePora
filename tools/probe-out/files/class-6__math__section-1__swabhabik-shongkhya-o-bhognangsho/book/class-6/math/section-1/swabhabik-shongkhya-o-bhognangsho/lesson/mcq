@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQNZPCRB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>অনুশীলনী: যাচাই ও সারসংক্ষেপ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ — ষষ্ঠ শ্রেণি গণিত, অধ্যায় ১ — পড়াশোনা</title>
+  <meta name="description" content="স্বাভাবিক সংখ্যা ও ভগ্নাংশ অধ্যায়ের বহুনির্বাচনি ও সৃজনশীল নমুনা প্রশ্নে নিজেকে যাচাই করো, সঙ্গে পুরো অধ্যায়ের সারসংক্ষেপ।">
+  <meta property="og:title" content="অনুশীলনী: যাচাই ও সারসংক্ষেপ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ — ষষ্ঠ শ্রেণি গণিত, অধ্যায় ১ — পড়াশোনা">
+  <meta property="og:description" content="স্বাভাবিক সংখ্যা ও ভগ্নাংশ অধ্যায়ের বহুনির্বাচনি ও সৃজনশীল নমুনা প্রশ্নে নিজেকে যাচাই করো, সঙ্গে পুরো অধ্যায়ের সারসংক্ষেপ।">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="bn_BD">
+  <link rel="canonical" href="https://porashona.bd/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/mcq">
+  <meta property="og:site_name" content="পড়াশোনা">
+  <meta property="og:url" content="https://porashona.bd/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/mcq">
+  <meta property="og:image" content="https://porashona.bd/shared/og/class-6-math-1.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="অনুশীলনী: যাচাই ও সারসংক্ষেপ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ — ষষ্ঠ শ্রেণি গণিত, অধ্যায় ১ — পড়াশোনা">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f7f1e1">
+  <link rel="prev" href="/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/nije-kore-dekho">
+  <link rel="icon" type="image/svg+xml" href="../../../../../../shared/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="../../../../../../shared/css/base.css">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+  <meta name="pb-points" content="quiz">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/shared/icons/pwa/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="পড়াশোনা">
+</head>
+<body data-lesson="mcq">
+  <a class="skip" href="#main">মূল পাঠে যাও</a>
+
+  <header class="topbar">
+    <nav class="crumbs" aria-label="অবস্থান">
+      <a href="../../../../../../#shelf">পড়াশোনা</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-6">শ্রেণি ৬</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-6/math">গণিত</a><span aria-hidden="true">›</span>
+      <a href="intro">অধ্যায় ১</a><span aria-hidden="true">›</span><span aria-current="page">অনুশীলনী: যাচাই ও সারসংক্ষেপ</span>
+    </nav>
+    <div class="stampbar" title="প্রতিটি কাজ শেষ করলে খাতায় একটি সিল পড়ে">
+      <svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-pencil"/></svg>
+      <span id="stamps">খাতায় ০টি সিল</span>
+    </div>
+  </header>
+
+  <div class="chapter-strip wrap">
+    <p class="cs-chapter"><a href="intro">ষষ্ঠ শ্রেণি · গণিত · প্রথম অধ্যায়: স্বাভাবিক সংখ্যা ও ভগ্নাংশ</a></p>
+    <p class="cs-count">১৪ অংশের ১৪ নম্বর</p>
+  </div>
+  <main id="main">
+
+    <section id="quiz" class="block wrap" aria-labelledby="quiz-title">
+      <p class="part-tag">অনুশীলনী ও নমুনা প্রশ্ন</p>
+      <h2 id="quiz-title">যাচাই করো</h2>
+      <div class="score-pill" id="score-pill" aria-live="polite">স্কোর: ০</div>
+      <h3 class="sub-title">বহুনির্বাচনি প্রশ্ন</h3>
+      <div id="mcq" class="mcq"></div>
+
+      <h3 class="sub-title">সংক্ষিপ্ত-উত্তর প্রশ্ন</h3>
+      <div class="qa">
+        <details><summary>১। সাত অঙ্কবিশিষ্ট কোন বৃহত্তম ও ক্ষুদ্রতম সংখ্যার প্রথমে ৭ এবং শেষে ৬ আছে?</summary><p>প্রথম ঘরে ৭ ও শেষ ঘরে ৬ বসিয়ে মাঝের পাঁচ ঘরে বৃহত্তমের জন্য ৯, ক্ষুদ্রতমের জন্য ০: বৃহত্তম ৭৯,৯৯,৯৯৬; ক্ষুদ্রতম ৭০,০০,০০৬।</p></details>
+        <details><summary>২। মৌলিক গুণনীয়কের সাহায্যে ১২ ও ৩০ এর গ.সা.গু. নির্ণয় করো।</summary><p>১২ = ২ × ২ × ৩, ৩০ = ২ × ৩ × ৫। সাধারণ মৌলিক গুণনীয়ক ২ ও ৩ → গ.সা.গু. = ২ × ৩ = ৬।</p></details>
+        <details><summary>৩। ১০<span class="fr"><i>৫</i><i>১৪</i></span> এবং ৩৮<span class="fr"><i>১১</i><i>২১</i></span> এর যোগফলের সঙ্গে কত যোগ করলে সংখ্যাটি ১০০ হবে?</summary><p>হরের ল.সা.গু. ৪২: ১০<span class="fr"><i>১৫</i><i>৪২</i></span> + ৩৮<span class="fr"><i>২২</i><i>৪২</i></span> = ৪৮<span class="fr"><i>৩৭</i><i>৪২</i></span>। ১০০ − ৪৮<span class="fr"><i>৩৭</i><i>৪২</i></span> = ৫১<span class="fr"><i>৫</i><i>৪২</i></span>।</p></details>
+        <details><summary>৪। ৩ ইঞ্চি সমান ৭.৬২ সেমি হলে, ৯.৫ ইঞ্চি সমান কত সেমি?</summary><p>১ ইঞ্চি = ৭.৬২ ÷ ৩ = ২.৫৪ সেমি। ৯.৫ ইঞ্চি = ২.৫৪ × ৯.৫ = ২৪.১৩ সেমি।</p></details>
+        <details><summary>৫। (অনুশীলনী ১.২) ৩০ থেকে ৭০ এর মধ্যকার মৌলিক সংখ্যাগুলো লেখো।</summary><p>৩১, ৩৭, ৪১, ৪৩, ৪৭, ৫৩, ৫৯, ৬১, ৬৭ (ওপরের ছাঁকনিতে মিলিয়ে দেখো)।</p></details>
+        <details><summary>৬। (অনুশীলনী ১.২) ৩, ০, ৫, ২, ৭ দিয়ে গঠিত বৃহত্তম সংখ্যাটি ৪ ও ৫ দ্বারা বিভাজ্য কি না যাচাই করো।</summary><p>বৃহত্তম সংখ্যা ৭৫৩২০। শেষ অঙ্ক ০ → ৫ দ্বারা বিভাজ্য। শেষ দুই অঙ্কে ২০, যা ৪ দ্বারা বিভাজ্য → ৪ দ্বারাও বিভাজ্য।</p></details>
+        <details><summary>৭। (অনুশীলনী ১.৩) কোন বৃহত্তম সংখ্যা দিয়ে ১০০ ও ১৮৪ কে ভাগ করলে প্রত্যেক ক্ষেত্রে ভাগশেষ ৪ থাকবে?</summary><p>১০০ − ৪ = ৯৬, ১৮৪ − ৪ = ১৮০। ৯৬ ও ১৮০ এর গ.সা.গু. = ১২। উত্তর: ১২।</p></details>
+        <details><summary>৮। (অনুশীলনী ১.৩) দুইটি সংখ্যার গুণফল ৩৩৮০ এবং গ.সা.গু. ১৩ হলে, ল.সা.গু. কত?</summary><p>গুণফল = গ.সা.গু. × ল.সা.গু. → ল.সা.গু. = ৩৩৮০ ÷ ১৩ = ২৬০।</p></details>
+        <details><summary>৯। (অনুশীলনী ১.৩) একটি লোহার পাত ৬৭২ সেমি ও একটি তামার পাত ৯৬০ সেমি লম্বা। দুটিকে একই মাপের সবচেয়ে বড় টুকরায় কাটলে প্রতিটি টুকরা কত বড় হবে, আর মোট কয়টি টুকরা হবে?</summary><p>৬৭২ ও ৯৬০ এর গ.সা.গু. = ৯৬। প্রতিটি টুকরা ৯৬ সেমি; লোহার পাত ৬৭২ ÷ ৯৬ = ৭ টুকরা, তামার পাত ৯৬০ ÷ ৯৬ = ১০ টুকরা।</p></details>
+        <details><summary>১০। (অনুশীলনী ১.৬) একটি বাঁশের ০.১৫ অংশ কাদায় ও ০.৬৫ অংশ পানিতে আছে। পানির উপরে বাঁশটির দৈর্ঘ্য ৪ মিটার হলে সম্পূর্ণ বাঁশটির দৈর্ঘ্য কত?</summary><p>কাদা ও পানিতে ০.১৫ + ০.৬৫ = ০.৮০ অংশ; পানির উপরে ১ − ০.৮০ = ০.২০ অংশ = ৪ মিটার। সম্পূর্ণ বাঁশ = ৪ ÷ ০.২০ = ২০ মিটার।</p></details>
+        <details><summary>১১। (অনুশীলনী ১.৬) একটি গাড়ি ঘণ্টায় ৪৫.৬ কিলোমিটার যায়। ৩১৯.২ কিলোমিটার যেতে কত ঘণ্টা লাগবে?</summary><p>৩১৯.২ ÷ ৪৫.৬ = ৩১৯২ ÷ ৪৫৬ = ৭ ঘণ্টা।</p></details>
+      </div>
+
+      <h3 class="sub-title">সৃজনশীল প্রশ্ন</h3>
+      <article class="cq sheet">
+        <p class="cq-stem">একটি খুঁটির <span class="fr"><i>৯</i><i>২৫</i></span> অংশ কাদায় ও <span class="fr"><i>৭</i><i>২০</i></span> অংশ পানিতে আছে। পানির উপরে খুঁটিটির দৈর্ঘ্য ২৯ মিটার।</p>
+        <svg class="cq-fig" id="cq-fig" viewBox="0 0 520 220" role="img" aria-label="পুকুরে দাঁড়ানো একটি খুঁটি: নিচে কাদা ৩৬ ভাগ, মাঝে পানি ৩৫ ভাগ, উপরে ২৯ মিটার"></svg>
+        <ol class="cq-parts">
+          <li><details><summary>ক. ০.১৫ কে সাধারণ ভগ্নাংশে প্রকাশ করো।</summary><p>০.১৫ = <span class="fr"><i>১৫</i><i>১০০</i></span> = <span class="fr"><i>৩</i><i>২০</i></span>।</p></details></li>
+          <li><details><summary>খ. সম্পূর্ণ খুঁটিটির দৈর্ঘ্য নির্ণয় করো।</summary><p>কাদা ও পানিতে মোট <span class="fr"><i>৯</i><i>২৫</i></span> + <span class="fr"><i>৭</i><i>২০</i></span> = <span class="fr"><i>৩৬ + ৩৫</i><i>১০০</i></span> = <span class="fr"><i>৭১</i><i>১০০</i></span> অংশ। পানির উপরে ১ − <span class="fr"><i>৭১</i><i>১০০</i></span> = <span class="fr"><i>২৯</i><i>১০০</i></span> অংশ = ২৯ মিটার। তাই ১ অংশ = ২৯ × <span class="fr"><i>১০০</i><i>২৯</i></span> = ১০০ মিটার। সম্পূর্ণ খুঁটি <b>১০০ মিটার</b>।</p></details></li>
+          <li><details><summary>গ. উদ্দীপকের ভগ্নাংশদ্বয়কে সমহরবিশিষ্ট ভগ্নাংশে প্রকাশ করে পানি ও কাদায় খুঁটিটির কোন অংশের দৈর্ঘ্য বেশি তা নির্ণয় করো।</summary><p>হর ২৫ ও ২০ এর ল.সা.গু. ১০০: কাদায় <span class="fr"><i>৯</i><i>২৫</i></span> = <span class="fr"><i>৩৬</i><i>১০০</i></span>, পানিতে <span class="fr"><i>৭</i><i>২০</i></span> = <span class="fr"><i>৩৫</i><i>১০০</i></span>। সমহর হওয়ায় লব বড় যার সে বড় — ৩৬ &gt; ৩৫, তাই <b>কাদায় থাকা অংশ বেশি</b> (১০০ মিটারের খুঁটিতে কাদায় ৩৬ মি, পানিতে ৩৫ মি — ১ মিটার বেশি)।</p></details></li>
+        </ol>
+      </article>
+      <p class="small muted">বইয়ের উত্তরমালা (পৃ. ১৫০–১৫১) দিয়ে অনুশীলনীর উত্তর মেলানো হয়েছে। নমুনা প্রশ্নের উত্তর বইয়ে নেই — সেগুলো আমাদের করা; শিক্ষকের সাথে মিলিয়ে নিও।</p>
+    </section>
+
+    <section id="summary" class="block wrap" aria-labelledby="summary-title">
+      <div class="sheet summary" data-reveal>
+        <h2 id="summary-title">এক নজরে অধ্যায় ১</h2>
+        <ul>
+          <li>অঙ্ক দশটি; অঙ্ক দিয়ে সংখ্যা লেখাই অঙ্কপাতন। বামে এক ঘর সরলে স্থানীয় মান দশগুণ।</li>
+          <li>দেশীয় রীতিতে কমা: ডান থেকে ৩ অঙ্ক, তারপর ২ অঙ্ক পর পর; আন্তর্জাতিক রীতিতে ৩ অঙ্ক পর পর। ১ মিলিয়ন = ১০ লক্ষ, ১ বিলিয়ন = ১০০ কোটি।</li>
+          <li>মৌলিক সংখ্যার গুণনীয়ক শুধু ১ ও সে নিজে; সাধারণ গুণনীয়ক শুধু ১ হলে সংখ্যাগুলো সহমৌলিক।</li>
+          <li>বিভাজ্যতা: ২, ৫ → শেষ অঙ্ক; ৪ → শেষ দুই অঙ্ক; ৩, ৯ → অঙ্কের যোগফল; ৬ → ২ ও ৩।</li>
+          <li>গ.সা.গু. = সাধারণ মৌলিক গুণনীয়কের গুণফল (বা ভাগ প্রক্রিয়া); ল.সা.গু. = ইউক্লিডীয় প্রক্রিয়া। দুই সংখ্যার গুণফল = গ.সা.গু. × ল.সা.গু.।</li>
+          <li>ভগ্নাংশ: প্রকৃত, অপ্রকৃত, মিশ্র; লব-হরকে একই সংখ্যা দিয়ে গুণ/ভাগে সমতুল ভগ্নাংশ। তুলনা ও যোগ-বিয়োগে আগে সমহর।</li>
+          <li>গুণ: লবে লবে, হরে হরে; ভাগ: বিপরীত ভগ্নাংশ দিয়ে গুণ। ভগ্নাংশের গ.সা.গু. = লবের গ.সা.গু./হরের ল.সা.গু.; ল.সা.গু. = লবের ল.সা.গু./হরের গ.সা.গু.।</li>
+          <li>সরলীকরণে BODMAS; দশমিকের যোগ-বিয়োগে বিন্দু নিচে নিচে, গুণে বিন্দুর পরের অঙ্ক গুনে, ভাগে পূর্ণ অংশ শেষে বিন্দু।</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <nav class="lesson-pager wrap" aria-label="এই অধ্যায়ের অংশগুলো">
+    <p class="lp-row"><a class="lp-prev" rel="prev" href="nije-kore-dekho">← আগের অংশ: নিজে করে দেখো</a><a class="lp-next" href="../../../../../../book/class-6/math/section-2/onupat-o-shotokora/lesson/intro">পরের অধ্যায়: অনুপাত ও শতকরা →</a></p>
+    <p class="lp-label">এই অধ্যায়ের সব অংশ</p>
+    <ol class="lp-list">
+      <li><a href="intro">ভূমিকা</a></li>
+      <li><a href="ongkopaton-o-sthaniyo-man">১.১: অঙ্কপাতন ও স্থানীয় মান</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="deshiyo-o-antorjatik-riti">১.২ – ১.৪: দেশীয় ও আন্তর্জাতিক রীতি</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="moulik-jougik-o-shohomoulik">১.৫ – ১.৬: মৌলিক, যৌগিক ও সহমৌলিক সংখ্যা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="bibhajyota">১.৭: বিভাজ্যতা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="goshagu-o-loshagu">১.৮ – ১.১০: গ.সা.গু. ও ল.সা.গু.</a></li>
+      <li><a href="shadharon-bhognangsho-o-tulona">১.১১ – ১.১২: সাধারণ ভগ্নাংশ ও তুলনা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="bhognangsher-jog-biyog-gun-bhag">১.১৩ – ১.১৫: ভগ্নাংশের যোগ, বিয়োগ, গুণ ও ভাগ</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="bhognangsher-goshagu-loshagu">১.১৬ – ১.১৮: ভগ্নাংশের গ.সা.গু. ও ল.সা.গু.</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="bhognangsher-shorolikoron">১.১৯: ভগ্নাংশের সরলীকরণ</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="doshomik-bhognangsho">১.২০ – ১.২৩: দশমিক ভগ্নাংশ</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="goshagu-na-loshagu">কখন গ.সা.গু., কখন ল.সা.গু.?</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="nije-kore-dekho">নিজে করে দেখো</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><span aria-current="page">অনুশীলনী: যাচাই ও সারসংক্ষেপ</span></li>
+    </ol>
+  </nav>
+  <p class="credit wrap">তথ্যসূত্র: জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB), ষষ্ঠ শ্রেণি গণিত (২০২৬), প্রথম অধ্যায়।</p>
+
+  <script type="module" src="../assets/main.js"></script>
+  <script src="/shared/js/search.js" defer></script>
+  <script src="/shared/js/pwa.js" defer></script>
+  <script src="/account/report.js" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"36b93cb9ee4d4722b8a41215466a009f","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

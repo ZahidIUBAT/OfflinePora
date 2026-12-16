@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQNZPCRB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>হালকা-ভারি — তুলনা করি — প্রথম শ্রেণি গণিত, অধ্যায় ১ — পড়াশোনা</title>
+  <meta name="description" content="হালকা-ভারি: পালক আর কাঁঠাল, পেনসিল আর বই। দাঁড়িপাল্লায় জিনিস তুলে দেখো ভারি পাল্লা নিচে নামে, তারপর ফুল, আম, কাঁঠাল আর বেগুনের ছবিতে টিক দাও।">
+  <meta property="og:title" content="হালকা-ভারি — তুলনা করি — প্রথম শ্রেণি গণিত, অধ্যায় ১ — পড়াশোনা">
+  <meta property="og:description" content="হালকা-ভারি: পালক আর কাঁঠাল, পেনসিল আর বই। দাঁড়িপাল্লায় জিনিস তুলে দেখো ভারি পাল্লা নিচে নামে, তারপর ফুল, আম, কাঁঠাল আর বেগুনের ছবিতে টিক দাও।">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="bn_BD">
+  <link rel="canonical" href="https://porashona.bd/book/class-1/math/section-1/tulona-kori/lesson/halka-bhari">
+  <meta property="og:site_name" content="পড়াশোনা">
+  <meta property="og:url" content="https://porashona.bd/book/class-1/math/section-1/tulona-kori/lesson/halka-bhari">
+  <meta property="og:image" content="https://porashona.bd/shared/og/class-1-math-1.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="হালকা-ভারি — তুলনা করি — প্রথম শ্রেণি গণিত, অধ্যায় ১ — পড়াশোনা">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#fff6d8">
+  <link rel="prev" href="/book/class-1/math/section-1/tulona-kori/lesson/kache-dure">
+  <link rel="next" href="/book/class-1/math/section-1/tulona-kori/lesson/kheli">
+  <link rel="icon" type="image/svg+xml" href="../../../../../../shared/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="../../../../../../shared/css/base.css">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+  <meta name="pb-points" content="">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/shared/icons/pwa/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="পড়াশোনা">
+</head>
+<body data-lesson="halka-bhari">
+  <a class="skip" href="#main">মূল পাঠে যাও</a>
+
+  <header class="topbar">
+    <nav class="crumbs" aria-label="অবস্থান">
+      <a href="../../../../../../#shelf">পড়াশোনা</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-1">শ্রেণি ১</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-1/math">গণিত</a><span aria-hidden="true">›</span>
+      <a href="intro">অধ্যায় ১</a><span aria-hidden="true">›</span><span aria-current="page">হালকা-ভারি</span>
+    </nav>
+    <div class="tb-tools">
+      <button type="button" class="snd" id="snd" aria-pressed="false" title="খেলার ছোট্ট শব্দ চালু বা বন্ধ করো">
+        <svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-speaker"/></svg><span id="snd-txt">শব্দ বন্ধ</span>
+      </button>
+      <div class="star-jar" title="প্রতিটি খেলা শেষ করলে টুটুর বয়ামে একটি তারা জমে">
+        <svg class="jar" viewBox="0 0 40 40" aria-hidden="true"><g id="jar-stars"></g><path d="M9 9 H31 V12 Q35 14 35 20 V33 Q35 37 31 37 H9 Q5 37 5 33 V20 Q5 14 9 12 Z" fill="none" stroke="#2a2246" stroke-width="2.2" stroke-linejoin="round"/><rect x="8" y="4" width="24" height="6" rx="2" fill="#22b8a0" stroke="#2a2246" stroke-width="2"/></svg>
+        <span id="jar-txt">তারা: ০</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="chapter-strip wrap">
+    <p class="cs-chapter"><a href="intro">প্রথম শ্রেণি · প্রাথমিক গণিত · প্রথম অধ্যায়: তুলনা করি</a></p>
+    <p class="cs-count">৭ অংশের ৫ নম্বর</p>
+  </div>
+  <main id="main">
+
+    <section id="s-bhari" class="block lesson-part" aria-labelledby="bhari-title">
+      <div class="wrap">
+        <p class="part-tag">বইয়ের পৃষ্ঠা ৪</p>
+        <h2 id="bhari-title" class="word-title"><span class="w w-sky">হালকা</span> <span class="dash">—</span> <span class="w w-coral">ভারি</span></h2>
+
+        <div class="duo" data-reveal>
+          <figure><span class="pic-slot" data-pic="feather" data-s=".9" data-label="পালক"></span><figcaption class="tag t-sky">হালকা</figcaption></figure>
+          <figure><span class="pic-slot" data-pic="jackfruit" data-label="কাঁঠাল"></span><figcaption class="tag t-coral">ভারি</figcaption></figure>
+        </div>
+        <div class="duo" data-reveal>
+          <figure><span class="pic-slot" data-pic="pencil" data-len=".8" data-color="#7c5cff" data-label="পেনসিল"></span><figcaption class="tag t-sky">হালকা</figcaption></figure>
+          <figure><span class="pic-slot" data-pic="book" data-label="বই"></span><figcaption class="tag t-coral">ভারি</figcaption></figure>
+        </div>
+
+        <div class="toy-card c-coral" id="scale">
+          <h3 class="toy-title">দাঁড়িপাল্লায় তুলি</h3>
+          <p class="hint">একটি জিনিসে চাপ দাও, অথবা টেনে পাল্লায় রাখো।</p>
+          <svg id="scale-svg" viewBox="0 0 600 330" role="img" aria-label="একটি দাঁড়িপাল্লা। ভারি জিনিসের পাল্লা নিচে নামে, হালকা জিনিসের পাল্লা উপরে ওঠে।"></svg>
+          <div class="tray" id="scale-tray" aria-label="জিনিসগুলো"></div>
+          <p class="msg" id="scale-msg" role="status">দুই পাল্লায় দুটি জিনিস রাখো।</p>
+          <button type="button" class="soft-btn" id="scale-reset">পাল্লা খালি করো</button>
+        </div>
+
+        <h3 class="sub-title">টিক দিই</h3>
+        <div class="tasks" data-group="bhari">
+          <div class="task c-sky">
+            <p class="task-q"><b class="w-sky">হালকা</b> জিনিসে টিক দিই</p>
+            <div class="task-pics">
+              <button type="button" class="pick" data-ok data-pic="sunflower" data-label="সূর্যমুখী ফুল"></button>
+              <button type="button" class="pick" data-pic="mango" data-label="আম"></button>
+            </div>
+            <p class="msg" role="status"></p>
+          </div>
+          <div class="task c-coral">
+            <p class="task-q"><b class="w-coral">ভারি</b> জিনিসে টিক দিই</p>
+            <div class="task-pics">
+              <button type="button" class="pick" data-ok data-pic="jackfruit" data-label="কাঁঠাল"></button>
+              <button type="button" class="pick" data-pic="eggplant" data-s=".8" data-label="বেগুন"></button>
+            </div>
+            <p class="msg" role="status"></p>
+          </div>
+        </div>
+        <aside class="remember">
+          <span class="tutu-slot" data-mood="wow" aria-hidden="true"></span>
+          <div><p class="rem-h">মনে রাখো</p><p>তুলতে কষ্ট হয় — <b>ভারি</b>।</p><p>সহজে তোলা যায় — <b>হালকা</b>।</p></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <nav class="lesson-pager wrap" aria-label="এই অধ্যায়ের অংশগুলো">
+    <p class="lp-row"><a class="lp-prev" rel="prev" href="kache-dure">← আগের অংশ: কাছে-দূরে</a><a class="lp-next" rel="next" href="kheli">পরের অংশ: শব্দ-জোড়া ও খেলা →</a></p>
+    <p class="lp-label">এই অধ্যায়ের সব অংশ</p>
+    <ol class="lp-list">
+      <li><a href="intro">ভূমিকা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="kom-beshi">কম-বেশি</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="choto-boro-khato-lomba">ছোট-বড়ো, খাটো-লম্বা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="kache-dure">কাছে-দূরে</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><span aria-current="page">হালকা-ভারি</span><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="kheli">শব্দ-জোড়া ও খেলা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="mcq">ছবিতে যাচাই ও সারসংক্ষেপ</a></li>
+    </ol>
+  </nav>
+  <p class="credit wrap">তথ্যসূত্র: জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB), প্রথম শ্রেণি প্রাথমিক গণিত (২০২৬), প্রথম অধ্যায়।</p>
+
+  <script type="module" src="../assets/main.js"></script>
+  <script src="/shared/js/search.js" defer></script>
+  <script src="/shared/js/pwa.js" defer></script>
+  <script src="/account/report.js" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"36b93cb9ee4d4722b8a41215466a009f","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

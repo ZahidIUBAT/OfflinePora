@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQNZPCRB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>১.৫: ভৌত রাশি এবং তাদের পরিমাপ — ভৌত রাশি এবং তাদের পরিমাপ — নবম-দশম শ্রেণি পদার্থবিজ্ঞান, অধ্যায় ১</title>
+  <meta name="description" content="ভৌত রাশি: মৌলিক ও লব্ধ রাশি, SI এককের সাতটি ধ্রুব, এককের উপসর্গ, মাত্রা আর বৈজ্ঞানিক প্রতীক — চাকা ঘুরিয়ে আর রূপান্তর করে শেখো।">
+  <meta property="og:title" content="১.৫: ভৌত রাশি এবং তাদের পরিমাপ — ভৌত রাশি এবং তাদের পরিমাপ — নবম-দশম শ্রেণি পদার্থবিজ্ঞান, অধ্যায় ১">
+  <meta property="og:description" content="ভৌত রাশি: মৌলিক ও লব্ধ রাশি, SI এককের সাতটি ধ্রুব, এককের উপসর্গ, মাত্রা আর বৈজ্ঞানিক প্রতীক — চাকা ঘুরিয়ে আর রূপান্তর করে শেখো।">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="bn_BD">
+  <link rel="canonical" href="https://porashona.bd/book/class-9/physics/section-1/bhoutik-rashi-ebong-tader-porimap/lesson/bhoutik-rashi-ebong-tader-porimap">
+  <meta property="og:site_name" content="পড়াশোনা">
+  <meta property="og:url" content="https://porashona.bd/book/class-9/physics/section-1/bhoutik-rashi-ebong-tader-porimap/lesson/bhoutik-rashi-ebong-tader-porimap">
+  <meta property="og:image" content="https://porashona.bd/shared/og/class-9-physics-1.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="১.৫: ভৌত রাশি এবং তাদের পরিমাপ — ভৌত রাশি এবং তাদের পরিমাপ — নবম-দশম শ্রেণি পদার্থবিজ্ঞান, অধ্যায় ১">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#13233a">
+  <link rel="prev" href="/book/class-9/physics/section-1/bhoutik-rashi-ebong-tader-porimap/lesson/podarthobigyaner-uddeshyo">
+  <link rel="next" href="/book/class-9/physics/section-1/bhoutik-rashi-ebong-tader-porimap/lesson/porimaper-jontropati">
+  <link rel="icon" type="image/svg+xml" href="../../../../../../shared/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="../../../../../../shared/css/base.css">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+  <meta name="pb-points" content="bd,dim,nt,pf,pow,si">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/shared/icons/pwa/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="পড়াশোনা">
+</head>
+<body data-lesson="bhoutik-rashi-ebong-tader-porimap">
+  <a class="skip" href="#main">মূল পাঠে যাও</a>
+
+  <header class="topbar">
+    <nav class="crumbs" aria-label="অবস্থান">
+      <a href="../../../../../../#shelf">পড়াশোনা</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-9">শ্রেণি ৯–১০</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-9/physics">পদার্থবিজ্ঞান</a><span aria-hidden="true">›</span>
+      <a href="intro">অধ্যায় ১</a><span aria-hidden="true">›</span><span aria-current="page">১.৫: ভৌত রাশি এবং তাদের পরিমাপ</span>
+    </nav>
+    <div class="vbar" title="পাঠ যত এগোবে, ভার্নিয়ার স্কেল তত সরবে — পাঠটি দেখো">
+      <svg id="vbar-svg" viewBox="0 0 150 26" width="150" height="26" aria-hidden="true"></svg>
+      <span class="vread" id="vread">০.০০ cm</span><span class="badges" id="badges">যন্ত্র: ০</span>
+    </div>
+  </header>
+
+  <div class="chapter-strip wrap">
+    <p class="cs-chapter"><a href="intro">নবম-দশম শ্রেণি · পদার্থবিজ্ঞান · প্রথম অধ্যায়: ভৌত রাশি এবং তাদের পরিমাপ Physical Quantities And Their Measurement</a></p>
+    <p class="cs-count">৯ অংশের ৫ নম্বর</p>
+  </div>
+  <main id="main">
+
+    <section id="quantity" class="block lesson-part alt" aria-labelledby="qty-title">
+      <div class="wrap">
+        <p class="part-tag">১.৫</p>
+        <h2 id="qty-title">ভৌত রাশি এবং তাদের পরিমাপ</h2>
+        <p>পানি ঠান্ডা হলে বরফ, গরম হলে বাষ্প — শুধু এটুকু জানা বিজ্ঞান নয়, যতক্ষণ না বলতে পারি ঠিক কত তাপমাত্রায় তা ঘটে। প্রকৃত বিজ্ঞান করতে হলে সবকিছুর পরিমাপ করতে হয়।</p>
+        <div class="defbox" data-reveal><p><b>রাশি:</b> এই জগতে যা কিছু আমরা পরিমাপ করতে পারি, তাকে রাশি বলি। মাত্র সাতটি রাশির সাতটি একক ঠিক করলেই বাকি সব একক বের করা যায়। এই সাতটিকে বলে <strong>মৌলিক রাশি</strong>, আর মৌলিক রাশি ব্যবহার করে যে রাশি প্রকাশ করা হয় সেটি <strong>লব্ধ রাশি</strong>। সাতটি মৌলিক রাশির আন্তর্জাতিকভাবে স্বীকৃত একককে <strong>SI একক</strong> বলে (ফরাসি Systeme International d'Unites থেকে)।</p></div>
+
+        <div class="card u-cd" id="si-card">
+          <span class="stamp">যন্ত্র পেলে</span>
+          <h3>SI-এর সাত একক ও তাদের ধ্রুব (টেবিল ১.০১, ১.০৩, ১.০৪)</h3>
+          <p>সেকেন্ড, মিটার ও ক্যান্ডেলা আগেই ধ্রুব দিয়ে সংজ্ঞায়িত ছিল; <b>২০১৯ সালের মে মাস</b> থেকে কিলোগ্রাম, কেলভিন, মোল ও অ্যাম্পিয়ারও পদার্থবিজ্ঞানের মৌলিক ধ্রুব দিয়ে নতুনভাবে সংজ্ঞায়িত। ফলে পৃথিবীর যেকোনো ল্যাবরেটরিতে এককগুলো সূক্ষ্মভাবে মাপা যায়। একটি একক বেছে নাও।</p>
+          <div class="split top">
+            <svg id="si-svg" class="figbox" viewBox="0 0 320 320" role="img" aria-label="SI চাকা: সাতটি একক ও তাদের সাথে যুক্ত সাতটি ধ্রুব"></svg>
+            <div>
+              <div class="si-grid" id="si-grid"></div>
+              <div class="work" id="si-work" aria-live="polite"></div>
+            </div>
+          </div>
+          <h4>অনুভব করো (মোটামুটি মান)</h4>
+          <div class="feel">
+            <div style="--c:var(--m)"><b>১ মিটার</b> — স্বাভাবিক উচ্চতার মানুষের মাটি থেকে পেট পর্যন্ত।</div>
+            <div style="--c:var(--kg)"><b>১ কেজি</b> — এক লিটার পানির বোতল বা চার গ্লাস পানির ভর।</div>
+            <div style="--c:var(--s)"><b>১ সেকেন্ড</b> — "এক হাজার এক" বলতে যতটুকু সময়।</div>
+            <div style="--c:var(--A)"><b>১ অ্যাম্পিয়ার</b> — তিনটা মোবাইল একসাথে চার্জ করা (৫ ভোল্টে ৫ ওয়াট); বাসার বাতি-পাখা-ফ্রিজে ২২০ ভোল্টে ১ অ্যাম্পিয়ার মানে ২২০ ওয়াট।</div>
+            <div style="--c:var(--K)"><b>১ কেলভিন</b> — হাতে জ্বর টের পেলে, তাপমাত্রা স্বাভাবিকের চেয়ে মোটামুটি এক কেলভিন বেশি।</div>
+            <div style="--c:var(--mol)"><b>১ মোল</b> — বড় চামচের এক চামচ পানিতে মোটামুটি এক মোল পানির অণু; এক কাপে প্রায় দশ মোল।</div>
+            <div style="--c:var(--cd)"><b>১ ক্যান্ডেলা</b> — একটা মোমবাতির আলো।</div>
+          </div>
+        </div>
+
+        <div class="grid2">
+          <div class="card u-steel" id="bd-card">
+            <span class="stamp">যন্ত্র পেলে</span>
+            <h3>মৌলিক না লব্ধ?</h3>
+            <p>বইয়ে দেওয়া রাশির তালিকা থেকে বাছাই করো।</p>
+            <div class="sorter" id="bd-sorter"></div>
+            <p class="work" id="bd-msg" aria-live="polite"></p>
+          </div>
+          <div class="card u-m" id="pow-card">
+            <span class="stamp">যন্ত্র পেলে</span>
+            <h3>অনেক বড় থেকে অনেক ছোট (টেবিল ১.০২)</h3>
+            <div class="tabs" id="pow-tabs" role="tablist" aria-label="রাশি বাছাই"></div>
+            <svg id="pow-svg" class="figbox" viewBox="0 0 360 330" role="img" aria-label="দশের ঘাতের লগ স্কেলে দূরত্ব, ভর বা সময়ের উদাহরণ"></svg>
+            <p class="work" id="pow-work" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <div class="card u-A" id="pf-card">
+          <span class="stamp">যন্ত্র পেলে</span>
+          <h3>১.৫.২ উপসর্গ বা গুণিতক (Prefix) — রূপান্তর যন্ত্র</h3>
+          <p>গ্যালাক্সির দৈর্ঘ্য (6 × 10²⁴ m) থেকে নিউক্লিয়াসের ব্যাসার্ধ (1 × 10⁻¹⁵ m) — এত পার্থক্য একই ধরনের সংখ্যায় লেখা বুদ্ধিমানের কাজ নয়। তাই SI উপসর্গ: এক হাজার মিটার না বলে এক <b>কিলো</b>মিটার।</p>
+          <div class="conv"><input type="number" id="pf-val" value="1.2" step="any" aria-label="মান"><select id="pf-from" aria-label="থেকে উপসর্গ"></select><span>মিটার →</span><select id="pf-to" aria-label="উপসর্গে"></select><span>মিটার</span></div>
+          <div class="work" id="pf-out" aria-live="polite"></div>
+          <details class="qa"><summary>টেবিল ১.০৫: SI ইউনিটে ব্যবহৃত গুণিতক বা উপসর্গ</summary><div class="table-wrap"><table class="tbl" id="pf-table"><thead><tr><th>উপসর্গ</th><th>প্রতীক</th><th>মান</th><th>উপসর্গ</th><th>প্রতীক</th><th>মান</th></tr></thead><tbody></tbody></table></div></details>
+          <p class="small muted">বইয়ে ছাপা আছে "এক লিটারের এক শতাংশ না বলে 10 মিলিমিটার"; সঠিক হলো ১০ <b>মিলিলিটার</b> (1 L-এর এক শতাংশ = 10 mL)।</p>
+        </div>
+
+        <div class="grid2">
+          <div class="card u-K" id="dim-card">
+            <span class="stamp">যন্ত্র পেলে</span>
+            <h3>১.৫.৩ মাত্রা (Dimension)</h3>
+            <p>একটা রাশিতে বিভিন্ন মৌলিক রাশি (ভর M, দৈর্ঘ্য L, সময় T) যে সূচকে (পাওয়ারে) আছে, সেটাই তার <strong>মাত্রা</strong> — লেখা হয় তৃতীয় বন্ধনীতে, যেমন [F] = MLT⁻²।</p>
+            <div class="tabs" id="dim-tabs" role="tablist" aria-label="রাশি বাছাই"></div>
+            <svg id="dim-svg" class="figbox" viewBox="0 0 360 200" role="img" aria-label="বেছে নেওয়া রাশির M, L ও T-এর সূচক দণ্ড আকারে"></svg>
+            <div class="work" id="dim-work" aria-live="polite"></div>
+          </div>
+          <div class="card u-cd" id="nt-card">
+            <span class="stamp">যন্ত্র পেলে</span>
+            <h3>১.৫.৪ প্রতীক লেখার নিয়ম: ঠিক না ভুল?</h3>
+            <p>বইয়ের দশটি নিয়ম মেনে লেখা হয়েছে কি না যাচাই করো।</p>
+            <div class="sorter" id="nt-sorter"></div>
+            <p class="work" id="nt-msg" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="lesson-pager wrap" aria-label="এই অধ্যায়ের অংশগুলো">
+    <p class="lp-row"><a class="lp-prev" rel="prev" href="podarthobigyaner-uddeshyo">← আগের অংশ: ১.৪: পদার্থবিজ্ঞানের উদ্দেশ্য</a><a class="lp-next" rel="next" href="porimaper-jontropati">পরের অংশ: ১.৬: পরিমাপের যন্ত্রপাতি →</a></p>
+    <p class="lp-label">এই অধ্যায়ের সব অংশ</p>
+    <ol class="lp-list">
+      <li><a href="intro">ভূমিকা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="podarthobigyan-o-tar-porisor">১.১–১.২: পদার্থবিজ্ঞান ও তার পরিসর</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="podarthobigyaner-kromobikash">১.৩: পদার্থবিজ্ঞানের ক্রমবিকাশ</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="podarthobigyaner-uddeshyo">১.৪: পদার্থবিজ্ঞানের উদ্দেশ্য</a></li>
+      <li><span aria-current="page">১.৫: ভৌত রাশি এবং তাদের পরিমাপ</span><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="porimaper-jontropati">১.৬: পরিমাপের যন্ত্রপাতি</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="porimaper-truti-o-nirbhulota">১.৭: পরিমাপের ত্রুটি ও নির্ভুলতা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="moulik-bonam-lobdho-rashi">এক নজরে: মৌলিক বনাম লব্ধ রাশি</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="mcq">নমুনা প্রশ্ন: অনুশীলন ও সারসংক্ষেপ</a></li>
+    </ol>
+  </nav>
+  <p class="credit wrap">তথ্যসূত্র: জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB), নবম-দশম শ্রেণি পদার্থবিজ্ঞান (২০২৬), প্রথম অধ্যায়।</p>
+
+  <script type="module" src="../assets/main.js"></script>
+  <script src="/shared/js/search.js" defer></script>
+  <script src="/shared/js/pwa.js" defer></script>
+  <script src="/account/report.js" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"36b93cb9ee4d4722b8a41215466a009f","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

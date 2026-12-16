@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQNZPCRB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>১.১১ – ১.১২: সাধারণ ভগ্নাংশ ও তুলনা — স্বাভাবিক সংখ্যা ও ভগ্নাংশ — ষষ্ঠ শ্রেণি গণিত, অধ্যায় ১ — পড়াশোনা</title>
+  <meta name="description" content="সাধারণ ভগ্নাংশ ও তুলনা: প্রকৃত, অপ্রকৃত ও মিশ্র ভগ্নাংশ, রুটির ফালিতে সমতুল ভগ্নাংশ আর পাল্লায় মেপে কোনটা বড় তা তুলনা।">
+  <meta property="og:title" content="১.১১ – ১.১২: সাধারণ ভগ্নাংশ ও তুলনা — স্বাভাবিক সংখ্যা ও ভগ্নাংশ — ষষ্ঠ শ্রেণি গণিত, অধ্যায় ১ — পড়াশোনা">
+  <meta property="og:description" content="সাধারণ ভগ্নাংশ ও তুলনা: প্রকৃত, অপ্রকৃত ও মিশ্র ভগ্নাংশ, রুটির ফালিতে সমতুল ভগ্নাংশ আর পাল্লায় মেপে কোনটা বড় তা তুলনা।">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="bn_BD">
+  <link rel="canonical" href="https://porashona.bd/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/shadharon-bhognangsho-o-tulona">
+  <meta property="og:site_name" content="পড়াশোনা">
+  <meta property="og:url" content="https://porashona.bd/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/shadharon-bhognangsho-o-tulona">
+  <meta property="og:image" content="https://porashona.bd/shared/og/class-6-math-1.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="১.১১ – ১.১২: সাধারণ ভগ্নাংশ ও তুলনা — স্বাভাবিক সংখ্যা ও ভগ্নাংশ — ষষ্ঠ শ্রেণি গণিত, অধ্যায় ১ — পড়াশোনা">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f7f1e1">
+  <link rel="prev" href="/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/goshagu-o-loshagu">
+  <link rel="next" href="/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/bhognangsher-jog-biyog-gun-bhag">
+  <link rel="icon" type="image/svg+xml" href="../../../../../../shared/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="../../../../../../shared/css/base.css">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+  <meta name="pb-points" content="cm,fb">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/shared/icons/pwa/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="পড়াশোনা">
+</head>
+<body data-lesson="shadharon-bhognangsho-o-tulona">
+  <a class="skip" href="#main">মূল পাঠে যাও</a>
+
+  <header class="topbar">
+    <nav class="crumbs" aria-label="অবস্থান">
+      <a href="../../../../../../#shelf">পড়াশোনা</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-6">শ্রেণি ৬</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-6/math">গণিত</a><span aria-hidden="true">›</span>
+      <a href="intro">অধ্যায় ১</a><span aria-hidden="true">›</span><span aria-current="page">১.১১ – ১.১২: সাধারণ ভগ্নাংশ ও তুলনা</span>
+    </nav>
+    <div class="stampbar" title="প্রতিটি কাজ শেষ করলে খাতায় একটি সিল পড়ে">
+      <svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-pencil"/></svg>
+      <span id="stamps">খাতায় ০টি সিল</span>
+    </div>
+  </header>
+
+  <div class="chapter-strip wrap">
+    <p class="cs-chapter"><a href="intro">ষষ্ঠ শ্রেণি · গণিত · প্রথম অধ্যায়: স্বাভাবিক সংখ্যা ও ভগ্নাংশ</a></p>
+    <p class="cs-count">১৪ অংশের ৭ নম্বর</p>
+  </div>
+  <main id="main">
+
+    <section id="s-frac" class="block wrap lesson-part" aria-labelledby="t111">
+      <p class="part-tag">পাতা ৬ · ১.১১ – ১.১২</p>
+      <h2 id="t111">সাধারণ ভগ্নাংশ ও তুলনা</h2>
+      <p>ভগ্নাংশ তিন প্রকার: <strong>প্রকৃত</strong> (লব হর থেকে ছোট, যেমন <span class="fr"><i>৩</i><i>৫</i></span>), <strong>অপ্রকৃত</strong> (লব হর থেকে বড়, যেমন <span class="fr"><i>৮</i><i>৫</i></span>) এবং <strong>মিশ্র</strong> (একটি পূর্ণ অংশ আর একটি প্রকৃত ভগ্নাংশ, যেমন ১<span class="fr"><i>২</i><i>৩</i></span>)।</p>
+      <div class="widget sheet" id="fb-widget">
+        <h3><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-bread"/></svg> ভগ্নাংশের ফালি</h3>
+        <p class="small muted">লব ও হর বদলাও — কয়টি পুরো রুটি আর কতটুকু টুকরা হলো দেখো। "সমতুল" স্লাইডারে লব ও হরকে একই সংখ্যা দিয়ে গুণ করো।</p>
+        <div class="row-ctrl">
+          <label class="slider">লব: <b id="fb-n-lab">৫</b><input type="range" id="fb-n" min="1" max="20" value="5" aria-label="লব"></label>
+          <label class="slider">হর: <b id="fb-d-lab">৭</b><input type="range" id="fb-d" min="1" max="12" value="7" aria-label="হর"></label>
+          <label class="slider">সমতুল × <b id="fb-k-lab">১</b><input type="range" id="fb-k" min="1" max="4" value="1" aria-label="লব ও হরকে যে সংখ্যা দিয়ে গুণ"></label>
+        </div>
+        <svg id="fb-svg" class="fb-svg" viewBox="0 0 640 170" role="img" aria-label="ভগ্নাংশের ফালি চিত্র"></svg>
+        <p id="fb-msg" class="msg" aria-live="polite"></p>
+      </div>
+      <div class="def"><b>সমতুল ভগ্নাংশ:</b> কোনো ভগ্নাংশের লব ও হরকে শূন্য ছাড়া একই সংখ্যা দিয়ে গুণ বা ভাগ করলে প্রদত্ত ভগ্নাংশের সমতুল ভগ্নাংশ পাওয়া যায়। যেমন <span class="fr"><i>৫</i><i>৭</i></span> = <span class="fr"><i>৫ × ৩</i><i>৭ × ৩</i></span> = <span class="fr"><i>১৫</i><i>২১</i></span>; যাচাই: ৫ × ২১ = ১০৫ = ৭ × ১৫।</div>
+      <p>মিশ্র ভগ্নাংশকে অপ্রকৃত করতে: <b>(পূর্ণসংখ্যা × হর + লব) / হর</b>। যেমন ২<span class="fr"><i>২</i><i>৫</i></span> = <span class="fr"><i>২ × ৫ + ২</i><i>৫</i></span> = <span class="fr"><i>১২</i><i>৫</i></span>।</p>
+
+      <h3 class="sub-title">ভগ্নাংশের তুলনা (১.১২)</h3>
+      <p>দুটি ভগ্নাংশকে সমহর বা সমলব করে তুলনা করি।</p>
+      <div class="rules two">
+        <div class="rule"><b>সমহর</b> দুইটি ভগ্নাংশের হর একই হলে যে ভগ্নাংশের লব বড় সেই ভগ্নাংশটি বড়।</div>
+        <div class="rule"><b>সমলব</b> লব একই হলে যে ভগ্নাংশের হর বড় সেই ভগ্নাংশটি ছোট।</div>
+      </div>
+      <div class="widget sheet" id="cm-widget">
+        <h3>কোনটা বড়? — পাল্লায় মাপো</h3>
+        <div class="row-ctrl">
+          <div class="chips" id="cm-presets"></div>
+        </div>
+        <svg id="cm-svg" class="cm-svg" viewBox="0 0 640 230" role="img" aria-label="দুটি ভগ্নাংশ সমহর করে ফালি দিয়ে তুলনা"></svg>
+        <div id="cm-out" class="cm-out" aria-live="polite"></div>
+      </div>
+      <div class="remember"><b>মনে রাখো</b> ক্রমে সাজাতে হরগুলোর ল.সা.গু. নিয়ে সব ভগ্নাংশকে সমহর করো, তারপর শুধু লব তুলনা করো: <span class="fr"><i>১</i><i>৮</i></span> &lt; <span class="fr"><i>৩</i><i>১৬</i></span> &lt; <span class="fr"><i>৭</i><i>২৪</i></span> (<span class="fr"><i>৬</i><i>৪৮</i></span>, <span class="fr"><i>৯</i><i>৪৮</i></span>, <span class="fr"><i>১৪</i><i>৪৮</i></span>)।</div>
+    </section>
+  </main>
+
+  <nav class="lesson-pager wrap" aria-label="এই অধ্যায়ের অংশগুলো">
+    <p class="lp-row"><a class="lp-prev" rel="prev" href="goshagu-o-loshagu">← আগের অংশ: ১.৮ – ১.১০: গ.সা.গু. ও ল.সা.গু.</a><a class="lp-next" rel="next" href="bhognangsher-jog-biyog-gun-bhag">পরের অংশ: ১.১৩ – ১.১৫: ভগ্নাংশের যোগ, বিয়োগ, গুণ ও ভাগ →</a></p>
+    <p class="lp-label">এই অধ্যায়ের সব অংশ</p>
+    <ol class="lp-list">
+      <li><a href="intro">ভূমিকা</a></li>
+      <li><a href="ongkopaton-o-sthaniyo-man">১.১: অঙ্কপাতন ও স্থানীয় মান</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="deshiyo-o-antorjatik-riti">১.২ – ১.৪: দেশীয় ও আন্তর্জাতিক রীতি</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="moulik-jougik-o-shohomoulik">১.৫ – ১.৬: মৌলিক, যৌগিক ও সহমৌলিক সংখ্যা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="bibhajyota">১.৭: বিভাজ্যতা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="goshagu-o-loshagu">১.৮ – ১.১০: গ.সা.গু. ও ল.সা.গু.</a></li>
+      <li><span aria-current="page">১.১১ – ১.১২: সাধারণ ভগ্নাংশ ও তুলনা</span><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="bhognangsher-jog-biyog-gun-bhag">১.১৩ – ১.১৫: ভগ্নাংশের যোগ, বিয়োগ, গুণ ও ভাগ</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="bhognangsher-goshagu-loshagu">১.১৬ – ১.১৮: ভগ্নাংশের গ.সা.গু. ও ল.সা.গু.</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="bhognangsher-shorolikoron">১.১৯: ভগ্নাংশের সরলীকরণ</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="doshomik-bhognangsho">১.২০ – ১.২৩: দশমিক ভগ্নাংশ</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="goshagu-na-loshagu">কখন গ.সা.গু., কখন ল.সা.গু.?</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="nije-kore-dekho">নিজে করে দেখো</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="mcq">অনুশীলনী: যাচাই ও সারসংক্ষেপ</a></li>
+    </ol>
+  </nav>
+  <p class="credit wrap">তথ্যসূত্র: জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB), ষষ্ঠ শ্রেণি গণিত (২০২৬), প্রথম অধ্যায়।</p>
+
+  <script type="module" src="../assets/main.js"></script>
+  <script src="/shared/js/search.js" defer></script>
+  <script src="/shared/js/pwa.js" defer></script>
+  <script src="/account/report.js" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"36b93cb9ee4d4722b8a41215466a009f","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

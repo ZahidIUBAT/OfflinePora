@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQNZPCRB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>স্বাভাবিক সংখ্যা ও ভগ্নাংশ — ষষ্ঠ শ্রেণি গণিত, অধ্যায় ১ — পড়াশোনা</title>
+  <meta name="description" content="ষষ্ঠ শ্রেণির গণিত প্রথম অধ্যায় স্বাভাবিক সংখ্যা ও ভগ্নাংশ: অধ্যায়ের লক্ষ্য আর রিয়ার হাটবারের হিসাবখাতার গল্প দিয়ে শুরু।">
+  <meta property="og:title" content="স্বাভাবিক সংখ্যা ও ভগ্নাংশ — ষষ্ঠ শ্রেণি গণিত, অধ্যায় ১ — পড়াশোনা">
+  <meta property="og:description" content="ষষ্ঠ শ্রেণির গণিত প্রথম অধ্যায় স্বাভাবিক সংখ্যা ও ভগ্নাংশ: অধ্যায়ের লক্ষ্য আর রিয়ার হাটবারের হিসাবখাতার গল্প দিয়ে শুরু।">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="bn_BD">
+  <link rel="canonical" href="https://porashona.bd/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/intro">
+  <meta property="og:site_name" content="পড়াশোনা">
+  <meta property="og:url" content="https://porashona.bd/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/intro">
+  <meta property="og:image" content="https://porashona.bd/shared/og/class-6-math-1.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="স্বাভাবিক সংখ্যা ও ভগ্নাংশ — ষষ্ঠ শ্রেণি গণিত, অধ্যায় ১ — পড়াশোনা">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f7f1e1">
+  <link rel="next" href="/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/ongkopaton-o-sthaniyo-man">
+  <link rel="icon" type="image/svg+xml" href="../../../../../../shared/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="../../../../../../shared/css/base.css">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+  <meta name="pb-points" content="">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/shared/icons/pwa/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="পড়াশোনা">
+</head>
+<body data-lesson="intro">
+  <a class="skip" href="#main">মূল পাঠে যাও</a>
+
+  <header class="topbar">
+    <nav class="crumbs" aria-label="অবস্থান">
+      <a href="../../../../../../#shelf">পড়াশোনা</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-6">শ্রেণি ৬</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-6/math">গণিত</a><span aria-hidden="true">›</span>
+      <span aria-current="page">অধ্যায় ১</span>
+    </nav>
+    <div class="stampbar" title="প্রতিটি কাজ শেষ করলে খাতায় একটি সিল পড়ে">
+      <svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-pencil"/></svg>
+      <span id="stamps">খাতায় ০টি সিল</span>
+    </div>
+  </header>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <p class="eyebrow">ষষ্ঠ শ্রেণি · গণিত · প্রথম অধ্যায়</p>
+        <h1 id="hero-title">স্বাভাবিক সংখ্যা ও ভগ্নাংশ</h1>
+        <p class="lede">প্রাচীনকালে মানুষ বিভিন্ন বস্তু বা জিনিস গণনা করতে গিয়ে যেসব সংখ্যা সৃষ্টি করেছিল তাদেরকে <strong>গণনাকারী বা স্বাভাবিক বা প্রাকৃতিক সংখ্যা</strong> (Natural Number) বলা হয়। যেমন: ১, ২, ৩, …</p>
+        <p class="hint">পাশের হিসাবখাতায় দেখো — অঙ্কগুলো ঘরে বসলে কীভাবে একটা বড় সংখ্যা তৈরি হয়, আর কমা পড়ে কোথায়।</p>
+      </div>
+      <figure class="hero-fig ledger-card">
+        <svg id="hero-svg" viewBox="0 0 540 340" role="img" aria-label="হিসাবখাতার ঘরে অঙ্কগুলো একে একে বসে ৯৮,৭৫,৪৭,৩২১ সংখ্যাটি তৈরি করছে; নিচে কথায় লেখা: আটানব্বই কোটি পঁচাত্তর লক্ষ সাতচল্লিশ হাজার তিনশ একুশ"></svg>
+      </figure>
+    </div>
+  </section>
+
+  <main id="main">
+
+    <section id="outcomes" class="block wrap" aria-labelledby="outcomes-title">
+      <h2 id="outcomes-title" class="sec-title">এই অধ্যায়ে আমরা শিখব</h2>
+      <ul class="goals" data-reveal>
+        <li>অঙ্কপাতনের মাধ্যমে স্বাভাবিক সংখ্যা গঠন করতে</li>
+        <li>দেশীয় ও আন্তর্জাতিক রীতিতে সংখ্যা পড়তে ও লিখতে</li>
+        <li>মৌলিক, যৌগিক ও সহমৌলিক সংখ্যা চিনতে</li>
+        <li>বিভাজ্যতা বুঝতে এবং ২, ৩, ৪, ৫, ৬, ৯ দ্বারা বিভাজ্যতা যাচাই করতে</li>
+        <li>স্বাভাবিক সংখ্যা, ভগ্নাংশ ও দশমিক ভগ্নাংশের গ.সা.গু. ও ল.সা.গু. নির্ণয় করতে</li>
+        <li>ভগ্নাংশ ও দশমিক ভগ্নাংশের সরলীকরণ করে সমস্যা সমাধান করতে</li>
+      </ul>
+    </section>
+
+    <section id="story" class="block wrap" aria-labelledby="story-title">
+      <div class="sheet story" data-reveal>
+        <h2 id="story-title" class="sec-title">হাটবারের হিসাবখাতা</h2>
+        <p>বৃহস্পতিবার হাটবার। রিয়া বাবার সাথে হাটে গেছে। বাবা আম, জাম আর লিচুর ঝুড়ি বিক্রি করেন, আর রিয়ার হাতে একটা লাল মলাটের খাতা — হিসাবখাতা।</p>
+        <p>খাতায় কত রকম সংখ্যা! বিক্রির টাকা ১,৯৩,৬২৫, ঝুড়িতে ১৫৯টি আম, পাল্লায় ২<span class="fr"><i>১</i><i>৪</i></span> কেজি, দাম ৩০.৭৫ টাকা কেজি। "বাবা, এত বড় সংখ্যা পড়ব কীভাবে? আর এই ভাঙা সংখ্যাগুলো কী?" বাবা হেসে বললেন, "চল, খাতাটা পাতা উল্টে উল্টে বুঝি।" চলো, আমরাও রিয়ার সাথে পাতা উল্টাই।</p>
+      </div>
+    </section>
+  </main>
+
+  <nav class="lesson-pager wrap" aria-label="এই অধ্যায়ের অংশগুলো">
+    <p class="lp-row"><span class="lp-prev lp-none">এটিই প্রথম অংশ</span><a class="lp-next" rel="next" href="ongkopaton-o-sthaniyo-man">পরের অংশ: ১.১: অঙ্কপাতন ও স্থানীয় মান →</a></p>
+    <p class="lp-label">এই অধ্যায়ের সব অংশ</p>
+    <ol class="lp-list">
+      <li><span aria-current="page">ভূমিকা</span></li>
+      <li><a href="ongkopaton-o-sthaniyo-man">১.১: অঙ্কপাতন ও স্থানীয় মান</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="deshiyo-o-antorjatik-riti">১.২ – ১.৪: দেশীয় ও আন্তর্জাতিক রীতি</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="moulik-jougik-o-shohomoulik">১.৫ – ১.৬: মৌলিক, যৌগিক ও সহমৌলিক সংখ্যা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="bibhajyota">১.৭: বিভাজ্যতা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="goshagu-o-loshagu">১.৮ – ১.১০: গ.সা.গু. ও ল.সা.গু.</a></li>
+      <li><a href="shadharon-bhognangsho-o-tulona">১.১১ – ১.১২: সাধারণ ভগ্নাংশ ও তুলনা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="bhognangsher-jog-biyog-gun-bhag">১.১৩ – ১.১৫: ভগ্নাংশের যোগ, বিয়োগ, গুণ ও ভাগ</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="bhognangsher-goshagu-loshagu">১.১৬ – ১.১৮: ভগ্নাংশের গ.সা.গু. ও ল.সা.গু.</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="bhognangsher-shorolikoron">১.১৯: ভগ্নাংশের সরলীকরণ</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="doshomik-bhognangsho">১.২০ – ১.২৩: দশমিক ভগ্নাংশ</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="goshagu-na-loshagu">কখন গ.সা.গু., কখন ল.সা.গু.?</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="nije-kore-dekho">নিজে করে দেখো</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="mcq">অনুশীলনী: যাচাই ও সারসংক্ষেপ</a></li>
+    </ol>
+  </nav>
+  <p class="credit wrap">তথ্যসূত্র: জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB), ষষ্ঠ শ্রেণি গণিত (২০২৬), প্রথম অধ্যায়।</p>
+
+  <script type="module" src="../assets/main.js"></script>
+  <script src="/shared/js/search.js" defer></script>
+  <script src="/shared/js/pwa.js" defer></script>
+  <script src="/account/report.js" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"36b93cb9ee4d4722b8a41215466a009f","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
