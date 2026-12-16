@@ -1,0 +1,320 @@
+#!/usr/bin/env python3
+"""Prototype/reference crawler for porashona.bd chapters.
+
+Discovers every file a chapter needs (lesson pages, chapter assets, shared
+assets, English voice clips) and reports sizes, missing files and external
+URLs. Used during development to design the in-app Kotlin crawler and to
+generate test fixtures. Not shipped in the APK.
+
+Usage:
+  probe.py <chapter-key> [<chapter-key> ...]
+      chapter key: class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho
+      or class-6/math        (every ready chapter of the book)
+  probe.py --covers          HEAD every cover in catalog.json
+"""
+import collections
+import concurrent.futures
+import json
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+
+UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
+SITE = "https://porashona.bd"
+CDN = "https://cdn.porashona.bd"
+OFFLINE_HOSTS = ("porashona.bd", "cdn.porashona.bd", "www.porashona.bd")
+
+IMPORT_RE = re.compile(r"""(?:from\s*|import\s*\(\s*|import\s+)['"]([^'"]+)['"]""")
+STR_ASSET_RE = re.compile(
+    r"""['"`]([^'"`\s<>]+\.(?:mp3|m4a|ogg|wav|webm|mp4|png|jpe?g|webp|gif|svg|woff2?|json|glb|gltf|css|js|vtt))(?:\?[^'"`]*)?['"`]"""
+)
+ATTR_RE = re.compile(r"""(?:src|href|poster|data-src)=["']([^"']+)["']""")
+URL_CSS = re.compile(r"""url\(\s*['"]?([^'")]+)['"]?\s*\)""")
+CSS_IMPORT = re.compile(r"""@import\s+(?:url\()?['"]?([^'")\s;]+)""")
+ASCII_MEDIA = re.compile(r"""['"]([A-Za-z0-9_][A-Za-z0-9_.-]*\.(?:m4a|mp3|ogg|wav))['"]""")
+# scripts the offline reader never needs (analytics, PWA, website search, report button)
+CHROME_SCRIPTS = re.compile(
+    r"""<script\b[^>]*(?:googletagmanager\.com|/shared/js/search\.js|/shared/js/pwa\.js|/shared/js/site-header\.js|/shared/js/webmcp\.js|/account/[a-z-]+\.js)[^>]*>\s*</script>\s*?""",
+    re.S,
+)
+GTM_INLINE = re.compile(r"""<script>\s*window\.dataLayer\s*=.*?</script>\s*""", re.S)
+PRELOAD_HOSTS = (
+    "/shared/js/search.js",
+    "/shared/js/pwa.js",
+    "/shared/js/site-header.js",
+    "/shared/js/webmcp.js",
+)
+
+MEDIA_EXT = (".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg", ".woff", ".woff2", ".mp3", ".m4a", ".ogg", ".wav", ".mp4", ".webm", ".glb", ".gltf")
+
+
+def get(url, timeout=25, method="GET"):
+    req = urllib.request.Request(url, headers=UA, method=method)
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            data = r.read() if method == "GET" else b""
+            return r.status, data, r.url, {k.lower(): v for k, v in r.headers.items()}
+    except urllib.error.HTTPError as e:
+        return e.code, b"", e.url, {k.lower(): v for k, v in (e.headers or {}).items()}
+    except Exception:
+        return 0, b"", url, {}
+
+
+def fetch_path(path, prefer=None, timeout=25):
+    """Fetch a site path (leading '/') trying the preferred host first."""
+    order = []
+    if prefer:
+        order.append(prefer)
+    order += [SITE, CDN]
+    last = (0, b"", "", {})
+    for host in order:
+        if host in order[: order.index(host) if host in order else 0]:
+            continue
+        status, data, final, headers = get(host + path, timeout=timeout)
+        last = (status, data, final, headers)
+        if status == 200:
+            return status, data, final, headers, host
+    return last + (order[0] if order else SITE,)
+
+
+def is_vocational(catalog, cls, book_slug):
+    for c in catalog["classes"]:
+        if c["n"] == cls:
+            for b in c["books"]:
+                if b["slug"] == book_slug:
+                    return b.get("track") == "vocational"
+    return False
+
+
+def fetch_json(url):
+    status, data, _final, _h = get(url)
+    if status != 200:
+        raise SystemExit(f"cannot fetch {url}: {status}")
+    return json.loads(data.decode("utf-8"))
+
+
+def crawl_chapter(catalog, parts, key, out_dir=None, max_files=6000, budget=240):
+    m = re.match(r"class-(\d+)/([^/]+)/section-(\d+)/([^/]+)$", key)
+    if not m:
+        raise ValueError(f"bad chapter key: {key}")
+    cls = int(m.group(1))
+    book_slug = m.group(2)
+    section = int(m.group(3))
+    chap_slug = m.group(4)
+    chapdir = f"/book/class-{cls}/{book_slug}/section-{section}/{chap_slug}"
+    plist = parts.get(key, [])
+    voc = is_vocational(catalog, cls, book_slug)
+    t0 = time.time()
+
+    seen = {}  # path -> dict(status,size,ctype,host,etag,lm)
+    queue = [(chapdir + "/lesson/" + p) for p in plist]
+    queue += [
+        chapdir + "/assets/main.js",
+        chapdir + "/assets/style.css",
+        "/shared/css/base.css",
+        "/shared/js/lesson-kit.js",
+        "/shared/icons/icons.svg",
+        "/shared/icons/favicon.svg",
+    ]
+    missing = collections.Counter()
+    external = collections.Counter()
+    rewritten_cdn = collections.Counter()
+    kept = {}  # path -> bytes (only when out_dir)
+
+    def host_pref(path):
+        if path.endswith(".m4a") or path.endswith(".mp3"):
+            return CDN
+        return CDN if voc else SITE
+
+    def enqueue_from(path, ctype, data):
+        new = []
+        low = path.lower()
+        text = None
+        try:
+            text = data.decode("utf-8", "replace")
+        except Exception:
+            return new
+        refs = set()
+        if low.endswith(".js") or "javascript" in ctype:
+            for mm in IMPORT_RE.finditer(text):
+                refs.add(mm.group(1))
+            for mm in STR_ASSET_RE.finditer(text):
+                v = mm.group(1)
+                if "/" not in v and low.endswith("voice.js") and v.endswith((".m4a", ".mp3", ".ogg", ".wav")):
+                    refs.add("./voice/" + v)  # voice clips sit in assets/voice/
+                else:
+                    refs.add(v)
+            if low.endswith("voice.js"):
+                for mm in ASCII_MEDIA.finditer(text):
+                    refs.add("./voice/" + mm.group(1))
+        if "text/html" in ctype:
+            for mm in ATTR_RE.finditer(text):
+                refs.add(mm.group(1))
+        if low.endswith(".css") or "text/css" in ctype:
+            for mm in URL_CSS.finditer(text):
+                refs.add(mm.group(1))
+            for mm in CSS_IMPORT.finditer(text):
+                refs.add(mm.group(1))
+        base = urllib.parse.urljoin("https://x" + path, ".")
+        for r in refs:
+            r = r.strip()
+            if not r or r.startswith(("data:", "mailto:", "javascript:", "#", "//", "blob:")):
+                continue
+            if r.startswith("http"):
+                host = urllib.parse.urlparse(r).netloc
+                if host not in OFFLINE_HOSTS:
+                    external[host] += 1
+                    continue
+                np = urllib.parse.urlparse(r).path or "/"
+            elif r.startswith("/"):
+                np = urllib.parse.urlparse(r).path
+            else:
+                np = urllib.parse.urlparse(urllib.parse.urljoin("https://x" + base, r)).path
+            if not np.startswith("/") or np.endswith("/"):
+                continue
+            if np.startswith("/book/") and "/lesson/" in np and not np.startswith(chapdir + "/lesson/"):
+                continue  # link to another chapter
+            if np in PRELOAD_HOSTS or np.startswith("/account/") or np.startswith("/api/"):
+                continue
+            if np.endswith("video-prompt.js") or np.endswith("claude-bridge-ui.js"):
+                continue
+            if np in seen:
+                continue
+            new.append(np)
+        return new
+
+    while queue and len(seen) < max_files and time.time() - t0 < budget:
+        batch = queue[:16]
+        queue = queue[16:]
+
+        def job(path):
+            path = path.split("#")[0]
+            if path.startswith("http"):
+                host = urllib.parse.urlparse(path).netloc
+                if host not in OFFLINE_HOSTS:
+                    return path, None
+                path = urllib.parse.urlparse(path).path
+            if not path.startswith("/"):
+                return path, None
+            st, data, final, headers, host = fetch_path(path, host_pref(path))
+            return path, (st, data, final, headers, host)
+
+        with concurrent.futures.ThreadPoolExecutor(8) as ex:
+            for path, res in ex.map(job, batch):
+                path = path.split("#")[0]
+                if res is None:
+                    continue
+                if path in seen:
+                    continue
+                st, data, final, headers, host = res
+                ctype = headers.get("content-type", "")
+                seen[path] = {
+                    "status": st,
+                    "size": len(data),
+                    "ctype": ctype.split(";")[0],
+                    "host": host,
+                    "etag": headers.get("etag", ""),
+                    "lm": headers.get("last-modified", ""),
+                }
+                if st != 200:
+                    missing[path] += 1
+                    continue
+                if out_dir:
+                    kept[path] = data
+                if any(path.lower().endswith(x) for x in MEDIA_EXT):
+                    continue
+                for nxt in enqueue_from(path, ctype, data):
+                    if nxt not in seen:
+                        queue.append(nxt)
+
+    exts = collections.Counter()
+    bytes_by = collections.Counter()
+    for p, info in seen.items():
+        if info["status"] == 200:
+            e = os.path.splitext(p)[1].lower() or info["ctype"] or "noext"
+            exts[e] += 1
+            bytes_by[e] += info["size"]
+    return {
+        "chapter": key,
+        "vocational": voc,
+        "parts": plist,
+        "fetched": len(seen),
+        "remaining_queue": len(queue),
+        "elapsed": round(time.time() - t0, 1),
+        "total_bytes": sum(bytes_by.values()),
+        "bytes_by_ext": dict(bytes_by.most_common()),
+        "exts": dict(exts.most_common()),
+        "missing": dict(missing),
+        "external": dict(external.most_common(15)),
+        "files": {p: {k: seen[p][k] for k in ("status", "size", "ctype", "host", "etag", "lm")} for p in sorted(seen)},
+        "kept": kept,
+        "queue_sample": queue[:20],
+    }
+
+
+def main():
+    args = sys.argv[1:]
+    out_dir = os.environ.get("PROBE_OUT", "probe-out")
+    os.makedirs(out_dir, exist_ok=True)
+    catalog = fetch_json(SITE + "/shared/data/catalog.json")
+    parts = fetch_json(SITE + "/shared/data/parts.json")
+    if args == ["--covers"]:
+        covers = []
+        for c in catalog["classes"]:
+            for b in c["books"]:
+                if b.get("cover"):
+                    covers.append(b["cover"])
+        res = {}
+
+        def head(rel):
+            st, data, final, headers, host = fetch_path("/" + rel.lstrip("/"))
+            return rel, st, headers.get("content-length", ""), headers.get("content-type", "")
+
+        with concurrent.futures.ThreadPoolExecutor(8) as ex:
+            for rel, st, cl, ct in ex.map(head, covers):
+                res[rel] = {"status": st, "length": cl, "ctype": ct}
+        total = sum(int(v["length"] or 0) for v in res.values() if str(v["length"]).isdigit())
+        json.dump({"covers": res, "total": total}, open(out_dir + "/covers.json", "w"), indent=1)
+        print("covers:", len(res), "total bytes:", total, "avg:", total // max(1, len(res)))
+        return
+    report = []
+    for key in args:
+        mm = re.match(r"class-(\d+)/([^/]+)$", key)
+        if mm:
+            cls, bs = int(mm.group(1)), mm.group(2)
+            book = next(b for c in catalog["classes"] if c["n"] == cls for b in c["books"] if b["slug"] == bs)
+            keys = [
+                f"class-{cls}/{bs}/section-{ch['n']}/{ch['slug']}"
+                for ch in book["chapters"]
+                if ch.get("ready")
+            ]
+            keys = keys[: int(os.environ.get("PROBE_LIMIT", "1"))]
+        else:
+            keys = [key]
+        for k in keys:
+            print("== crawling", k, flush=True)
+            r = crawl_chapter(catalog, parts, k)
+            kept = r.pop("kept")
+            report.append(r)
+            print(
+                json.dumps({x: r[x] for x in ("chapter", "parts", "fetched", "remaining_queue", "elapsed", "total_bytes", "exts", "missing", "external")}, ensure_ascii=False)[:1600],
+                flush=True,
+            )
+            if out_dir:
+                safe = k.replace("/", "__")
+                fdir = os.path.join(out_dir, "files", safe)
+                os.makedirs(fdir, exist_ok=True)
+                for p, data in kept.items():
+                    rel = p.lstrip("/").replace("..", "_")
+                    dst = os.path.join(fdir, rel)
+                    os.makedirs(os.path.dirname(dst), exist_ok=True)
+                    open(dst, "wb").write(data)
+    json.dump(report, open(out_dir + "/report.json", "w"), ensure_ascii=False, indent=1)
+
+
+if __name__ == "__main__":
+    main()

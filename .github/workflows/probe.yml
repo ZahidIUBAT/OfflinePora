@@ -1,0 +1,57 @@
+name: Site probe (temporary)
+
+# Development-only workflow: runs tools/probe.py against porashona.bd from a
+# runner that can reach it, and commits the report + downloaded chapter files
+# under tools/probe-out/ on the current branch so the sandbox can read them.
+# Deleted before the first release.
+
+on:
+  workflow_dispatch:
+    inputs:
+      chapters:
+        description: 'Space-separated chapter keys (class-N/book/section-K/slug) or book keys (class-N/book)'
+        required: true
+        default: 'class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho'
+      job:
+        description: 'crawl | covers'
+        required: false
+        default: 'crawl'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: probe-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Run probe
+        env:
+          PROBE_OUT: tools/probe-out
+          PROBE_LIMIT: '2'
+        run: |
+          set -euo pipefail
+          if [ "${{ inputs.job }}" = "covers" ]; then
+            python3 tools/probe.py --covers
+          else
+            python3 tools/probe.py ${{ inputs.chapters }}
+          fi
+          du -sh tools/probe-out | tail -1
+      - name: Commit probe output
+        run: |
+          set -euo pipefail
+          git config user.name "probe-bot"
+          git config user.email "probe-bot@users.noreply.github.com"
+          git add -f tools/probe-out
+          git commit -q -m "chore(probe): output for ${{ inputs.chapters }}" || echo "nothing to commit"
+          for i in 1 2 3; do
+            git pull -q --rebase origin "${GITHUB_REF_NAME}" && break || sleep 3
+          done
+          git push -q origin "HEAD:${GITHUB_REF_NAME}"
