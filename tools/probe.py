@@ -265,12 +265,113 @@ def main():
     want_covers = "--covers" in raw_args
     want_save_covers = "--save-covers" in raw_args
     want_scan_scenes = "--scan-scenes" in raw_args
-    flags = {"--covers", "--save-covers", "--scan-scenes"}
+    want_scan_all = "--scan-all" in raw_args
+    want_save_icons = "--save-icons" in raw_args
+    want_gallery = "--gallery" in raw_args
+    flags = {"--covers", "--save-covers", "--scan-scenes", "--scan-all", "--save-icons", "--gallery"}
     args = [a for a in raw_args if a not in flags]
     out_dir = os.environ.get("PROBE_OUT", "probe-out")
     os.makedirs(out_dir, exist_ok=True)
     catalog = fetch_json(SITE + "/shared/data/catalog.json")
     parts = fetch_json(SITE + "/shared/data/parts.json")
+    if want_save_icons:
+        idir = out_dir + "/icons"
+        os.makedirs(idir, exist_ok=True)
+        for rel in ("shared/icons/pwa/icon-192.png", "shared/icons/pwa/icon-512.png",
+                    "shared/icons/pwa/icon-maskable-512.png", "shared/icons/favicon.svg",
+                    "shared/icons/pwa/apple-touch-icon.png", "manifest.webmanifest"):
+            st, data, final, headers, host = fetch_path("/" + rel)
+            if st == 200 and data:
+                open(os.path.join(idir, os.path.basename(rel)), "wb").write(data)
+                print("icon:", rel, len(data))
+            else:
+                print("icon MISSING:", rel, st)
+        if not args and not want_covers and not want_save_covers and not want_scan_scenes and not want_scan_all and not want_gallery:
+            return
+    if want_gallery:
+        base = "https://porashuna.sgp1.digitaloceanspaces.com/user-submitted-videos/"
+        st, data, final, headers, host = get(base + "index.json")
+        print("gallery index:", st, len(data))
+        g = {}
+        if st == 200:
+            try:
+                j = json.loads(data.decode("utf-8"))
+                parts = j.get("parts") or {}
+                print("gallery parts listed:", len(parts))
+                sample = list(parts.items())[:3]
+                print("sample entry:", json.dumps(sample, ensure_ascii=False)[:500])
+                g["index_bytes"] = len(data)
+                g["parts"] = len(parts)
+                g["sample"] = sample
+                # fetch one part's videos.json
+                if sample:
+                    pk = sample[0][0]
+                    st2, data2, f2, h2, ho2 = get(base + pk + ".json")
+                    print("part json:", st2, len(data2))
+                    if st2 == 200:
+                        pj = json.loads(data2.decode("utf-8"))
+                        g["part_json"] = pj if len(data2) < 4000 else str(pj)[:3000]
+                        print(json.dumps(pj, ensure_ascii=False)[:1200])
+            except Exception as e:
+                print("gallery parse error:", e)
+            json.dump(g, open(out_dir + "/gallery.json", "w"), ensure_ascii=False, indent=1)
+        if not args and not want_covers and not want_save_covers and not want_scan_scenes and not want_scan_all:
+            return
+    if want_scan_all:
+        keys = list(parts.keys())
+        FN_RE = re.compile(r"fonts\.googleapis\.com/css2?\?([^'\")]+)")
+        EXT_RE = re.compile(r"""https?://[^\s'\"`)]+""")
+        IMP_RE = re.compile(r"""(?:from\s*|import\s*\(\s*|import\s+)['\"]([^'\"]+)['\"]""")
+        def scan_one(k):
+            m = re.match(r"class-(\d+)/([^/]+)/section-(\d+)/([^/]+)$", k)
+            cls, book = int(m.group(1)), m.group(2)
+            voc = is_vocational(catalog, cls, book)
+            h = CDN if voc else SITE
+            out = {"parts": len(parts.get(k, []))}
+            for name in ("main.js", "style.css", "scene.js", "voice.js", "data.js", "pics.js"):
+                path = f"/book/{k}/assets/{name}"
+                st, data, final, headers, host = fetch_path(path, CDN if (name.endswith(".m4a") or name == "voice.js") else h)
+                out[name] = st
+                if st == 200:
+                    out[name + "_size"] = len(data)
+                    if name in ("main.js", "style.css", "voice.js"):
+                        txt = data.decode("utf-8", "replace")
+                        if name == "style.css":
+                            out["fonts"] = sorted(set(re.findall(r"fonts\.googleapis\.com/css2?\?([^'\")]+)", txt)))
+                        if name == "main.js":
+                            out["cdn"] = sorted(set(u for u in EXT_RE.findall(txt) if "jsdelivr" in u or "googleapis" in u or "gstatic" in u or "cloudflare" in u))
+                            out["imports"] = sorted(set(IMP_RE.findall(txt)))
+                        if name == "voice.js":
+                            out["clips"] = len(re.findall(r"\.m4a", txt)) // 2 or len(re.findall(r'f:"', txt))
+                            out["voice_size"] = len(data)
+            return k, out
+        scan = {}
+        with concurrent.futures.ThreadPoolExecutor(32) as ex:
+            for k, out in ex.map(scan_one, keys):
+                scan[k] = out
+        json.dump(scan, open(out_dir + "/scan.json", "w"), ensure_ascii=False)
+        fonts = collections.Counter()
+        voices = []
+        cdn = collections.Counter()
+        tot = collections.Counter()
+        for k, o in scan.items():
+            for f in o.get("fonts", []):
+                fonts[f] += 1
+            for c in o.get("cdn", []):
+                cdn[c] += 1
+            for n in ("main.js_size", "style.css_size", "scene.js_size", "voice.js_size"):
+                tot[n] += o.get(n, 0)
+            if o.get("voice.js") == 200:
+                voices.append((k, o.get("voice.js_size"), o.get("clips")))
+        print("scanned:", len(scan))
+        print("fonts:", fonts.most_common(20))
+        print("cdn:", cdn.most_common(20))
+        print("totals:", dict(tot))
+        print("voice chapters:", len(voices), voices[:5])
+        print("scene chapters:", sum(1 for o in scan.values() if o.get("scene.js") == 200))
+        print("imports:", collections.Counter(i for o in scan.values() for i in o.get("imports", [])).most_common(20))
+        if not args and not want_covers and not want_save_covers and not want_scan_scenes:
+            return
     if want_scan_scenes:
         # which chapters actually ship a built-in animated scene (assets/scene.js)?
         keys = list(parts.keys())

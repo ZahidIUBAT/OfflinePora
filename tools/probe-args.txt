@@ -1,2 +1,3 @@
---scan-scenes
---save-covers
+--scan-all
+--save-icons
+--gallery
