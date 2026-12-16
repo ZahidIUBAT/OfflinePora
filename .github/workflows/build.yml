@@ -161,11 +161,19 @@ jobs:
         run: |
           set -euo pipefail
           RUN_URL="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
-          ERRORS="$(grep -E '^(e: |FAILURE|\* What went wrong|.*Execution failed|.*> Task .* FAILED|.*error:|.*Unresolved reference|.*::error::|BT=|ANDROID_HOME=|package: |min line:|target line:|sdkVersion)' build.log 2>/dev/null | head -60 || true)"
+          ERRORS="$(grep -E '^(e: |FAILURE|\* What went wrong|.*Execution failed|.*> Task .* FAILED|.*error:|.*Unresolved reference|.*::error::|BT=|ANDROID_HOME=|package: |min line:|target line:|sdkVersion|.* > .* FAILED|.*Test.*>.*)' build.log 2>/dev/null | head -60 || true)"
           TAIL="$(tail -n 35 build.log 2>/dev/null || true)"
+          FAILED_TESTS="$(grep -l '<failure' app/build/test-results/testDebugUnitTest/*.xml 2>/dev/null | head -4 | xargs -r grep -H -A4 '<failure' 2>/dev/null | cut -c1-400 | head -60 || true)"
           {
             echo "Build failed on \`${{ github.ref_name }}\` @ \`${GITHUB_SHA:0:7}\` — $RUN_URL"
             echo
+            if [ -n "$FAILED_TESTS" ]; then
+              echo 'Failed tests:'
+              echo '```'
+              echo "$FAILED_TESTS" | head -c 6000
+              echo '```'
+              echo
+            fi
             if [ -n "$ERRORS" ]; then
               echo '```'
               echo "$ERRORS" | cut -c1-500 | head -c 6000

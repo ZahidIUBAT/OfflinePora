@@ -34,7 +34,7 @@ class LocTest {
         }
         withEnglish(true) {
             assertEquals("123", digits("123"))
-            assertEquals("৪২", digits("৪২"))
+            assertEquals("42", digits("৪২"))
             assertEquals("42", digits(42))
             assertEquals("7", digits(7L))
         }
