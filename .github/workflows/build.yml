@@ -105,7 +105,10 @@ jobs:
         if: startsWith(github.ref, 'refs/tags/v') || inputs.release == true
         run: |
           set -euo pipefail
-          BT="$ANDROID_HOME/build-tools/36.0.0"
+          exec > >(tee -a build.log) 2>&1
+          echo "ANDROID_HOME=$ANDROID_HOME ANDROID_SDK_ROOT=$ANDROID_SDK_ROOT"
+          BT="${ANDROID_HOME:-$ANDROID_SDK_ROOT}/build-tools/36.0.0"
+          echo "BT=$BT"; ls "$BT" | head -20
           APK="$(ls app/build/outputs/apk/release/*.apk | head -1)"
           echo "apk=$APK"
           "$BT/apksigner" verify --verbose --print-certs "$APK" | tee apksigner.txt
