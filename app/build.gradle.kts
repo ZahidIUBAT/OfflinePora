@@ -24,9 +24,9 @@ kotlin {
 // ---------------------------------------------------------------------------
 val keystoreFile = rootProject.file("signing/offlinepora.p12")
 val hasKeystore = keystoreFile.exists()
-val ksStorePassword = System.getenv("OFFLINEPORA_KEYSTORE_PASSWORD") ?: "offlinepora-release"
-val ksAlias = System.getenv("OFFLINEPORA_KEY_ALIAS") ?: "offlinepora"
-val ksKeyPassword = System.getenv("OFFLINEPORA_KEY_PASSWORD") ?: ksStorePassword
+val ksStorePassword = System.getenv("OFFLINEPORA_KEYSTORE_PASSWORD")?.takeIf { it.isNotBlank() } ?: "offlinepora-release"
+val ksAlias = System.getenv("OFFLINEPORA_KEY_ALIAS")?.takeIf { it.isNotBlank() } ?: "offlinepora"
+val ksKeyPassword = System.getenv("OFFLINEPORA_KEY_PASSWORD")?.takeIf { it.isNotBlank() } ?: ksStorePassword
 
 // Version metadata comes from CI (tag name / run number) so the installed APK
 // always matches the release it was downloaded from.
