@@ -286,9 +286,9 @@ def main():
             refs |= set(re.findall(r"""fetch\(\s*['"]([^'"]+)['"]""", text))
             keep = []
             for r in sorted(refs):
-                if r.startswith(("http", "//", "data:", "mailto:", "#")):
-                    if r.startswith("#"):
-                        continue
+                if r.startswith("#"):
+                    continue
+                if r.startswith(("http", "//", "data:", "mailto:")):
                     if "/shared/" in r or "porashona" in r:
                         keep.append(urllib.parse.urlparse(r).path)
                     continue
@@ -301,7 +301,7 @@ def main():
             while queue:
                 q = queue.pop(0)
                 q = q.split("#")[0].split("?")[0]
-                if not q.startswith("/") or q in seen or ".." in q or len(seen) > 60:
+                if not q.startswith("/") or q == "/" or q.endswith("/") or q in seen or ".." in q or len(seen) > 60:
                     continue
                 seen.add(q)
                 st2, d2, f2, h2, ho2 = fetch_path(q)
