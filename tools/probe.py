@@ -288,13 +288,10 @@ def main():
                 txt = data.decode("utf-8", "replace")
                 head = txt[:1500]
                 res["head"] = head
-                opens = []
-                for mm in re.finditer(r"whenVisible\(\s*\$\(['"]#([a-z0-9_-]+)['"]\)", txt):
-                    opens.append(mm.group(1))
+                opens = [mm.group(1) for mm in re.finditer(r'''whenVisible\(\s*\$\(['"]#([a-z0-9_-]+)['"]\)''', txt)]
                 res["whenVisible"] = opens
-                res["dynamic"] = re.findall(r"import\((['"])([^'"]+)\1\)", txt)
-                res["static"] = re.findall(r"^import\s+(?:[^'\"]+from\s+)?(['\"])([^'\"]+)\1", txt, re.M)
-                res["timeout_callbacks"] = len(re.findall(r"import\(['"]\./", txt))
+                res["dynamic"] = [(a, b) for a, b in re.findall(r'''import\((['"])([^'"]+)\1\)''', txt)]
+                res["static"] = [(a, b) for a, b in re.findall(r'''^import\s+(?:[^'"]+from\s+)?(['"])([^'"]+)\1''', txt, re.M)]
                 for name in ("art.js", "draw.js", "geo.js", "scene3d.js", "cell3d.js", "pics.js", "data.js", "voice.js", "scene.js"):
                     if name in txt:
                         idx = txt.find(name)
