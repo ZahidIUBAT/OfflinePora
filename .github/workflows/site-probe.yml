@@ -9,6 +9,7 @@ on:
     paths:
       - 'tools/probe-args.txt'
       - 'tools/probe.py'
+      - '.github/workflows/site-probe.yml'
   workflow_dispatch:
 
 permissions:
@@ -48,15 +49,12 @@ jobs:
             await github.rest.issues.createComment({ owner: context.repo.owner, repo: context.repo.repo, issue_number: 1, body });
       - name: Commit probe output
         run: |
-          set -euo pipefail
+          set -x
           git config user.name "probe-bot"
           git config user.email "probe-bot@users.noreply.github.com"
-          find tools/probe-out -type f | head -20
-          find tools/probe-out -type f | wc -l
+          git status --short | head -20
+          # Pull first so the commit sits on top of the current branch head (the push that triggered this run).
+          git pull -q --rebase origin "${GITHUB_REF_NAME}" || true
           git add -f -A tools/probe-out tools/probe.py tools/probe-args.txt
-          git status --short | head -10
           git commit -q -m "chore(probe): output" || echo "nothing to commit"
-          for i in 1 2 3; do
-            git pull -q --rebase origin "${GITHUB_REF_NAME}" && break || sleep 3
-          done
-          git push -q origin "HEAD:${GITHUB_REF_NAME}"
+          git push -q origin "HEAD:${GITHUB_REF_NAME}" || { git push origin "HEAD:${GITHUB_REF_NAME}" 2>&1 | tail -20; exit 1; }
