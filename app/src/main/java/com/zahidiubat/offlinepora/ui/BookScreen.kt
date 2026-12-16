@@ -24,6 +24,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.DeleteOutline
 import androidx.compose.material.icons.filled.Download
+import androidx.compose.material.icons.filled.DownloadDone
 import androidx.compose.material.icons.filled.PlayCircle
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
@@ -258,31 +259,48 @@ fun BookScreen(
                             }
                             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                                 if (ch.key.isNotEmpty()) {
-                                    Button(
-                                        onClick = { onOpenChapter(ch, "intro") },
-                                        colors = ButtonDefaults.buttonColors(
-                                            containerColor = if (installed != null) PoraColors.Ink else PoraColors.PaperDeep,
-                                            contentColor = if (installed != null) Color.White else PoraColors.Ink,
-                                        ),
-                                        contentPadding = PaddingValues(horizontal = 14.dp, vertical = 8.dp),
-                                        modifier = Modifier.weight(1f),
-                                    ) {
-                                        Icon(Icons.Filled.PlayCircle, null, modifier = Modifier.size(16.dp))
-                                        Spacer(Modifier.width(5.dp))
-                                        Text(if (installed != null) "পড়ো" else "অনলাইনে পড়ো")
-                                    }
-                                    Button(
-                                        onClick = { sheetChapter = ch },
-                                        colors = ButtonDefaults.buttonColors(
-                                            containerColor = if (installed != null) PoraColors.PaperDeep else PoraColors.AccentDeep,
-                                            contentColor = if (installed != null) PoraColors.Ink else Color.White,
-                                        ),
-                                        contentPadding = PaddingValues(horizontal = 14.dp, vertical = 8.dp),
-                                        modifier = Modifier.weight(1f),
-                                    ) {
-                                        Icon(if (installed != null) Icons.Filled.DeleteOutline else Icons.Filled.Download, null, modifier = Modifier.size(16.dp))
-                                        Spacer(Modifier.width(5.dp))
-                                        Text(if (installed != null) "নামানো আছে" else "নামাও")
+                                    if (installed != null) {
+                                        Button(
+                                            onClick = { onOpenChapter(ch, "intro") },
+                                            colors = ButtonDefaults.buttonColors(
+                                                containerColor = PoraColors.Ink,
+                                                contentColor = Color.White,
+                                            ),
+                                            contentPadding = PaddingValues(horizontal = 14.dp, vertical = 8.dp),
+                                            modifier = Modifier.weight(1f),
+                                        ) {
+                                            Icon(Icons.Filled.PlayCircle, null, modifier = Modifier.size(16.dp))
+                                            Spacer(Modifier.width(5.dp))
+                                            Text("পড়ো")
+                                        }
+                                        Button(
+                                            onClick = { sheetChapter = ch },
+                                            colors = ButtonDefaults.buttonColors(
+                                                containerColor = PoraColors.PaperDeep,
+                                                contentColor = PoraColors.Ink,
+                                            ),
+                                            contentPadding = PaddingValues(horizontal = 14.dp, vertical = 8.dp),
+                                            modifier = Modifier.weight(1f),
+                                        ) {
+                                            Icon(Icons.Filled.DownloadDone, null, modifier = Modifier.size(16.dp))
+                                            Spacer(Modifier.width(5.dp))
+                                            Text("নামানো আছে")
+                                        }
+                                    } else {
+                                        // Reading is offline-only: a chapter has to be downloaded before it can open.
+                                        Button(
+                                            onClick = { sheetChapter = ch },
+                                            colors = ButtonDefaults.buttonColors(
+                                                containerColor = PoraColors.AccentDeep,
+                                                contentColor = Color.White,
+                                            ),
+                                            contentPadding = PaddingValues(horizontal = 14.dp, vertical = 8.dp),
+                                            modifier = Modifier.weight(1f),
+                                        ) {
+                                            Icon(Icons.Filled.Download, null, modifier = Modifier.size(16.dp))
+                                            Spacer(Modifier.width(5.dp))
+                                            Text(if (progress != null) "নামছে…" else "নামাও")
+                                        }
                                     }
                                 }
                             }

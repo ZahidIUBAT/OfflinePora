@@ -62,6 +62,10 @@ class AppController(private val app: Application) {
         get() = DownloadMode.fromId(prefs.getString("default_mode", "video"))
         set(v) { prefs.edit().putString("default_mode", v.id).apply() }
 
+    var autoUpdate: Boolean
+        get() = prefs.getBoolean("auto_update", true)
+        set(v) { prefs.edit().putBoolean("auto_update", v).apply() }
+
     init {
         refreshInstalled()
         scope.launch {
@@ -77,7 +81,7 @@ class AppController(private val app: Application) {
             catalog = loaded.first ?: catalog
             searchIndex = loaded.second ?: searchIndex
             loadError = loaded.third
-            if (prefs.getBoolean("auto_update", true)) checkUpdate(silent = true)
+            if (autoUpdate) checkUpdate(silent = true)
         }
     }
 

@@ -52,14 +52,26 @@ class Updater(private val context: Context) {
             var apkUrl = ""
             var size = 0L
             if (assets != null) {
+                // Prefer our versioned "OfflinePora-…-release.apk" asset if several APKs are attached.
+                var fallbackUrl = ""
+                var fallbackSize = 0L
                 for (i in 0 until assets.length()) {
                     val a = assets.getJSONObject(i)
                     val name = a.optString("name").lowercase()
-                    if (name.endsWith(".apk")) {
+                    if (!name.endsWith(".apk")) continue
+                    if (name.startsWith("offlinepora-")) {
                         apkUrl = a.optString("browser_download_url")
                         size = a.optLong("size")
                         break
                     }
+                    if (fallbackUrl.isEmpty()) {
+                        fallbackUrl = a.optString("browser_download_url")
+                        fallbackSize = a.optLong("size")
+                    }
+                }
+                if (apkUrl.isEmpty() && fallbackUrl.isNotEmpty()) {
+                    apkUrl = fallbackUrl
+                    size = fallbackSize
                 }
             }
             if (tag.isEmpty() || apkUrl.isEmpty()) return@withContext null

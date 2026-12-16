@@ -60,7 +60,7 @@ import java.util.Locale
 fun SettingsScreen(controller: AppController, onBack: () -> Unit) {
     var confirmWipe by remember { mutableStateOf(false) }
     var mode by remember { mutableStateOf(controller.defaultMode) }
-    var autoCheck by remember { mutableStateOf(true) }
+    var autoCheck by remember { mutableStateOf(controller.autoUpdate) }
     val installed = controller.installed
     val totalBytes = installed.values.sumOf { it.bytes }
 
@@ -134,7 +134,10 @@ fun SettingsScreen(controller: AppController, onBack: () -> Unit) {
                             }
                             Switch(
                                 checked = autoCheck,
-                                onCheckedChange = { autoCheck = it },
+                                onCheckedChange = {
+                                    autoCheck = it
+                                    controller.autoUpdate = it
+                                },
                                 colors = SwitchDefaults.colors(checkedTrackColor = PoraColors.Leaf),
                             )
                         }
