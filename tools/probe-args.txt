@@ -1,1 +1,5 @@
---scan-all
+class-11/chemistry-2/section-3/porimangato-roshayon
+class-11/physics-2/section-4/choumbok-kriya
+class-3/bgs/section-5/mohadesh-o-mohashagor
+class-9/computer-application-2/section-8/equation-editor-byabohar
+class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon
