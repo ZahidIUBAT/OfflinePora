@@ -287,18 +287,21 @@ def main():
             keep = []
             for r in sorted(refs):
                 if r.startswith(("http", "//", "data:", "mailto:", "#")):
+                    if r.startswith("#"):
+                        continue
                     if "/shared/" in r or "porashona" in r:
                         keep.append(urllib.parse.urlparse(r).path)
                     continue
                 if r.startswith("/") and not r.endswith("/"):
                     keep.append(r.split("?")[0])
                 elif r.startswith(("./", "../")) and not r.endswith("/"):
-                    keep.append(urllib.parse.urlparse(urllib.parse.urljoin("https://x" + path.rsplit("/", 1)[0] + "/", r)).path)
+                    keep.append(urllib.parse.urlparse(urllib.parse.urljoin("https://x" + path.rsplit("/", 1)[0] + "/", r)).path.split("#")[0])
             queue = list(dict.fromkeys(keep))
             seen = set()
             while queue:
                 q = queue.pop(0)
-                if q in seen or ".." in q or len(seen) > 60:
+                q = q.split("#")[0].split("?")[0]
+                if not q.startswith("/") or q in seen or ".." in q or len(seen) > 60:
                     continue
                 seen.add(q)
                 st2, d2, f2, h2, ho2 = fetch_path(q)
