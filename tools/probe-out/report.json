@@ -1,0 +1,1198 @@
+[
+ {
+  "chapter": "class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho",
+  "vocational": false,
+  "parts": [
+   "intro",
+   "ongkopaton-o-sthaniyo-man",
+   "deshiyo-o-antorjatik-riti",
+   "moulik-jougik-o-shohomoulik",
+   "bibhajyota",
+   "goshagu-o-loshagu",
+   "shadharon-bhognangsho-o-tulona",
+   "bhognangsher-jog-biyog-gun-bhag",
+   "bhognangsher-goshagu-loshagu",
+   "bhognangsher-shorolikoron",
+   "doshomik-bhognangsho",
+   "goshagu-na-loshagu",
+   "nije-kore-dekho",
+   "mcq"
+  ],
+  "fetched": 47,
+  "remaining_queue": 0,
+  "elapsed": 26.7,
+  "total_bytes": 423887,
+  "bytes_by_ext": {
+   "text/html": 216887,
+   ".js": 103690,
+   ".svg": 67232,
+   ".css": 32724,
+   ".webmanifest": 2084,
+   ".png": 1270
+  },
+  "exts": {
+   "text/html": 14,
+   ".js": 2,
+   ".css": 2,
+   ".svg": 2,
+   ".webmanifest": 1,
+   ".png": 1
+  },
+  "missing": {
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/mcq": 1,
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/goshagu-na-loshagu": 1,
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/deshiyo-o-antorjatik-riti": 1,
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/shadharon-bhognangsho-o-tulona": 1,
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/assets/style.css": 1,
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/doshomik-bhognangsho": 1,
+   "/x/shared/icons/icons.svg": 1,
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/assets/main.js": 1,
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/bhognangsher-jog-biyog-gun-bhag": 1,
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/ongkopaton-o-sthaniyo-man": 1,
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/bhognangsher-shorolikoron": 1,
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/bhognangsher-goshagu-loshagu": 1,
+   "/x/shared/css/base.css": 1,
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/nije-kore-dekho": 1,
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/bibhajyota": 1,
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/moulik-jougik-o-shohomoulik": 1,
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/goshagu-o-loshagu": 1,
+   "/x/shared/icons/favicon.svg": 1,
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/intro": 1,
+   "/x/book/class-6/math/section-2/onupat-o-shotokora/lesson/intro": 1,
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/assets/scene.js": 1,
+   "/x/shared/js/lesson-kit.js": 1,
+   "/x/shared/js/${videoStoreBase()}index.json": 1,
+   "/x/shared/js/${url}5e.json": 1,
+   "/x/shared/js/math.js": 1
+  },
+  "external": {
+   "fonts.googleapis.com": 16,
+   "cdn.jsdelivr.net": 16,
+   "static.cloudflareinsights.com": 14,
+   "fonts.gstatic.com": 14,
+   "www.googletagmanager.com": 14
+  },
+  "files": {
+   "/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/assets/main.js": {
+    "status": 200,
+    "size": 66952,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"4bdfba9f2ee547f2008d19361665bc31\"",
+    "lm": ""
+   },
+   "/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/assets/style.css": {
+    "status": 200,
+    "size": 25285,
+    "ctype": "text/css",
+    "host": "https://porashona.bd",
+    "etag": "\"d81acbb5db91446e323cd07968f78792\"",
+    "lm": ""
+   },
+   "/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/bhognangsher-goshagu-loshagu": {
+    "status": 200,
+    "size": 12670,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/bhognangsher-jog-biyog-gun-bhag": {
+    "status": 200,
+    "size": 18205,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/bhognangsher-shorolikoron": {
+    "status": 200,
+    "size": 12674,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/bibhajyota": {
+    "status": 200,
+    "size": 13873,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/deshiyo-o-antorjatik-riti": {
+    "status": 200,
+    "size": 17110,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/doshomik-bhognangsho": {
+    "status": 200,
+    "size": 17146,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/goshagu-na-loshagu": {
+    "status": 200,
+    "size": 12715,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/goshagu-o-loshagu": {
+    "status": 200,
+    "size": 19399,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/intro": {
+    "status": 200,
+    "size": 13872,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/mcq": {
+    "status": 200,
+    "size": 22524,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/moulik-jougik-o-shohomoulik": {
+    "status": 200,
+    "size": 15470,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/nije-kore-dekho": {
+    "status": 200,
+    "size": 11674,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/ongkopaton-o-sthaniyo-man": {
+    "status": 200,
+    "size": 14008,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/shadharon-bhognangsho-o-tulona": {
+    "status": 200,
+    "size": 15547,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/manifest.webmanifest": {
+    "status": 200,
+    "size": 2084,
+    "ctype": "application/manifest+json",
+    "host": "https://porashona.bd",
+    "etag": "\"f14069fde2390de725749e6db8a573de\"",
+    "lm": ""
+   },
+   "/shared/css/base.css": {
+    "status": 200,
+    "size": 7439,
+    "ctype": "text/css",
+    "host": "https://porashona.bd",
+    "etag": "\"07c4c974d042e4f28116c77c23f01d1f\"",
+    "lm": ""
+   },
+   "/shared/icons/favicon.svg": {
+    "status": 200,
+    "size": 658,
+    "ctype": "image/svg+xml",
+    "host": "https://porashona.bd",
+    "etag": "\"16ff497bd3e53703d595e64d594778e3\"",
+    "lm": ""
+   },
+   "/shared/icons/icons.svg": {
+    "status": 200,
+    "size": 66574,
+    "ctype": "image/svg+xml",
+    "host": "https://porashona.bd",
+    "etag": "\"04b891e78cc62c8284c1c1871a76a793\"",
+    "lm": ""
+   },
+   "/shared/icons/pwa/apple-touch-icon.png": {
+    "status": 200,
+    "size": 1270,
+    "ctype": "image/png",
+    "host": "https://porashona.bd",
+    "etag": "\"012e3015f00f16cb95ee7ecef0fe50eb\"",
+    "lm": ""
+   },
+   "/shared/js/lesson-kit.js": {
+    "status": 200,
+    "size": 36738,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"71277fb30f3446462c83776cfddcba64\"",
+    "lm": ""
+   },
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/assets/main.js": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/assets/scene.js": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/assets/style.css": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/bhognangsher-goshagu-loshagu": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/bhognangsher-jog-biyog-gun-bhag": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/bhognangsher-shorolikoron": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/bibhajyota": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/deshiyo-o-antorjatik-riti": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/doshomik-bhognangsho": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/goshagu-na-loshagu": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/goshagu-o-loshagu": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/intro": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/mcq": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/moulik-jougik-o-shohomoulik": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/nije-kore-dekho": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/ongkopaton-o-sthaniyo-man": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/lesson/shadharon-bhognangsho-o-tulona": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/math/section-2/onupat-o-shotokora/lesson/intro": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/shared/css/base.css": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/shared/icons/favicon.svg": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/shared/icons/icons.svg": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/shared/js/${url}5e.json": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/shared/js/${videoStoreBase()}index.json": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/shared/js/lesson-kit.js": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/shared/js/math.js": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   }
+  },
+  "queue_sample": []
+ },
+ {
+  "chapter": "class-1/math/section-1/tulona-kori",
+  "vocational": false,
+  "parts": [
+   "intro",
+   "kom-beshi",
+   "choto-boro-khato-lomba",
+   "kache-dure",
+   "halka-bhari",
+   "kheli",
+   "mcq"
+  ],
+  "fetched": 34,
+  "remaining_queue": 0,
+  "elapsed": 7.3,
+  "total_bytes": 264397,
+  "bytes_by_ext": {
+   "text/html": 89175,
+   ".js": 71801,
+   ".svg": 67232,
+   ".css": 32835,
+   ".webmanifest": 2084,
+   ".png": 1270
+  },
+  "exts": {
+   "text/html": 7,
+   ".js": 2,
+   ".css": 2,
+   ".svg": 2,
+   ".webmanifest": 1,
+   ".png": 1
+  },
+  "missing": {
+   "/x/book/class-1/math/section-1/tulona-kori/lesson/mcq": 1,
+   "/x/book/class-1/math/section-1/tulona-kori/assets/style.css": 1,
+   "/x/shared/icons/icons.svg": 1,
+   "/x/book/class-1/math/section-1/tulona-kori/lesson/kheli": 1,
+   "/x/book/class-1/math/section-1/tulona-kori/assets/main.js": 1,
+   "/x/book/class-1/math/section-1/tulona-kori/lesson/kache-dure": 1,
+   "/x/shared/css/base.css": 1,
+   "/x/book/class-1/math/section-1/tulona-kori/lesson/kom-beshi": 1,
+   "/x/book/class-1/math/section-1/tulona-kori/lesson/halka-bhari": 1,
+   "/x/book/class-1/math/section-1/tulona-kori/lesson/choto-boro-khato-lomba": 1,
+   "/x/shared/icons/favicon.svg": 1,
+   "/x/book/class-1/math/section-1/tulona-kori/lesson/intro": 1,
+   "/x/book/class-1/math/section-2/gonona/lesson/intro": 1,
+   "/x/book/class-1/math/section-1/tulona-kori/assets/scene.js": 1,
+   "/x/shared/js/lesson-kit.js": 1,
+   "/x/book/class-1/math/section-1/tulona-kori/assets/pics.js": 1,
+   "/x/shared/js/${videoStoreBase()}index.json": 1,
+   "/x/shared/js/${url}5e.json": 1,
+   "/x/shared/js/math.js": 1
+  },
+  "external": {
+   "fonts.googleapis.com": 9,
+   "cdn.jsdelivr.net": 8,
+   "static.cloudflareinsights.com": 7,
+   "fonts.gstatic.com": 7,
+   "www.googletagmanager.com": 7
+  },
+  "files": {
+   "/book/class-1/math/section-1/tulona-kori/assets/main.js": {
+    "status": 200,
+    "size": 35063,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"70d8dbb57b8a0510625b1875cedbdd10\"",
+    "lm": ""
+   },
+   "/book/class-1/math/section-1/tulona-kori/assets/style.css": {
+    "status": 200,
+    "size": 25396,
+    "ctype": "text/css",
+    "host": "https://porashona.bd",
+    "etag": "\"c41804bfa01946facd8c5782db32a4b6\"",
+    "lm": ""
+   },
+   "/book/class-1/math/section-1/tulona-kori/lesson/choto-boro-khato-lomba": {
+    "status": 200,
+    "size": 15904,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-1/math/section-1/tulona-kori/lesson/halka-bhari": {
+    "status": 200,
+    "size": 12128,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-1/math/section-1/tulona-kori/lesson/intro": {
+    "status": 200,
+    "size": 11543,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-1/math/section-1/tulona-kori/lesson/kache-dure": {
+    "status": 200,
+    "size": 12269,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-1/math/section-1/tulona-kori/lesson/kheli": {
+    "status": 200,
+    "size": 13152,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-1/math/section-1/tulona-kori/lesson/kom-beshi": {
+    "status": 200,
+    "size": 13647,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-1/math/section-1/tulona-kori/lesson/mcq": {
+    "status": 200,
+    "size": 10532,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/manifest.webmanifest": {
+    "status": 200,
+    "size": 2084,
+    "ctype": "application/manifest+json",
+    "host": "https://porashona.bd",
+    "etag": "\"f14069fde2390de725749e6db8a573de\"",
+    "lm": ""
+   },
+   "/shared/css/base.css": {
+    "status": 200,
+    "size": 7439,
+    "ctype": "text/css",
+    "host": "https://porashona.bd",
+    "etag": "\"07c4c974d042e4f28116c77c23f01d1f\"",
+    "lm": ""
+   },
+   "/shared/icons/favicon.svg": {
+    "status": 200,
+    "size": 658,
+    "ctype": "image/svg+xml",
+    "host": "https://porashona.bd",
+    "etag": "\"16ff497bd3e53703d595e64d594778e3\"",
+    "lm": ""
+   },
+   "/shared/icons/icons.svg": {
+    "status": 200,
+    "size": 66574,
+    "ctype": "image/svg+xml",
+    "host": "https://porashona.bd",
+    "etag": "\"04b891e78cc62c8284c1c1871a76a793\"",
+    "lm": ""
+   },
+   "/shared/icons/pwa/apple-touch-icon.png": {
+    "status": 200,
+    "size": 1270,
+    "ctype": "image/png",
+    "host": "https://porashona.bd",
+    "etag": "\"012e3015f00f16cb95ee7ecef0fe50eb\"",
+    "lm": ""
+   },
+   "/shared/js/lesson-kit.js": {
+    "status": 200,
+    "size": 36738,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"71277fb30f3446462c83776cfddcba64\"",
+    "lm": ""
+   },
+   "/x/book/class-1/math/section-1/tulona-kori/assets/main.js": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-1/math/section-1/tulona-kori/assets/pics.js": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-1/math/section-1/tulona-kori/assets/scene.js": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-1/math/section-1/tulona-kori/assets/style.css": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-1/math/section-1/tulona-kori/lesson/choto-boro-khato-lomba": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-1/math/section-1/tulona-kori/lesson/halka-bhari": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-1/math/section-1/tulona-kori/lesson/intro": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-1/math/section-1/tulona-kori/lesson/kache-dure": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-1/math/section-1/tulona-kori/lesson/kheli": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-1/math/section-1/tulona-kori/lesson/kom-beshi": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-1/math/section-1/tulona-kori/lesson/mcq": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-1/math/section-2/gonona/lesson/intro": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/shared/css/base.css": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/shared/icons/favicon.svg": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/shared/icons/icons.svg": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/shared/js/${url}5e.json": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/shared/js/${videoStoreBase()}index.json": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/shared/js/lesson-kit.js": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/shared/js/math.js": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   }
+  },
+  "queue_sample": []
+ },
+ {
+  "chapter": "class-6/english/section-1/going-to-a-new-school",
+  "vocational": false,
+  "parts": [
+   "intro",
+   "new-school-form",
+   "first-day",
+   "feelings-talk",
+   "lets-play",
+   "good-news",
+   "bad-news",
+   "railway-station",
+   "station-picture",
+   "mcq"
+  ],
+  "fetched": 42,
+  "remaining_queue": 0,
+  "elapsed": 10.8,
+  "total_bytes": 233318,
+  "bytes_by_ext": {
+   "text/html": 67784,
+   ".svg": 67232,
+   ".js": 64741,
+   ".css": 30207,
+   ".webmanifest": 2084,
+   ".png": 1270
+  },
+  "exts": {
+   "text/html": 10,
+   ".js": 2,
+   ".css": 2,
+   ".svg": 2,
+   ".webmanifest": 1,
+   ".png": 1
+  },
+  "missing": {
+   "/x/book/class-6/english/section-1/going-to-a-new-school/lesson/good-news": 1,
+   "/x/book/class-6/english/section-1/going-to-a-new-school/lesson/bad-news": 1,
+   "/x/book/class-6/english/section-1/going-to-a-new-school/lesson/mcq": 1,
+   "/x/book/class-6/english/section-1/going-to-a-new-school/assets/style.css": 1,
+   "/x/shared/icons/icons.svg": 1,
+   "/x/book/class-6/english/section-1/going-to-a-new-school/assets/main.js": 1,
+   "/x/book/class-6/english/section-1/going-to-a-new-school/lesson/lets-play": 1,
+   "/x/book/class-6/english/section-1/going-to-a-new-school/lesson/new-school-form": 1,
+   "/x/book/class-6/english/section-1/going-to-a-new-school/lesson/station-picture": 1,
+   "/x/shared/css/base.css": 1,
+   "/x/book/class-6/english/section-1/going-to-a-new-school/lesson/first-day": 1,
+   "/x/book/class-6/english/section-1/going-to-a-new-school/lesson/feelings-talk": 1,
+   "/x/book/class-6/english/section-1/going-to-a-new-school/lesson/railway-station": 1,
+   "/x/shared/icons/favicon.svg": 1,
+   "/x/book/class-6/english/section-1/going-to-a-new-school/lesson/intro": 1,
+   "/x/book/class-6/english/section-2/where-are-you-from/lesson/intro": 1,
+   "/x/book/class-6/english/section-1/going-to-a-new-school/assets/voice.js": 1,
+   "/x/shared/js/lesson-kit.js": 1,
+   "/x/book/class-6/english/section-1/going-to-a-new-school/assets/data.js": 1,
+   "/x/shared/js/en-voice.js": 1,
+   "/x/book/class-6/english/section-1/going-to-a-new-school/assets/pics.js": 1,
+   "/x/shared/js/${videoStoreBase()}index.json": 1,
+   "/x/shared/js/${url}5e.json": 1,
+   "/x/shared/js/math.js": 1
+  },
+  "external": {
+   "fonts.googleapis.com": 14,
+   "static.cloudflareinsights.com": 10,
+   "fonts.gstatic.com": 10,
+   "www.googletagmanager.com": 10
+  },
+  "files": {
+   "/book/class-6/english/section-1/going-to-a-new-school/assets/main.js": {
+    "status": 200,
+    "size": 28003,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"c20b34fd26d2a631679f0f43c9aae428\"",
+    "lm": ""
+   },
+   "/book/class-6/english/section-1/going-to-a-new-school/assets/style.css": {
+    "status": 200,
+    "size": 22768,
+    "ctype": "text/css",
+    "host": "https://porashona.bd",
+    "etag": "\"9968a3b6e620393da9c319e0265f7ecc\"",
+    "lm": ""
+   },
+   "/book/class-6/english/section-1/going-to-a-new-school/lesson/bad-news": {
+    "status": 200,
+    "size": 6372,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-6/english/section-1/going-to-a-new-school/lesson/feelings-talk": {
+    "status": 200,
+    "size": 6606,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-6/english/section-1/going-to-a-new-school/lesson/first-day": {
+    "status": 200,
+    "size": 6792,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-6/english/section-1/going-to-a-new-school/lesson/good-news": {
+    "status": 200,
+    "size": 6690,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-6/english/section-1/going-to-a-new-school/lesson/intro": {
+    "status": 200,
+    "size": 7889,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-6/english/section-1/going-to-a-new-school/lesson/lets-play": {
+    "status": 200,
+    "size": 6730,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-6/english/section-1/going-to-a-new-school/lesson/mcq": {
+    "status": 200,
+    "size": 6832,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-6/english/section-1/going-to-a-new-school/lesson/new-school-form": {
+    "status": 200,
+    "size": 7012,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-6/english/section-1/going-to-a-new-school/lesson/railway-station": {
+    "status": 200,
+    "size": 6470,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-6/english/section-1/going-to-a-new-school/lesson/station-picture": {
+    "status": 200,
+    "size": 6391,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/manifest.webmanifest": {
+    "status": 200,
+    "size": 2084,
+    "ctype": "application/manifest+json",
+    "host": "https://porashona.bd",
+    "etag": "\"f14069fde2390de725749e6db8a573de\"",
+    "lm": ""
+   },
+   "/shared/css/base.css": {
+    "status": 200,
+    "size": 7439,
+    "ctype": "text/css",
+    "host": "https://porashona.bd",
+    "etag": "\"07c4c974d042e4f28116c77c23f01d1f\"",
+    "lm": ""
+   },
+   "/shared/icons/favicon.svg": {
+    "status": 200,
+    "size": 658,
+    "ctype": "image/svg+xml",
+    "host": "https://porashona.bd",
+    "etag": "\"16ff497bd3e53703d595e64d594778e3\"",
+    "lm": ""
+   },
+   "/shared/icons/icons.svg": {
+    "status": 200,
+    "size": 66574,
+    "ctype": "image/svg+xml",
+    "host": "https://porashona.bd",
+    "etag": "\"04b891e78cc62c8284c1c1871a76a793\"",
+    "lm": ""
+   },
+   "/shared/icons/pwa/apple-touch-icon.png": {
+    "status": 200,
+    "size": 1270,
+    "ctype": "image/png",
+    "host": "https://porashona.bd",
+    "etag": "\"012e3015f00f16cb95ee7ecef0fe50eb\"",
+    "lm": ""
+   },
+   "/shared/js/lesson-kit.js": {
+    "status": 200,
+    "size": 36738,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"71277fb30f3446462c83776cfddcba64\"",
+    "lm": ""
+   },
+   "/x/book/class-6/english/section-1/going-to-a-new-school/assets/data.js": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/english/section-1/going-to-a-new-school/assets/main.js": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/english/section-1/going-to-a-new-school/assets/pics.js": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/english/section-1/going-to-a-new-school/assets/style.css": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/english/section-1/going-to-a-new-school/assets/voice.js": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/english/section-1/going-to-a-new-school/lesson/bad-news": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/english/section-1/going-to-a-new-school/lesson/feelings-talk": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/english/section-1/going-to-a-new-school/lesson/first-day": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/english/section-1/going-to-a-new-school/lesson/good-news": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/english/section-1/going-to-a-new-school/lesson/intro": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/english/section-1/going-to-a-new-school/lesson/lets-play": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/english/section-1/going-to-a-new-school/lesson/mcq": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/english/section-1/going-to-a-new-school/lesson/new-school-form": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/english/section-1/going-to-a-new-school/lesson/railway-station": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/english/section-1/going-to-a-new-school/lesson/station-picture": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/book/class-6/english/section-2/where-are-you-from/lesson/intro": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/shared/css/base.css": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/shared/icons/favicon.svg": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/shared/icons/icons.svg": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/shared/js/${url}5e.json": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/shared/js/${videoStoreBase()}index.json": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/shared/js/en-voice.js": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/shared/js/lesson-kit.js": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/x/shared/js/math.js": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   }
+  },
+  "queue_sample": []
+ }
+]
