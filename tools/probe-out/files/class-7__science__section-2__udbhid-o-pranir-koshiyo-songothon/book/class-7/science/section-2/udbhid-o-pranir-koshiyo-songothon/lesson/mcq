@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQNZPCRB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>অনুশীলন: যাচাই ও সারসংক্ষেপ — উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন — সপ্তম শ্রেণি বিজ্ঞান, অধ্যায় ২</title>
+  <meta name="description" content="উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন অধ্যায়ের বহুনির্বাচনি, সংক্ষিপ্ত উত্তর ও সৃজনশীল প্রশ্নে নিজেকে যাচাই আর পুরো অধ্যায়ের সারসংক্ষেপ।">
+  <meta property="og:title" content="অনুশীলন: যাচাই ও সারসংক্ষেপ — উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন — সপ্তম শ্রেণি বিজ্ঞান, অধ্যায় ২">
+  <meta property="og:description" content="উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন অধ্যায়ের বহুনির্বাচনি, সংক্ষিপ্ত উত্তর ও সৃজনশীল প্রশ্নে নিজেকে যাচাই আর পুরো অধ্যায়ের সারসংক্ষেপ।">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="bn_BD">
+  <link rel="canonical" href="https://porashona.bd/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/lesson/mcq">
+  <meta property="og:site_name" content="পড়াশোনা">
+  <meta property="og:url" content="https://porashona.bd/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/lesson/mcq">
+  <meta property="og:image" content="https://porashona.bd/shared/og/class-7-science-2.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="অনুশীলন: যাচাই ও সারসংক্ষেপ — উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন — সপ্তম শ্রেণি বিজ্ঞান, অধ্যায় ২">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#fffaf0">
+  <link rel="prev" href="/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/lesson/nije-kore-dekho">
+  <link rel="icon" type="image/svg+xml" href="../../../../../../shared/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="../../../../../../shared/css/base.css">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+  <meta name="pb-points" content="">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/shared/icons/pwa/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="পড়াশোনা">
+</head>
+<body data-lesson="mcq">
+  <a class="skip" href="#main">মূল পাঠে যাও</a>
+  <!-- ===== Top bar: city-tour passport ===== -->
+
+  <header class="topbar">
+    <nav class="crumbs" aria-label="অবস্থান">
+      <a href="../../../../../../#shelf">পড়াশোনা</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-7">শ্রেণি ৭</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-7/science">বিজ্ঞান</a><span aria-hidden="true">›</span>
+      <a href="intro">অধ্যায় ২</a><span aria-hidden="true">›</span><span aria-current="page">অনুশীলন: যাচাই ও সারসংক্ষেপ</span>
+    </nav>
+    <div class="passport" aria-label="নগর ভ্রমণ পাসপোর্ট — সংগ্রহ করা সিল">
+      <span class="passport-label">ভ্রমণ পাসপোর্ট</span>
+      <ol id="stamp-list">
+        <li data-stamp="cell" title="কোষের গঠন"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-cell-plant"/></svg></li>
+        <li data-stamp="organelle" title="অঙ্গাণু"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-bolt"/></svg></li>
+        <li data-stamp="nucleus" title="নিউক্লিয়াস"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-city-hall"/></svg></li>
+        <li data-stamp="plant" title="উদ্ভিদ টিস্যু"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-leaf"/></svg></li>
+        <li data-stamp="animal" title="প্রাণী টিস্যু"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-arm"/></svg></li>
+        <li data-stamp="nerve" title="স্নায়ু টিস্যু"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-brain"/></svg></li>
+      </ol>
+    </div>
+  </header>
+
+  <div class="chapter-strip wrap">
+    <p class="cs-chapter"><a href="intro">সপ্তম শ্রেণি · বিজ্ঞান · দ্বিতীয় অধ্যায়: উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন</a></p>
+    <p class="cs-count">৯ অংশের ৯ নম্বর</p>
+  </div>
+  <main id="main">
+
+    <section id="quiz" class="block wrap" aria-labelledby="quiz-title">
+      <p class="part-tag">অনুশীলন</p>
+      <h2 id="quiz-title">নিজেকে যাচাই করো</h2>
+      <div class="score-pill" id="score-pill" aria-live="polite">স্কোর: ০</div>
+      <h3 class="sub-title">বহুনির্বাচনি প্রশ্ন</h3>
+      <div id="mcq" class="mcq"></div>
+
+      <h3 class="sub-title">সংক্ষিপ্ত উত্তর প্রশ্ন</h3>
+      <div class="qa">
+        <details><summary>১. পেশির কাজ বর্ণনা করো।</summary><p>পেশি দেহের আকৃতি দেয় ও অস্থি সঞ্চালনে সাহায্য করে; নড়াচড়া ও চলাচলে সাহায্য করে; দেহের ভেতরের অঙ্গগুলোকে রক্ষা করে; আর হৃৎপেশি দেহে রক্ত সঞ্চালনে সাহায্য করে।</p></details>
+        <details><summary>২. আবরণী টিস্যুর বৈশিষ্ট্য লেখো।</summary><p>আবরণী টিস্যু এক বা একাধিক স্তরে সাজানো থাকে; কোষগুলো একটি পাতলা ভিত্তি পর্দার ওপর সাজানো থাকে; এ ধরনের কলায় কোনো আন্তঃকোষীয় ধাত্র (matrix) থাকে না।</p></details>
+        <details><summary>৩. নিউক্লিয়াসের গঠন বর্ণনা করো।</summary><p>প্রোটোপ্লাজমে পর্দাঘেরা সবচেয়ে ঘন বস্তু নিউক্লিয়াস। এর চারটি অংশ — (i) নিউক্লিয়ার পর্দা: দ্বিস্তরবিশিষ্ট, অসংখ্য ছিদ্রযুক্ত (নিউক্লিয়ার রন্ধ্র); (ii) নিউক্লিওপ্লাজম: স্বচ্ছ, দানাদার, জেলির মতো অর্ধতরল পদার্থ; (iii) নিউক্লিওলাস: ক্ষুদ্র, গোলাকার, উজ্জ্বল ও ঘন বস্তু; (iv) নিউক্লিওজালিকা বা ক্রোমাটিন তন্তু: প্যাঁচানো সুতার মতো গঠন, বিভাজনের সময় ক্রোমোজোম হিসেবে দেখা যায়।</p></details>
+        <details><summary>৪. প্লাস্টিডের কাজ উল্লেখ করো।</summary><p>প্লাস্টিড উদ্ভিদের খাদ্য সংশ্লেষণে, বর্ণ গঠনে এবং খাদ্য সঞ্চয়ে মুখ্য ভূমিকা রাখে। ক্লোরোপ্লাস্ট সালোকসংশ্লেষণে সাহায্য করে; ক্রোমোপ্লাস্ট ফুল ও ফলে রঙের বৈচিত্র্য আনে।</p></details>
+        <details><summary>৫. উদ্ভিদের কাণ্ডের অগ্রভাগের টিস্যুর কাজ ব্যাখ্যা করো।</summary><p>কাণ্ডের অগ্রভাগে থাকে ভাজক টিস্যু। এর কোষগুলো ক্রমাগত বিভাজিত হয়ে নতুন নতুন কোষ ও টিস্যু তৈরি করে, ফলে উদ্ভিদের দৈর্ঘ্য ও প্রস্থ বৃদ্ধি পায়।</p></details>
+      </div>
+
+      <h3 class="sub-title">সৃজনশীল প্রশ্ন</h3>
+      <article class="cq">
+        <p class="cq-stem"><b>উদ্দীপক ১:</b> P চিত্রে একটি মানুষের হাত (কনুই সহ) এবং Q চিত্রে পাকস্থলী ও অন্ত্র দেখানো হয়েছে।</p>
+        <div class="cq-figs" aria-hidden="true">
+          <figure><svg class="ic ic-xl"><use href="../../../../../../shared/icons/icons.svg#i-arm"/></svg><figcaption>P</figcaption></figure>
+          <figure><svg class="ic ic-xl"><use href="../../../../../../shared/icons/icons.svg#i-stomach"/></svg><figcaption>Q</figcaption></figure>
+          <figure><svg class="ic ic-xl"><use href="../../../../../../shared/icons/icons.svg#i-heart"/></svg><figcaption>R</figcaption></figure>
+        </div>
+        <p class="muted small">* বইয়ের প্রশ্নে “R” অঙ্গটির চিত্র দেওয়া নেই; এখানে R হিসেবে হৃৎপিণ্ড ধরা হয়েছে।</p>
+        <ol class="cq-parts">
+          <li><details><summary>ক. রক্ত কী?</summary><p>রক্ত এক ধরনের তরল যোজক টিস্যু, যা অক্সিজেন, খাদ্য ও রেচন পদার্থ দেহের এক স্থান থেকে অন্য স্থানে পরিবহন করে এবং রোগজীবাণুর আক্রমণ প্রতিরোধ করে।</p></details></li>
+          <li><details><summary>খ. দেহের ত্বককে টিস্যু বলা হয় কেন? ব্যাখ্যা করো।</summary><p>ইঙ্গিত: একই উৎস থেকে উৎপন্ন একগুচ্ছ কোষ একই কাজ করলে তাকে টিস্যু বলে। ত্বকের বাইরের আবরণের কোষগুলো একসঙ্গে দেহের খোলা অংশ ঢেকে রাখে ও আঘাত থেকে রক্ষা করে — তাই এটি আবরণী টিস্যু।</p></details></li>
+          <li><details><summary>গ. P চিত্রের অস্থিটি সংকোচন-প্রসারণে পেশির ভূমিকা ব্যাখ্যা করো।</summary><p>ইঙ্গিত: কনুই বাঁকানোর সময় ঊর্ধ্ব বাহুর সামনের পেশি সংকুচিত হয়ে নিম্ন বাহুকে টেনে বাঁকায়; সোজা করলে পেশি প্রসারিত হয়। এই পেশি ইচ্ছামতো চালানো যায় এবং হাড়ের সঙ্গে লেগে থাকে — তাই এটি ঐচ্ছিক বা কঙ্কাল পেশি।</p></details></li>
+          <li><details><summary>ঘ. Q এবং R অঙ্গ দুটির পেশির বৈশিষ্ট্যের তুলনামূলক আলোচনা করো।</summary><p>ইঙ্গিত: Q-এর (পাকস্থলী/অন্ত্র) পেশি অনৈচ্ছিক — আমাদের ইচ্ছামতো সংকুচিত হয় না, খাদ্য পরিবহন করে। R (হৃৎপিণ্ড) হৃদপেশি দিয়ে গঠিত — নিজ ছন্দে পর্যায়ক্রমে সংকুচিত হয়ে রক্ত সঞ্চালন করে; দেখতে ঐচ্ছিক পেশির মতো হলেও কাজে অনৈচ্ছিক। দুটোই আমাদের ইচ্ছার বাইরে চলে, কিন্তু হৃদপেশি শুধু হৃৎপিণ্ডে থাকে এবং দেখতে আলাদা।</p></details></li>
+        </ol>
+      </article>
+      <article class="cq">
+        <p class="cq-stem"><b>উদ্দীপক ২:</b> N চিত্রে ঘাসের ওপর একটি বালতি উপুড় করে রাখা হয়েছে। M চিত্রে একটি গাজর।</p>
+        <div class="cq-figs" aria-hidden="true">
+          <figure><svg class="ic ic-xl"><use href="../../../../../../shared/icons/icons.svg#i-grass"/></svg><figcaption>N (বালতির নিচে ঘাস)</figcaption></figure>
+          <figure><svg class="ic ic-xl"><use href="../../../../../../shared/icons/icons.svg#i-carrot"/></svg><figcaption>M</figcaption></figure>
+        </div>
+        <ol class="cq-parts">
+          <li><details><summary>ক. কোষপ্রাচীর কী?</summary><p>উদ্ভিদকোষে কোষঝিল্লির বাইরে জড় পদার্থ দিয়ে তৈরি সেলুলোজের পুরু প্রাচীরকে কোষপ্রাচীর বলে।</p></details></li>
+          <li><details><summary>খ. কোষের কোন অঙ্গাণুকে শক্তিঘর বলা হয়? ব্যাখ্যা করো।</summary><p>ইঙ্গিত: মাইটোকন্ড্রিয়া। জীবের যাবতীয় বিপাকীয় কাজের শক্তির উৎস মাইটোকন্ড্রিয়া; শ্বসন প্রক্রিয়ায় উৎপন্ন শক্তি এখানে সঞ্চিত থাকে। তাই একে কোষের শক্তিঘর বা পাওয়ার হাউস বলে।</p></details></li>
+          <li><details><summary>গ. চিত্র M মূল হওয়া সত্ত্বেও এটি বর্ণময় কেন? ব্যাখ্যা করো।</summary><p>ইঙ্গিত: মূলের কোষে সাধারণত বর্ণহীন লিউকোপ্লাস্ট থাকে। কিন্তু গাজরের কোষে বর্ণযুক্ত ক্রোমোপ্লাস্ট থাকে, যাতে লাল, কমলা ও হলুদ বর্ণের ক্যারোটিনয়েড রঞ্জক থাকে — তাই গাজর কমলা রঙের।</p></details></li>
+          <li><details><summary>ঘ. চিত্র N-এ ঢাকা উদ্ভিদটিতে ৮–১০ দিন পর যে পরিবর্তন ঘটবে তা বিশ্লেষণ করো।</summary><p>ইঙ্গিত: আলো না পাওয়ায় ঘাসের ক্লোরোপ্লাস্টগুলো লিউকোপ্লাস্টে রূপান্তরিত হবে, ফলে ঘাস সাদা হয়ে যাবে। বালতি সরিয়ে দিলে সূর্যের আলোয় লিউকোপ্লাস্ট আবার ক্লোরোপ্লাস্টে পরিণত হবে, ঘাস সবুজ হবে। এতে প্রমাণ হয় — এক ধরনের প্লাস্টিড অন্য ধরনের প্লাস্টিডে পরিণত হতে পারে।</p></details></li>
+        </ol>
+      </article>
+    </section>
+
+    <section id="summary" class="block wrap" aria-labelledby="summary-title">
+      <div class="summary" data-reveal>
+        <h2 id="summary-title">এ অধ্যায়ে আমরা যা শিখলাম</h2>
+        <ul>
+          <li>জীবদেহের গঠনগত ও কার্যগত এককের নাম কোষ।</li>
+          <li>কোষ মধ্যস্থ সম্পূর্ণ সজীব অংশকে প্রোটোপ্লাজম বলে।</li>
+          <li>সাইটোপ্লাজমের সজীব অঙ্গাণু: নিউক্লিয়াস, প্লাস্টিড, মাইটোকন্ড্রিয়া, গলজিবস্তু, সেন্ট্রিওল ইত্যাদি।</li>
+          <li>প্লাস্টিড তিন প্রকার: ক্লোরোপ্লাস্টিড, ক্রোমোপ্লাস্টিড ও লিউকোপ্লাস্টিড।</li>
+          <li>মাইটোকন্ড্রিয়াকে শক্তির ঘর বলা হয়, কারণ শ্বসনে উৎপন্ন শক্তি মাইটোকন্ড্রিয়াতে সঞ্চিত থাকে।</li>
+          <li>উৎপত্তিতে এক হয়ে দলগতভাবে একই কাজ করা কোষগুচ্ছকে টিস্যু বলে।</li>
+          <li>টিস্যু প্রধানত দুই প্রকার — ভাজক ও স্থায়ী; ভাজক টিস্যু থেকে স্থায়ী টিস্যুর উৎপত্তি।</li>
+          <li>যে টিস্যুর কোষ ক্রমাগত বিভাজিত হয়ে নতুন কোষ সৃষ্টি করে, তা ভাজক টিস্যু।</li>
+          <li>ভাজক টিস্যু থেকে উৎপন্ন বিভাজন ক্ষমতাহীন পরিণত টিস্যু স্থায়ী টিস্যু।</li>
+          <li>হৃৎপেশি এক ধরনের বিশেষ অনৈচ্ছিক পেশি।</li>
+          <li>রক্ত এক ধরনের যোজক কলা।</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <nav class="lesson-pager wrap" aria-label="এই অধ্যায়ের অংশগুলো">
+    <p class="lp-row"><a class="lp-prev" rel="prev" href="nije-kore-dekho">← আগের অংশ: নিজে করে দেখো</a><a class="lp-next" href="../../../../../../book/class-7/science/section-3/udbhider-bahyik-boishishto/lesson/intro">পরের অধ্যায়: উদ্ভিদের বাহ্যিক বৈশিষ্ট্য →</a></p>
+    <p class="lp-label">এই অধ্যায়ের সব অংশ</p>
+    <ol class="lp-list">
+      <li><a href="intro">ভূমিকা</a></li>
+      <li><a href="koser-shadharon-gothon">পাঠ ১–২: কোষের সাধারণ গঠন</a></li>
+      <li><a href="saitoplazmiyo-ongganu">পাঠ ৩–৫: সাইটোপ্লাজমীয় অঙ্গাণু</a></li>
+      <li><a href="nucleus">পাঠ ৩–৫ (নিউক্লিয়াস): নিউক্লিয়াস</a></li>
+      <li><a href="udbhid-tissue">পাঠ ৬–৭: উদ্ভিদটিস্যু</a></li>
+      <li><a href="prani-tissue">পাঠ ৮–১১: প্রাণিটিস্যু</a></li>
+      <li><a href="masha-kamrale-dehe-ki-ghote">ভিডিও-দৃশ্য: মশা কামড়ালে দেহে কী ঘটে</a></li>
+      <li><a href="nije-kore-dekho">নিজে করে দেখো</a></li>
+      <li><span aria-current="page">অনুশীলন: যাচাই ও সারসংক্ষেপ</span></li>
+    </ol>
+  </nav>
+  <p class="credit wrap">তথ্যসূত্র: জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB), সপ্তম শ্রেণি বিজ্ঞান, দ্বিতীয় অধ্যায়।</p>
+
+  <script type="module" src="../assets/main.js"></script>
+  <script src="/shared/js/search.js" defer></script>
+  <script src="/shared/js/pwa.js" defer></script>
+  <script src="/account/report.js" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"36b93cb9ee4d4722b8a41215466a009f","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

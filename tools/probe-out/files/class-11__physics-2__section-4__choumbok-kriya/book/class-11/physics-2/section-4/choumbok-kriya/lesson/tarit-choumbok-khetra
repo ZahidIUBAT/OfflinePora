@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQNZPCRB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>৪.১: তড়িৎ প্রবাহের চৌম্বক ক্ষেত্র: অ্যাম্পিয়ার ও বিয়োঁ-স্যাভার — অধ্যায় ৪: তড়িৎ প্রবাহের চৌম্বক ক্রিয়া ও চুম্বকত্ব — একাদশ-দ্বাদশ শ্রেণি পদার্থবিজ্ঞান দ্বিতীয় পত্র — পড়াশোনা</title>
+  <meta name="description" content="বিয়োঁ-স্যাভার ও অ্যাম্পিয়ারের সূত্র, সোজা তারের চৌম্বক ক্ষেত্রের ধাপে ধাপে প্রতিপাদন, বৃত্তাকার কুণ্ডলী ও সলিনয়েড; তারের চারপাশের কম্পাস-ল্যাব আর ক্যালকুলেটর।">
+  <meta property="og:title" content="৪.১: তড়িৎ প্রবাহের চৌম্বক ক্ষেত্র: অ্যাম্পিয়ার ও বিয়োঁ-স্যাভার — অধ্যায় ৪: তড়িৎ প্রবাহের চৌম্বক ক্রিয়া ও চুম্বকত্ব — একাদশ-দ্বাদশ শ্রেণি পদার্থবিজ্ঞান দ্বিতীয় পত্র — পড়াশোনা">
+  <meta property="og:description" content="বিয়োঁ-স্যাভার ও অ্যাম্পিয়ারের সূত্র, সোজা তারের চৌম্বক ক্ষেত্রের ধাপে ধাপে প্রতিপাদন, বৃত্তাকার কুণ্ডলী ও সলিনয়েড; তারের চারপাশের কম্পাস-ল্যাব আর ক্যালকুলেটর।">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="bn_BD">
+  <link rel="canonical" href="https://porashona.bd/book/class-11/physics-2/section-4/choumbok-kriya/lesson/tarit-choumbok-khetra">
+  <meta property="og:site_name" content="পড়াশোনা">
+  <meta property="og:url" content="https://porashona.bd/book/class-11/physics-2/section-4/choumbok-kriya/lesson/tarit-choumbok-khetra">
+  <meta property="og:image" content="https://porashona.bd/shared/og/class-11-physics-2-4.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="৪.১: তড়িৎ প্রবাহের চৌম্বক ক্ষেত্র: অ্যাম্পিয়ার ও বিয়োঁ-স্যাভার — অধ্যায় ৪: তড়িৎ প্রবাহের চৌম্বক ক্রিয়া ও চুম্বকত্ব — একাদশ-দ্বাদশ শ্রেণি পদার্থবিজ্ঞান দ্বিতীয় পত্র — পড়াশোনা">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#242a31">
+  <link rel="prev" href="/book/class-11/physics-2/section-4/choumbok-kriya/lesson/intro">
+  <link rel="next" href="/book/class-11/physics-2/section-4/choumbok-kriya/lesson/bol-o-hol-prabhab">
+  <link rel="icon" type="image/svg+xml" href="../../../../../../shared/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="../../../../../../shared/css/base.css">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+  <meta name="pb-points" content="coil41,step41,wire41">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/shared/icons/pwa/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="পড়াশোনা">
+</head>
+<body data-lesson="tarit-choumbok-khetra">
+  <a class="skip" href="#main">মূল পাঠে যাও</a>
+
+  <header class="topbar">
+    <nav class="crumbs" aria-label="অবস্থান">
+      <a href="../../../../../../#shelf">পড়াশোনা</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-11">শ্রেণি ১১–১২</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-11/physics-2">পদার্থবিজ্ঞান দ্বিতীয় পত্র</a><span aria-hidden="true">›</span>
+      <a href="intro">অধ্যায় ৪</a><span aria-hidden="true">›</span><span aria-current="page">৪.১: তড়িৎ প্রবাহের চৌম্বক ক্ষেত্র: অ্যাম্পিয়ার ও বিয়োঁ-স্যাভার</span>
+    </nav>
+    <div class="sondebadge" title="প্রতিটি কাজ শেষ করলে কম্পাসের কাঁটা উত্তরে স্থির হয়">
+      <svg id="sb-svg" viewBox="0 0 150 26" width="150" height="26" aria-hidden="true"></svg>
+      <span class="badges" id="badges">কাঁটা: ০</span>
+    </div>
+  </header>
+
+  <div class="chapter-strip wrap">
+    <p class="cs-chapter"><a href="intro">একাদশ-দ্বাদশ শ্রেণি · পদার্থবিজ্ঞান দ্বিতীয় পত্র · অধ্যায় ৪: তড়িৎ প্রবাহের চৌম্বক ক্রিয়া ও চুম্বকত্ব Magnetic Effects of Electric Current and Magnetism</a></p>
+    <p class="cs-count">৯ অংশের ২ নম্বর</p>
+  </div>
+    <main id="main">
+
+    <section id="s41" class="block lesson-part" aria-labelledby="s41-title">
+      <div class="wrap">
+        <p class="part-tag">৪.১</p>
+        <h2 id="s41-title">তড়িৎ প্রবাহের চৌম্বক ক্ষেত্র: অ্যাম্পিয়ার ও বিয়োঁ-স্যাভার <span class="en">Magnetic field of a current</span></h2>
+
+        <p>১৮২০ সালে অস্টেড দেখান, তড়িৎবাহী তারের পাশে রাখা চুম্বক-কাঁটা সরে যায়। অর্থাৎ <b>স্থির আধানের চারপাশে যেমন তড়িৎ ক্ষেত্র থাকে, তেমনি গতিশীল আধান বা তড়িৎ প্রবাহের চারপাশে চৌম্বক ক্ষেত্র</b> (magnetic field) তৈরি হয়। চৌম্বক ক্ষেত্রের একক টেসলা (T)। ছোট মানের জন্য মিলিটেসলা (mT) বা মাইক্রোটেসলা (μT) ব্যবহার হয়।</p>
+
+        <div class="def"><p><b>বিয়োঁ-স্যাভার সূত্র</b> <span class="en">Biot–Savart law</span>: একটি ক্ষুদ্র তড়িৎ-উপাদান \(I\,d\mathbf{l}\) থেকে দূরত্ব \(r\)-এ কোনো বিন্দুতে সৃষ্ট ক্ষুদ্র চৌম্বক ক্ষেত্র \(dB\) হলো</p></div>
+        <div class="eq"><span class="eq-body">\[ dB = \dfrac{\mu_0}{4\pi}\,\dfrac{I\,dl\,\sin\theta}{r^{2}} \]</span><span class="eq-no">(৪.১)</span></div>
+        <p>এখানে \(\theta\) হলো \(dl\) ও \(r\)-এর মধ্যবর্তী কোণ এবং \(\mu_0\) হলো <b>শূন্যস্থানের ভেদ্যতা</b> (permeability of free space)। CODATA 2018 অনুযায়ী \(\mu_0 = 1.25663706212\times10^{-6}\,\text{N}\,\text{A}^{-2}\); হিসাবে সাধারণত \(\mu_0 \approx 4\pi\times10^{-7}\,\text{T m A}^{-1}\) ধরা হয়।</p>
+
+        <h3 class="sub">প্রতিপাদন: সোজা তারের চৌম্বক ক্ষেত্র <span class="en">Field of a straight wire</span></h3>
+        <p>একটি অসীম লম্বা সোজা তারে \(I\) প্রবাহ। তার থেকে \(d\) দূরের বিন্দু P-তে চৌম্বক ক্ষেত্র নির্ণয় করব। তারের ওপর একটি ক্ষুদ্র অংশ \(dx\) নেওয়া হলো; এর অবস্থান মূল বিন্দু O থেকে \(x\) দূরে।</p>
+        <ol class="steps" id="step-bs" aria-label="সোজা তারের প্রতিপাদনের ধাপ">
+          <li>উপাদানটির P থেকে দূরত্ব \(r=\sqrt{d^{2}+x^{2}}\), এবং \(dl = dx\)।</li>
+          <li>জ্যামিতি থেকে \(\sin\theta = d/r\)। অতএব \(dB = \dfrac{\mu_0 I d}{4\pi}\,\dfrac{dx}{(d^{2}+x^{2})^{3/2}}\)।</li>
+          <li>\(x=-\infty\) থেকে \(+\infty\) পর্যন্ত যোগ করি: \(\displaystyle\int_{-\infty}^{\infty}\frac{dx}{(d^{2}+x^{2})^{3/2}}=\left[\frac{x}{d^{2}\sqrt{d^{2}+x^{2}}}\right]_{-\infty}^{\infty}\)।</li>
+          <li>সীমা বসালে ফল হয় \(\dfrac{2}{d^{2}}\)। তাই \(B = \dfrac{\mu_0 I d}{4\pi}\times\dfrac{2}{d^{2}}\)।</li>
+          <li>সরল করে পাই \(B = \dfrac{\mu_0 I}{2\pi d}\)। চৌম্বক ক্ষেত্রের রেখা তারকে ঘিরে বৃত্তাকারে থাকে।</li>
+        </ol>
+        <button class="btn" id="step-bs-btn" type="button">পরের ধাপ</button>
+
+        <div class="eq"><span class="eq-body">\[ B = \dfrac{\mu_0 I}{2\pi d} \]</span><span class="eq-no">(৪.২)</span></div>
+        <p>দিক: ডান হাতের বৃদ্ধাঙ্গুলি প্রবাহের দিকে রাখলে আঙুল ঘোরার দিক হলো B-রেখার দিক।</p>
+
+        <h3 class="sub">তারের চারপাশে কম্পাস ও 3D দৃশ্য <span class="en">Compass lab and 3D field</span></h3>
+        <p>নিচের তারের চারপাশে পাঁচটি ছোট কম্পাস আছে। প্রবাহ I ও দূরত্ব d বদলাও। কাঁটাগুলো চৌম্বক ক্ষেত্রের দিক দেখায়, আর নিচের সূত্রে B-এর মান লেখা হয়। নিচের 3D দৃশ্যে একই তার, B-রেখা আর d দূরত্বের একটি বিন্দু দেখো; ঘোরাতে টেনে সরাও।</p>
+        <div class="lab card">
+          <div class="lab-controls">
+            <label>প্রবাহ I <output id="w-i-out">৫ A</output>
+              <input id="w-i" type="range" min="1" max="20" step="1" value="5"></label>
+            <label>দূরত্ব d <output id="w-d-out">২ cm</output>
+              <input id="w-d" type="range" min="1" max="10" step="1" value="2"></label>
+          </div>
+          <svg id="wire-svg" viewBox="0 0 360 240" role="img" aria-label="তারের চারপাশে পাঁচটি কম্পাসের কাঁটার দিক">
+            <line x1="180" y1="0" x2="180" y2="240" stroke="#b4541f" stroke-width="10"/>
+            <g id="wire-needles"></g>
+            <text x="190" y="20" font-size="15" fill="#13232b" font-family="Noto Serif Bengali, serif">তার</text>
+          </svg>
+          <p class="readout" id="w-out" aria-live="polite"></p>
+          <p class="reading"><b>কী দেখছ:</b> কাঁটাগুলো সবসময় বৃত্তের স্পর্শক বরাবর; দূরত্ব বাড়লে বৃত্ত বড় হয়, কিন্তু কাঁটা তারের চারপাশে ঘোরে।</p>
+          <figure class="stage3d" id="stage-wire" aria-describedby="stage-wire-alt">
+            <p class="stage-msg">ঘোরাতে টানো</p>
+          </figure>
+          <p class="stage-alt" id="stage-wire-alt">3D দৃশ্যের বর্ণনা (টেক্সট): একটি উল্লম্ব তার, তার চারপাশে কয়েকটি সমকেন্দ্রিক বৃত্তে তীর। তীরের দৈর্ঘ্য প্রবাহের সমানুপাতিক এবং দূরত্বের ব্যস্তানুপাতিক। লাল বিন্দুটি স্লাইডারের d দূরত্বে আছে।</p>
+        </div>
+        <div class="def-note">
+          <p><b>মনে রাখো:</b> B-এর মান প্রবাহের সমানুপাতিক এবং দূরত্বের ব্যস্তানুপাতিক। \(d\) দ্বিগুণ করলে \(B\) অর্ধেক হয়।</p>
+        </div>
+        <p class="why"><b>কেন গুরুত্বপূর্ণ:</b> এই সূত্র থেকেই পরের সব ক্ষেত্রের সূত্র আসে, আর পরীক্ষায় প্রতিপাদন ও সংখ্যার হিসাব দুটোই আসে।</p>
+
+        <h3 class="sub">বৃত্তাকার কুণ্ডলী ও সলিনয়েড <span class="en">Circular coil and solenoid</span></h3>
+        <p>বিয়োঁ-স্যাভার থেকে বৃত্তাকার কুণ্ডলীর কেন্দ্রে, যার ব্যাসার্ধ \(R\) এবং পাকসংখ্যা \(N\), \(B = \dfrac{\mu_0 N I}{2R}\) পাওয়া যায়। ক্ষুদ্র বৃত্তের প্রতিটি অংশ কেন্দ্রে একই দিকে ক্ষেত্র দেয়, তাই যোগ হয়।</p>
+        <p>একটি লম্বা সিলিন্ডারে তার পেঁচিয়ে বানানো কুণ্ডলীকে <b>সলিনয়েড</b> (solenoid) বলে। দৈর্ঘ্য \(L\) হলে প্রতি মিটারে পাকসংখ্যা \(n = N/L\)। ভেতরে চৌম্বক ক্ষেত্র প্রায় সমান এবং \(B = \mu_0 n I\)।</p>
+        <div class="eq"><span class="eq-body">\[ B\,L = \mu_0 N I \;\Rightarrow\; B = \mu_0 n I \]</span><span class="eq-no">(৪.৩)</span></div>
+        <p>প্রমাণ: অ্যাম্পিয়ারের বর্তনী সূত্র \(\oint \mathbf{B}\cdot d\mathbf{l} = \mu_0 I_{\text{tot}}\) (\(I_{\text{tot}}\) = মোট প্রবাহ) একটি আয়তাকার বর্তনীতে প্রয়োগ করলে উপরের ফল আসে।</p>
+
+        <div class="calc card" id="calc-coil">
+          <h3 class="calc-h">ক্যালকুলেটর: কুণ্ডলী ও সলিনয়েড</h3>
+          <div class="calc-grid">
+            <label>বৃত্তাকার কুণ্ডলী: পাক N <input id="l-n" type="number" value="100" min="1" step="1"></label>
+            <label>প্রবাহ I (A) <input id="l-i" type="number" value="2" min="0" step="0.5"></label>
+            <label>ব্যাসার্ধ R (cm) <input id="l-r" type="number" value="10" min="0.1" step="0.5"></label>
+          </div>
+          <p class="readout" id="l-out" aria-live="polite"></p>
+          <div class="calc-grid">
+            <label>সলিনয়েড: মোট পাক N <input id="s-n" type="number" value="1000" min="1" step="10"></label>
+            <label>দৈর্ঘ্য L (m) <input id="s-len" type="number" value="1" min="0.01" step="0.1"></label>
+            <label>প্রবাহ I (A) <input id="s-i" type="number" value="2" min="0" step="0.5"></label>
+          </div>
+          <p class="readout" id="s-out" aria-live="polite"></p>
+        </div>
+
+        <div class="worked card">
+          <p class="worked-h">কাজ করা উদাহরণ ১</p>
+          <p>একটি সোজা তারে ৫ A প্রবাহ। তার থেকে ২ cm দূরে B কত?</p>
+          <p>\[ B = \dfrac{\mu_0 I}{2\pi d} = \dfrac{4\pi\times10^{-7}\times5}{2\pi\times0.02} = 5\times10^{-5}\,\text{T} \]</p>
+          <p>অর্থাৎ <b>৫০ μT</b>।</p>
+        </div>
+        <div class="worked card">
+          <p class="worked-h">কাজ করা উদাহরণ ২</p>
+          <p>১০০ পাকের একটি বৃত্তাকার কুণ্ডলীর ব্যাসার্ধ ১০ cm এবং প্রবাহ ২ A। কেন্দ্রে B কত?</p>
+          <p>\[ B = \dfrac{\mu_0 N I}{2R} = \dfrac{4\pi\times10^{-7}\times100\times2}{2\times0.10} \approx 1.26\times10^{-3}\,\text{T} \]</p>
+          <p>অর্থাৎ <b>১.২৬ mT</b>।</p>
+        </div>
+
+        <div class="tip card">
+          <p class="tip-h">পরীক্ষার টিপ</p>
+          <p>বিয়োঁ-স্যাভারে \(\sin\theta\) বসাতে ভুল হয় বেশি। সোজা তারের জন্য অংশটি তারের ওপর বলে \(\sin\theta = d/r\)। মনে রাখো: প্রতিপাদনের ফল \(B = \mu_0 I/(2\pi d)\) সব সময় মনে রাখবে, তবে কেন এসেছে তা বলতে পারতে হবে।</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="lesson-pager wrap" aria-label="এই অধ্যায়ের অংশগুলো">
+    <p class="lp-row"><a class="lp-prev" rel="prev" href="intro">← আগের অংশ: ভূমিকা</a><a class="lp-next" rel="next" href="bol-o-hol-prabhab">পরের অংশ: ৪.২: চৌম্বক ক্ষেত্রে বল, টর্ক ও হল প্রভাব →</a></p>
+    <p class="lp-label">এই অধ্যায়ের সব অংশ</p>
+    <ol class="lp-list">
+      <li><a href="intro">ভূমিকা</a></li>
+      <li><span aria-current="page">৪.১: তড়িৎ প্রবাহের চৌম্বক ক্ষেত্র: অ্যাম্পিয়ার ও বিয়োঁ-স্যাভার</span></li>
+      <li><a href="bol-o-hol-prabhab">৪.২: চৌম্বক ক্ষেত্রে বল, টর্ক ও হল প্রভাব</a></li>
+      <li><a href="kokkhopothe-electron">৪.৩: কক্ষপথে ঘূর্ণায়মান ইলেকট্রন ও পৃথিবীর চৌম্বকত্ব</a></li>
+      <li><a href="choumbok-padartha">৪.৪: চৌম্বক পদার্থ, ডোমেন ও হিস্টেরিসিস লেখচিত্র</a></li>
+      <li><a href="tarit-choumbok">৪.৫: তড়িৎ চুম্বক ও স্থায়ী চুম্বক</a></li>
+      <li><a href="chart">সোজা তারের চৌম্বক ক্ষেত্র কীভাবে কমে B against distance</a></li>
+      <li><a href="srijonshil">সৃজনশীল প্রশ্ন ও সূত্রের পাতা</a></li>
+      <li><a href="mcq">অনুশীলন: বহুনির্বাচনি প্রশ্ন ও সারসংক্ষেপ</a></li>
+    </ol>
+  </nav>
+  <p class="credit">তথ্যসূত্র: এইচএসসি পদার্থবিজ্ঞান দ্বিতীয় পত্র শিক্ষাক্রম (জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড); তথ্য যাচাই: CODATA 2018 (NIST), BIPM SI Brochure, OpenStax University Physics Vol. 2, HyperPhysics। লেখা ও প্রশ্ন পড়াশোনার নিজস্ব।</p>
+
+
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+  <script type="module" src="../assets/main.js"></script>
+  <script src="/shared/js/search.js" defer></script>
+  <script src="/shared/js/pwa.js" defer></script>
+  <script src="/account/report.js" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"36b93cb9ee4d4722b8a41215466a009f","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

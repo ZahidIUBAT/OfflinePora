@@ -1,0 +1,222 @@
+/* Class 11–12 Chemistry 2nd paper · Ch 3 পরিমাণগত রসায়ন — "মুদির দাঁড়িপাল্লা" theme
+   Ivory paper, walnut ink, brass accents. Not the chem-1 nakshi-kantha indigo nor the physics-1 teal. */
+:root {
+  --ivory: #faf6ec; --paper: #fffdf7; --ink: #2a2118; --ink2: #5b4d3e; --ink3: #8a7b68;
+  --brass: #b07a1a; --brass2: #d9a441; --brassSoft: #f4e7c4;
+  --brassDeep: #74500f; /* buttons: white and brass text pass 4.5:1 on cream */
+  --burg: #7a2440; --burgSoft: #f3dfe6; --slate: #2f5d8a; --slateSoft: #dde8f3;
+  --sage: #4f7a4a; --sageSoft: #deeadb; --rule: #e3d6bd;
+  --soon-bg: #f6efdc; --soon-ink: #5b4310; --soon-edge: #b07a1a;
+}
+body { background: var(--ivory); color: var(--ink); }
+.en { font-size: .82em; color: var(--ink3); font-weight: 500; }
+sub, sup { font-size: .72em; line-height: 0; }
+
+/* top bar */
+.topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1rem; padding: .7rem var(--gutter); background: var(--paper); border-bottom: 2px solid var(--brass); position: sticky; top: 0; z-index: 20; }
+.crumbs { font-size: 1rem; display: flex; flex-wrap: wrap; gap: .25rem .45rem; align-items: center; }
+.crumbs a { color: var(--ink2); text-decoration: none; }
+.crumbs a:hover { color: var(--burg); text-decoration: underline; }
+.crumbs [aria-current] { color: var(--ink); font-weight: 700; }
+.scalebadge { display: flex; align-items: center; gap: .5rem; font-size: .95rem; color: var(--ink2); }
+.badges { font-weight: 700; color: var(--brass); white-space: nowrap; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--paper); padding: .4rem .8rem; z-index: 50; }
+.progress, .lk-progress { background: var(--brass); }
+
+/* hero */
+.hero { background: linear-gradient(180deg, var(--brassSoft), var(--ivory)); padding: 2.2rem 0 2.6rem; border-bottom: 1px solid var(--rule); }
+.hero-grid { display: grid; grid-template-columns: minmax(min(100%, 0px), 1fr) minmax(min(100%, 280px), 1fr); gap: 1.4rem 2rem; align-items: center; }
+.hero-grid > * { min-width: 0; }
+.eyebrow { font-size: .98rem; color: var(--brass); font-weight: 700; margin-bottom: .4rem; }
+.hero h1 { font-size: var(--fs-2xl); margin-bottom: .6rem; }
+.lede { font-size: var(--fs-lg); color: var(--ink); }
+.hint { color: var(--ink2); font-size: 1.05rem; }
+.hero-fig { margin: 0; }
+.hero-fig > svg { width: 100%; height: auto; }
+.hero-art .bob { animation: bob 5s ease-in-out infinite; }
+@keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+
+/* blocks & cards */
+.block { padding-block: 1.6rem; }
+.sec-title { font-size: var(--fs-xl); color: var(--ink); border-left: 5px solid var(--brass); padding-left: .6rem; }
+.part-no { color: var(--brass); margin-right: .25rem; }
+.card { background: var(--paper); border: 1px solid var(--rule); border-radius: var(--r-md); padding: 1.3rem 1.2rem; box-shadow: 0 1px 0 rgba(42, 33, 24, .05); }
+.card > p, .card > ol, .card > ul { max-width: 68ch; }
+.goals { padding-left: 1.2rem; }
+.goals li { margin-bottom: .45rem; }
+.story { border-left: 4px solid var(--brass2); }
+.fig-label { font-size: .9rem; color: var(--brass); font-weight: 700; margin: 0 0 .3rem; text-transform: none; }
+.def { background: var(--brassSoft); border-radius: var(--r-sm); padding: .7rem .9rem; border-left: 4px solid var(--brass); }
+.rule-box { background: var(--sageSoft); border-left: 4px solid var(--sage); border-radius: var(--r-sm); padding: .65rem .9rem; margin: .9rem 0; }
+.rule-box p { margin: 0; }
+.rule-box.exam { background: var(--slateSoft); border-left-color: var(--slate); }
+.case { background: var(--ivory); border: 1px dashed var(--brass); border-radius: var(--r-sm); padding: .8rem 1rem; margin: .9rem 0; }
+.case p { margin: 0; }
+.sub-title { font-size: 1.12rem; margin: 1.3rem 0 .5rem; color: var(--ink); }
+.note { font-size: .98rem; color: var(--ink2); }
+.rules { padding-left: 1.2rem; }
+.rules li { margin-bottom: .3rem; }
+
+/* step-by-step derivations: one line at a time */
+.steps { list-style: none; padding: 0; margin: .6rem 0; display: grid; gap: .45rem; counter-reset: st; }
+.steps li { display: none; background: var(--ivory); border: 1px solid var(--rule); border-radius: var(--r-sm); padding: .6rem .8rem; }
+.steps li.is-shown { display: block; animation: fadeIn .35s ease; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .steps li.is-shown { animation: none; } .hero-art .bob { animation: none; } }
+.ctrl { display: flex; flex-wrap: wrap; gap: .5rem; margin: .4rem 0 .8rem; }
+.btn { border: 0; background: var(--brassDeep); color: #fff; font-weight: 700; padding: .55rem 1.05rem; border-radius: var(--r-full); min-height: 44px; }
+.btn:disabled { opacity: .5; cursor: default; }
+.btn.ghost { background: transparent; color: var(--brassDeep); border: 2px solid var(--brassDeep); }
+.btn:focus-visible { box-shadow: var(--focus-ring); }
+
+/* widgets */
+.widget { background: var(--ivory); border: 1px solid var(--rule); border-radius: var(--r-md); padding: 1rem; margin: .8rem 0 1rem; }
+.slider-row { display: grid; grid-template-columns: minmax(min(100%, 9rem), 1fr) auto; align-items: center; gap: .3rem .8rem; margin-bottom: .6rem; font-size: 1.02rem; }
+.slider-row > * { min-width: 0; }
+.slider-row output { font-weight: 700; color: var(--brass); min-width: 4.5ch; text-align: right; }
+.slider-row input[type=range] { grid-column: 1 / -1; accent-color: var(--brass); width: 100%; }
+.readout { background: var(--paper); border-radius: var(--r-sm); padding: .6rem .8rem; font-size: 1.05rem; line-height: 1.7; border: 1px solid var(--rule); }
+.readout p { margin: 0 0 .2rem; }
+.readout b { color: var(--burg); }
+.readout .big { font-size: 1.25rem; color: var(--slate); font-weight: 700; }
+#gas-svg, #beer-svg, #chrom-svg { width: 100%; height: auto; max-width: 480px; display: block; margin: .3rem auto; }
+.flask-wrap { display: grid; grid-template-columns: minmax(min(100%, 150px), 180px) 1fr; gap: 1rem; align-items: center; }
+.flask-wrap > * { min-width: 0; }
+#flask-svg { width: 100%; height: auto; max-width: 200px; }
+.table-wrap { overflow-x: auto; margin: .6rem 0 1rem; }
+table { border-collapse: collapse; width: 100%; font-size: 1rem; background: var(--paper); }
+th, td { text-align: left; padding: .5rem .6rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+thead th { background: var(--brassSoft); color: var(--ink); }
+table.cmp td:first-child { font-weight: 700; color: var(--burg); }
+
+/* chart & placeholder */
+.video-soon { background: var(--soon-bg); border: 2px dashed var(--soon-edge); color: var(--soon-ink); border-radius: var(--r-md); padding: 1rem 1.1rem; margin-bottom: 1rem; display: grid; gap: .3rem; }
+.video-soon .ic { width: 2rem; height: 2rem; }
+.video-soon p { margin: 0; }
+.chart-card { margin: 0 0 1rem; }
+.chart-card canvas { width: 100% !important; height: 300px !important; }
+.chart-card figcaption { font-size: .98rem; color: var(--ink2); margin-top: .5rem; }
+.chart-fallback { font-size: 1rem; color: var(--ink2); }
+
+/* srijonshil */
+details.cq { background: var(--paper); border: 1px solid var(--rule); border-radius: var(--r-md); margin: .8rem 0; padding: .8rem 1rem; }
+details.cq summary { cursor: pointer; font-size: 1.05rem; line-height: 1.7; }
+details.cq summary:focus-visible { box-shadow: var(--focus-ring); }
+.ans { margin-top: .7rem; padding-top: .7rem; border-top: 1px dashed var(--rule); }
+.ans p { margin-bottom: .5rem; }
+.formula-list { padding-left: 1.2rem; }
+.formula-list li { margin-bottom: .5rem; }
+
+/* quiz (chapter-owned styles; lesson-kit builds the markup) */
+.qgroup { font-size: 1.12rem; margin: 1.6rem 0 .6rem; color: var(--ink); }
+.quiz-box { display: grid; gap: .9rem; }
+.lk-q { background: var(--paper); border: 1px solid var(--rule); border-radius: var(--r-md); padding: 1rem 1.05rem; }
+.lk-q-stem { font-size: 1.08rem; margin-bottom: .6rem; }
+.lk-q-num { font-weight: 700; color: var(--brass); }
+.lk-opts { display: grid; gap: .45rem; }
+.lk-opt { display: flex; gap: .55rem; align-items: flex-start; text-align: left; background: var(--ivory); border: 1.5px solid var(--rule); border-radius: var(--r-sm); padding: .6rem .75rem; min-height: 44px; font-size: 1.02rem; }
+.lk-opt:hover { border-color: var(--brass); }
+.lk-opt-key { flex: none; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--brassSoft); color: var(--ink); display: grid; place-items: center; font-weight: 700; font-size: .92rem; }
+.lk-opt.is-right { border-color: var(--sage); background: var(--sageSoft); }
+.lk-opt.is-wrong { border-color: var(--burg); background: var(--burgSoft); }
+.lk-opt[aria-disabled=true] { cursor: default; }
+.lk-explain { margin: .6rem 0 0; padding: .6rem .8rem; border-radius: var(--r-sm); font-size: 1rem; }
+.lk-explain.ok { background: var(--sageSoft); color: #24482a; }
+.lk-explain.no { background: var(--burgSoft); color: #5a1a31; }
+.lk-explain .ic { width: 1.1em; height: 1.1em; }
+.mcq-list { display: block; margin: .4rem 0 .6rem; padding-left: .6rem; border-left: 3px solid var(--brassSoft); }
+.mcq-stem { display: block; margin-bottom: .4rem; }
+.pill { display: inline-block; background: var(--brassSoft); border-radius: var(--r-full); padding: .3rem .9rem; font-weight: 700; color: var(--ink); margin: .6rem 0 .4rem; }
+.summary { padding-left: 1.2rem; }
+.summary li { margin-bottom: .5rem; }
+
+/* footer credit */
+.credit { font-size: .95rem; color: var(--ink2); padding-block: 1.4rem 2.4rem; border-top: 1px solid var(--rule); margin-top: 1.2rem; }
+
+/* phone */
+@media (max-width: 640px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .topbar { padding: .55rem .9rem; }
+  .scalebadge svg { width: 110px; height: auto; }
+  .flask-wrap { grid-template-columns: 1fr; }
+  .slider-row { grid-template-columns: 1fr; }
+  .slider-row output { text-align: left; }
+  .card { padding: 1rem .9rem; }
+}
+
+/* ---------- split lessons (scripts/split-lesson.mjs): chapter strip on top + text-link pager at the bottom ----------
+   Theme-neutral: colours come from the chapter's own `a` / body colours. */
+.chapter-strip { display: flex; justify-content: space-between; align-items: baseline; gap: .4rem 1rem; flex-wrap: wrap; padding-block: 1.5rem 0; }
+.chapter-strip p { margin: 0; }
+.cs-chapter a { font-weight: 700; text-decoration: none; }
+.cs-chapter a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.cs-count { opacity: .72; font-size: var(--fs-sm, 1rem); }
+.lesson-pager { padding-block: 2rem 1rem; }
+.lp-row { display: flex; justify-content: space-between; gap: .8rem 1.5rem; flex-wrap: wrap; margin: 0 0 1.6rem; font-weight: 700; }
+.lp-row a { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.lp-row a:hover { text-decoration-thickness: 2px; }
+.lp-next { margin-left: auto; text-align: right; }
+.lp-none { opacity: .65; font-weight: 400; }
+.lp-label { margin: 0 0 .4rem; opacity: .72; font-size: var(--fs-sm, 1rem); }
+.lp-list { margin: 0; padding-left: 1.8em; list-style-type: bengali; columns: 2 16rem; column-gap: 2rem; line-height: 2; }
+html[lang="en"] .lp-list { list-style-type: decimal; } /* English For Today lessons (user, 2026-12-02) */
+.lp-list li::marker { opacity: .7; }
+.lp-list a { color: inherit; text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); text-underline-offset: 4px; }
+.lp-list a:hover { text-decoration-color: currentColor; }
+.lp-list [aria-current="page"] { font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+@media (max-width: 560px) { .lp-next { margin-left: 0; text-align: left; } }
+/* longer breadcrumb on split pages (… › অধ্যায় › lesson): keep each crumb on one line, wrap between crumbs */
+.crumbs { flex-wrap: wrap; row-gap: .1rem; }
+.crumbs > a, .crumbs > span { white-space: nowrap; }
+/* …but the current page (long part titles) may wrap, or it widens a 390px phone layout (found 2026-12-01) */
+.crumbs > span[aria-current] { white-space: normal; min-width: 0; overflow-wrap: anywhere; }
+
+/* ---------- v2 (2026-12-03): formulas, "কী দেখছ", "কেন গুরুত্বপূর্ণ", 3D scenes, richer SVG ---------- */
+/* display formulas (MathJax): a paper card with a brass edge; scrolls sideways instead of breaking the phone width */
+.formula-card { background: var(--paper); border: 1px solid var(--rule); border-left: 4px solid var(--brass); border-radius: var(--r-sm); padding: .7rem .9rem; margin: .7rem 0; overflow-x: auto; }
+.formula-card mjx-container[display="true"] { margin: .2rem 0 !important; }
+.fig-cap { font-size: 1rem; color: var(--ink2); text-align: center; margin-top: .3rem; }
+.fig-cap mjx-container { margin: 0 !important; }
+.hero-fig figcaption { background: var(--paper); border-radius: var(--r-sm); padding: .4rem .6rem; }
+/* what the student should notice, and why the topic matters */
+.look { background: var(--slateSoft); border-left: 4px solid var(--slate); border-radius: var(--r-sm); padding: .6rem .8rem; margin: .8rem 0 0; font-size: 1.02rem; color: var(--ink); }
+.look b { color: var(--slate); }
+.why { background: var(--burgSoft); border-left: 4px solid var(--burg); border-radius: var(--r-sm); padding: .6rem .8rem; margin: .9rem 0; font-size: 1.02rem; }
+.why b { color: var(--burg); }
+/* SVG figures: keep to the content width */
+#neut-svg, #dil-svg, #beer-svg, #chrom-svg, #gas-svg, #hero-svg { width: 100%; height: auto; max-width: 480px; display: block; margin: .3rem auto; }
+#dil-svg { max-width: 320px; }
+/* 3D scenes: a fixed-height stage; the text fallback (.fb3d) always stays under it */
+.scene3d .stage3d { position: relative; aspect-ratio: 16 / 9; height: auto; width: 100%; border-radius: var(--r-sm); border: 1px solid var(--rule); background: radial-gradient(circle at 50% 35%, #fffdf7 0%, #f4e7c4 100%); overflow: hidden; }
+.scene3d .stage3d canvas { display: block; width: 100% !important; height: 100% !important; }
+.scene3d .loading3d { position: absolute; inset: 0; display: grid; place-items: center; margin: 0; padding: 1rem; text-align: center; color: var(--ink2); font-size: 1rem; }
+.scene3d .fb3d { font-size: 1.02rem; color: var(--ink); margin: .7rem 0 .4rem; }
+.scene3d .note { margin: .2rem 0 0; }
+.scene3d.no3d #water-spin, .scene3d.no3d #lat-sep { display: none; }
+.scene3d.no3d .stage3d { aspect-ratio: auto; height: auto; min-height: 3rem; }
+.scene3d.no3d .stage3d .loading3d { position: static; padding: .6rem; }
+.lat-legend { font-size: 1rem; color: var(--ink2); }
+/* long inline formulas: scroll inside their own box on a phone instead of widening the page (MathJax inline maths cannot wrap) */
+mjx-container:not([display="true"]) { display: inline-block; max-width: 100%; overflow-x: auto; overflow-y: hidden; vertical-align: middle; padding: .12em 0; }
+.steps li, .readout, .look, .why, .case, .def, .rule-box, .ans, .lk-q { min-width: 0; }
+.steps li, .readout p, .card p, li { overflow-wrap: anywhere; }
+@media (max-width: 640px) {
+  .formula-card { font-size: .98em; }
+}
+
+/* Dark mode: figures keep a light paper ground so their dark ink stays readable; dark hero art keeps its own colours (user, 2026-12-03). */
+:root:not([data-theme="light"]) svg:not(.ic):not(.hero svg):not(.hero-fig > svg), :root[data-theme="dark"] svg:not(.ic):not(.hero svg):not(.hero-fig > svg) { background: #fffdf7; border-radius: 8px; }
+
+/* Container: at least 1200px wide where the screen allows (user, 2026-12-03); fluid on phones. */
+:root { --content-w: 1200px; }
+.wrap { width: min(100% - 2 * var(--gutter), 1200px); min-width: min(1200px, 100% - 2 * var(--gutter)); }
+
+/* Credit line: inside the 1200px container, small text (user, 2026-12-03). */
+body > .credit, body > .credit-line { box-sizing: border-box; width: min(100% - 32px, 1200px); max-width: none; margin: 2rem auto 2.5rem; padding: .8rem 0 0; font-size: .78rem; line-height: 1.65; border-top: 1px solid color-mix(in srgb, currentColor 18%, transparent); }
+
+/* video icon after a pager entry whose part has a video (scripts/pager-video-icons.mjs) */
+.lp-vid { width: 1.15em; height: 1.15em; margin-inline-start: .35em; vertical-align: -.22em; }
+
+/* pager + chapter-strip links follow the page's text colour (no browser-default blue in light or dark themes; 2026-12-08) */
+.lp-row a, .cs-chapter a, .lp-list a { color: inherit; }

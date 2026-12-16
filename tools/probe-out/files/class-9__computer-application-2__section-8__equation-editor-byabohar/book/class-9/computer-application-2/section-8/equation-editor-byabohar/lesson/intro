@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <script>/* cdn shim: scripts/lib/cdn-vocational.mjs */(function(){if(location.hostname!=='cdn.porashona.bd')return;var S='https://porashona.bd',V=/^\/(?:shared\/css|shared\/js|shared\/icons|shared\/i18n|account)\/|^\/book\/(?:class-6\/(?:vocational)|class-7\/(?:vocational)|class-9\/(?:agrobased\-food\-1|agrobased\-food\-2|building\-maintenance\-1|building\-maintenance\-2|general\-electronics\-1|general\-electronics\-2|wood\-working\-1|wood\-working\-2|automobile\-electric\-basics\-1|automobile\-electric\-basics\-2|it\-support\-iot\-basics\-1|it\-support\-iot\-basics\-2|civil\-construction\-safety\-1|civil\-construction\-safety\-2|mechanical\-drafting\-cad\-1|mechanical\-drafting\-cad\-2|civil\-drafting\-cad\-1|civil\-drafting\-cad\-2|apparel\-manufacturing\-basics\-1|apparel\-manufacturing\-basics\-2|dyeing\-printing\-finishing\-1|dyeing\-printing\-finishing\-2|electrical\-maintenance\-works\-1|electrical\-maintenance\-works\-2|farm\-machinery\-1|farm\-machinery\-2|fish\-culture\-breeding\-1|fish\-culture\-breeding\-2|food\-processing\-preservation\-1|food\-processing\-preservation\-2|general\-mechanics\-1|general\-mechanics\-2|livestock\-rearing\-farming\-1|livestock\-rearing\-farming\-2|machine\-operation\-basics\-1|machine\-operation\-basics\-2|poultry\-rearing\-farming\-1|poultry\-rearing\-farming\-2|patient\-care\-technique\-1|patient\-care\-technique\-2|general\-electrical\-works\-1|general\-electrical\-works\-2|plumbing\-pipe\-fittings\-1|plumbing\-pipe\-fittings\-2|refrigeration\-air\-conditioning\-1|refrigeration\-air\-conditioning\-2|fruit\-vegetable\-cultivation\-1|fruit\-vegetable\-cultivation\-2|weaving\-1|weaving\-2|welding\-fabrication\-1|welding\-fabrication\-2|architectural\-drafting\-cad\-1|architectural\-drafting\-cad\-2|knitting\-1|knitting\-2|shrimp\-culture\-breeding\-1|shrimp\-culture\-breeding\-2|engineering\-drawing|computer\-application\-1|agrobased\-food\-3|agrobased\-food\-4|building\-maintenance\-3|building\-maintenance\-4|general\-electronics\-3|general\-electronics\-4|wood\-working\-3|wood\-working\-4|automobile\-electric\-basics\-3|automobile\-electric\-basics\-4|it\-support\-iot\-basics\-3|it\-support\-iot\-basics\-4|civil\-construction\-safety\-3|civil\-construction\-safety\-4|mechanical\-drafting\-cad\-3|mechanical\-drafting\-cad\-4|civil\-drafting\-cad\-3|civil\-drafting\-cad\-4|apparel\-manufacturing\-basics\-3|apparel\-manufacturing\-basics\-4|dyeing\-printing\-finishing\-3|dyeing\-printing\-finishing\-4|electrical\-maintenance\-works\-3|electrical\-maintenance\-works\-4|farm\-machinery\-3|farm\-machinery\-4|fish\-culture\-breeding\-3|fish\-culture\-breeding\-4|food\-processing\-preservation\-3|food\-processing\-preservation\-4|general\-mechanics\-3|general\-mechanics\-4|livestock\-rearing\-farming\-3|livestock\-rearing\-farming\-4|machine\-operation\-basics\-3|machine\-operation\-basics\-4|poultry\-rearing\-farming\-3|poultry\-rearing\-farming\-4|patient\-care\-technique\-3|patient\-care\-technique\-4|general\-electrical\-works\-3|general\-electrical\-works\-4|plumbing\-pipe\-fittings\-3|plumbing\-pipe\-fittings\-4|refrigeration\-air\-conditioning\-3|refrigeration\-air\-conditioning\-4|fruit\-vegetable\-cultivation\-3|fruit\-vegetable\-cultivation\-4|weaving\-3|weaving\-4|welding\-fabrication\-3|welding\-fabrication\-4|architectural\-drafting\-cad\-3|architectural\-drafting\-cad\-4|knitting\-3|knitting\-4|shrimp\-culture\-breeding\-3|self\-employment\-entrepreneurship|computer\-application\-2|shrimp\-culture\-breeding\-4))\/|^\/5e\//;window.PB_SITE=S;function fix(u){try{var x=new URL(u,location.href);if(x.origin===location.origin&&!V.test(x.pathname))return S+x.pathname+x.search+x.hash}catch(e){}return null}var f=window.fetch;window.fetch=function(i,o){var s=typeof i==="string"||i instanceof URL,r=fix(s?String(i):i&&i.url);if(r){i=s?r:new Request(r,i);o=Object.assign({},o,{credentials:"include"})}return f.call(this,i,o)};function nav(e){var a=e.target&&e.target.closest&&e.target.closest("a[href]");if(!a||a.getAttribute("href").charAt(0)==="#")return;var r=fix(a.href);if(r)a.href=r}["click","auxclick","contextmenu"].forEach(function(t){document.addEventListener(t,nav,true)})})();</script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQNZPCRB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ইকুয়েশন এডিটরের ব্যবহার — নবম-দশম কারিগরি, কম্পিউটার এপ্লিকেশন-২, অধ্যায় ৮ — পড়াশোনা</title>
+  <meta name="description" content="মোজাইক মেঝেতে টেমপ্লেট টালি বসার অ্যানিমেশন, অধ্যায়ের লক্ষ্য, সুমাইয়ার প্রশ্নপত্রের গল্প আর ইকুয়েশন এডিটরের উপরের ও নিচের রো।">
+  <meta property="og:title" content="ইকুয়েশন এডিটরের ব্যবহার — নবম-দশম কারিগরি, কম্পিউটার এপ্লিকেশন-২, অধ্যায় ৮ — পড়াশোনা">
+  <meta property="og:description" content="মোজাইক মেঝেতে টেমপ্লেট টালি বসার অ্যানিমেশন, অধ্যায়ের লক্ষ্য, সুমাইয়ার প্রশ্নপত্রের গল্প আর ইকুয়েশন এডিটরের উপরের ও নিচের রো।">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="bn_BD">
+  <link rel="canonical" href="https://cdn.porashona.bd/book/class-9/computer-application-2/section-8/equation-editor-byabohar/lesson/intro">
+  <meta property="og:site_name" content="পড়াশোনা">
+  <meta property="og:url" content="https://cdn.porashona.bd/book/class-9/computer-application-2/section-8/equation-editor-byabohar/lesson/intro">
+  <meta property="og:image" content="https://porashona.bd/shared/og/class-9-computer-application-2-8.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ইকুয়েশন এডিটরের ব্যবহার — নবম-দশম কারিগরি, কম্পিউটার এপ্লিকেশন-২, অধ্যায় ৮ — পড়াশোনা">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#c4623a">
+  <link rel="next" href="/book/class-9/computer-application-2/section-8/equation-editor-byabohar/lesson/niyom-o-bondhoni">
+  <link rel="icon" type="image/svg+xml" href="../../../../../../shared/icons/favicon.svg">
+  <link rel="stylesheet" href="../../../../../../shared/css/base.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+  <meta name="pb-points" content="intro">
+  <link rel="apple-touch-icon" href="https://porashona.bd/shared/icons/pwa/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="পড়াশোনা">
+</head>
+<body data-lesson="intro">
+  <a class="skip" href="#main">মূল পাঠে যাও</a>
+
+  <header class="topbar">
+    <nav class="crumbs" aria-label="অবস্থান">
+      <a href="../../../../../../#shelf">পড়াশোনা</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-9">নবম-দশম</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-9/computer-application-2">কম্পিউটার এপ্লিকেশন-২</a><span aria-hidden="true">›</span>
+      <span aria-current="page">অধ্যায় ৮</span>
+    </nav>
+    <div class="tile-badge" title="প্রতিটি অংশের কাজ শেষ করলে মেঝের টালি বসবে">
+      <span class="tile-dot" aria-hidden="true"></span>
+      <span id="level-txt">সাজানো হয়েছে: ০ টি</span>
+    </div>
+  </header>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <p class="eyebrow">নবম-দশম কারিগরি · কম্পিউটার এপ্লিকেশন-২ · অধ্যায় ৮</p>
+    <h1 id="hero-title">ইকুয়েশন এডিটরের ব্যবহার</h1>
+    <p class="theme-line">মোজাইক মেঝেতে ছোট ছোট টালি এক একটি করে বসালে পুরো নকশা দাঁড়ায়। ইকুয়েশনও তেমন: ইকুয়েশন এডিটরের টুলবার থেকে সিম্বল আর টেমপ্লেটের টুকরো বসিয়ে গণিতের সূত্র সাজানো হয়।</p>
+    <div class="hero-scene">
+      <svg viewBox="0 0 720 320" role="img" aria-labelledby="hero-svg-t hero-svg-d">
+        <title id="hero-svg-t">টেরাকোটা ও সবুজ-নীল টালির মেঝেতে ইকুয়েশনের নয়টি টেমপ্লেট টালি একটি একটি করে বসছে</title>
+        <desc id="hero-svg-d">ক্রিম রঙের গ্রাউট দিয়ে সাজানো মেঝে। প্রতিটি টালিতে একটি টেমপ্লেটের নাম: বন্ধনী, ভগ্নাংশ, বর্গমূল, সূচক, যোগফল, ইন্টিগ্রাল, দাগ, অ্যারো ও ম্যাট্রিক্স। বোতাম চাপলে টালিগুলো ক্রমে বসে।</desc>
+        <rect x="4" y="4" width="712" height="312" rx="22" fill="#f3ece0"/>
+        <g id="tiles" font-size="19" font-weight="700" text-anchor="middle">
+          <g class="tile" data-i="0" transform="translate(40 30)"><rect width="150" height="78" rx="10" fill="#c4623a"/><text x="75" y="48" fill="#fff">বন্ধনী</text></g>
+          <g class="tile" data-i="1" transform="translate(200 30)"><rect width="150" height="78" rx="10" fill="#2f7f7a"/><text x="75" y="48" fill="#fff">ভগ্নাংশ</text></g>
+          <g class="tile" data-i="2" transform="translate(360 30)"><rect width="150" height="78" rx="10" fill="#d9a441"/><text x="75" y="48" fill="#2b2d42">বর্গমূল</text></g>
+          <g class="tile" data-i="3" transform="translate(520 30)"><rect width="160" height="78" rx="10" fill="#4c6a92"/><text x="80" y="48" fill="#fff">সূচক</text></g>
+          <g class="tile" data-i="4" transform="translate(40 124)"><rect width="150" height="78" rx="10" fill="#2f7f7a"/><text x="75" y="48" fill="#fff">যোগফল</text></g>
+          <g class="tile" data-i="5" transform="translate(200 124)"><rect width="150" height="78" rx="10" fill="#c4623a"/><text x="75" y="48" fill="#fff">ইন্টিগ্রাল</text></g>
+          <g class="tile" data-i="6" transform="translate(360 124)"><rect width="150" height="78" rx="10" fill="#d9a441"/><text x="75" y="48" fill="#2b2d42">দাগ</text></g>
+          <g class="tile" data-i="7" transform="translate(520 124)"><rect width="160" height="78" rx="10" fill="#4c6a92"/><text x="80" y="48" fill="#fff">অ্যারো</text></g>
+          <g class="tile" data-i="8" transform="translate(280 218)"><rect width="160" height="78" rx="10" fill="#2f7f7a"/><text x="80" y="48" fill="#fff">ম্যাট্রিক্স</text></g>
+        </g>
+        <g stroke="#e8dfd0" stroke-width="3" fill="none">
+          <path d="M30 20 H690 M30 114 H690 M30 208 H690"/>
+        </g>
+        <text x="360" y="300" text-anchor="middle" font-size="17" fill="#2b2d42" font-weight="700">টালি বসাও: টেমপ্লেট নিচের রো থেকে, সিম্বল উপরের রো থেকে</text>
+      </svg>
+    </div>
+    <div class="btn-row">
+      <button class="btn" id="tile-go" type="button">টালি বসাও</button>
+      <button class="btn btn-ghost" id="tile-reset" type="button">আবার</button>
+    </div>
+  </section>
+
+  <main id="main">
+
+    <section id="outcomes" class="block">
+      <h2>এই অধ্যায়ে আমরা শিখব</h2>
+      <p class="note-small">বইয়ের বিষয়: "ইকুয়েশন এডিটর টুলবার থেকে টেমপ্লেট ও সিম্বল সন্নিবেশ করে ইকুয়েশন তৈরি" (§৮.১)। নিচের বাকি লক্ষ্যগুলো আমাদের যোগ করা।</p>
+      <ul class="checklist-soft">
+        <li>টুলবারের উপরের রো আর নিচের রো আলাদা করে চিনতে পারব।</li>
+        <li>বন্ধনী, ভগ্নাংশ, বর্গমূল, সূচক, যোগফল, ইন্টিগ্রাল, দাগ, অ্যারো, সেট ও ম্যাট্রিক্সের টেমপ্লেট বসাতে পারব।</li>
+        <li>বইয়ের ভুল সূত্র (যোগফল) শুদ্ধ করে ছোট সংখ্যা দিয়ে যাচাই করতে পারব।</li>
+        <li>ইকুয়েশন তৈরির পর ডকুমেন্টের ফাঁকা জায়গায় ক্লিক করে ইকুয়েশন থেকে বের হতে পারব।</li>
+      </ul>
+    </section>
+
+    <section id="story" class="block">
+      <h2>গল্প: সুমাইয়ার গণিতের প্রশ্নপত্র</h2>
+      <p>খুলনার একটি স্কুলে সুমাইয়া গণিত ও রসায়নের শিক্ষকের হয়ে প্রশ্নপত্র টাইপ করে। একটি প্রশ্নে লেখা দরকার <span class="tex-inline">f(x) = x^2</span>, আরেকটিতে যোগফল, আর একটিতে রাসায়নিক বিক্রিয়ার তীর। সে প্রথমে কীবোর্ডে <code>x^2</code> লিখে দেখে, Word তা ইকুয়েশন বানায় না। তখন শিক্ষক তাকে বলেন, ইকুয়েশন এডিটরের টেমপ্লেট বাছতে; কীবোর্ড শুধু লেখা টাইপ করার জন্য।</p>
+      <p>এই অধ্যায়ে আমরা সুমাইয়ার মতো একটি করে টুকরো বসিয়ে প্রশ্নপত্রের সূত্রগুলো বানাব।</p>
+    </section>
+
+    <section id="concept" class="block">
+      <h2>ইকুয়েশন এডিটর: টুলবারের দুটি রো</h2>
+      <div class="def">
+        <p class="def-term">ইকুয়েশন তৈরি</p>
+        <p>"ইকুয়েশন এডিটর টুলবার থেকে টেমপ্লেট ও সিম্বল সন্নিবেশ করে ইকুয়েশন তৈরি করা যায়। কোন ইকুয়েশন তৈরি করা হলে ইকুয়েশন এডিটর স্বয়ংক্রিয়ভাবে ইকুয়েশনের ফন্ট সাইজ এবং স্পেস সমন্বয় করে।" (বইয়ের §৮.১)</p>
+      </div>
+      <div class="toolbar-fig" role="img" aria-label="ইকুয়েশন এডিটর টুলবারের উপরের রোতে সিম্বল এবং নিচের রোতে টেমপ্লেট">
+        <p class="fig-row-label">উপরের রো: সিম্বল</p>
+        <div class="tb-row">
+          <span class="tb-cell">=</span><span class="tb-cell">≠</span><span class="tb-cell">±</span><span class="tb-cell">×</span><span class="tb-cell">∈</span><span class="tb-cell">∞</span><span class="tb-cell">α</span><span class="tb-cell">β</span>
+        </div>
+        <p class="fig-row-label">নিচের রো: টেমপ্লেট</p>
+        <div class="tb-row tb-row-tpl">
+          <span class="tb-cell">বন্ধনী</span><span class="tb-cell">ভগ্নাংশ</span><span class="tb-cell">স্ক্রিপ্ট</span><span class="tb-cell">যোগফল</span><span class="tb-cell">ইন্টিগ্রাল</span><span class="tb-cell">দাগ</span><span class="tb-cell">অ্যারো</span><span class="tb-cell">সেট</span><span class="tb-cell">ম্যাট্রিক্স</span>
+        </div>
+      </div>
+      <p class="note-small">বইয়ের চিত্রে টুলবারের নিচের রোর ক্রম: Fence, Fraction and Radical, Subscript and Superscript, Summation, Integral, Underbar and Overbar, Labled Arrow (বইয়ের বানান), Products and set theory, Matrix। বইয়ে "Labled" লেখা আছে, সঠিক বানান "Labeled"।</p>
+      <div class="note-box">
+        <p><strong>নতুন সংস্করণে (শিক্ষক যাচাই):</strong> বইয়ের স্ক্রিনশট পুরনো Word-এর। নতুন Word (২০১৬/৩৬৫)-এ পথটি সাধারণত <em>Insert &gt; Equation</em> (অথবা Alt + =), তারপর <em>Equation Tools &gt; Design</em> ট্যাবের <em>Structures</em> গ্রুপ। নাম মিলিয়ে নিতে শিক্ষক একবার Word খুলে নিশ্চিত করবেন। এই পাঠে প্রতিটি টেমপ্লেটের পাশে বইয়ের নাম আর নতুন নামের তুলনা দেওয়া আছে।</p>
+      </div>
+    </section>
+  </main>
+
+  <nav class="lesson-pager wrap" aria-label="এই অধ্যায়ের অংশগুলো">
+    <p class="lp-row"><a class="lp-prev" href="../../../../../../book/class-9/computer-application-2/section-7/document-view-macro/lesson/intro">← আগের অধ্যায়: ডকুমেন্ট ভিউ অ্যান্ড ম্যাক্রো</a><a class="lp-next" rel="next" href="niyom-o-bondhoni">পরের অংশ: নিয়মাবলি, বন্ধনী ও মক বিল্ডার →</a></p>
+    <p class="lp-label">এই অধ্যায়ের সব অংশ</p>
+    <ol class="lp-list">
+      <li><span aria-current="page">ভূমিকা ও শিখনফল</span></li>
+      <li><a href="niyom-o-bondhoni">নিয়মাবলি, বন্ধনী ও মক বিল্ডার</a></li>
+      <li><a href="bhinnangsho-o-mul">ভগ্নাংশ ও বর্গমূল</a></li>
+      <li><a href="script-upor-nicher">সূচক ও পাদটীকা, টাইপিং অনুশীলন</a></li>
+      <li><a href="jog-chinho">যোগফল: বইয়ের ভুল সূত্র ও সংশোধন</a></li>
+      <li><a href="integral">ইন্টিগ্রাল: ∫(5x^{−0.5} − α/2)dx বানানো</a></li>
+      <li><a href="upor-nicher-dag">উপর-নিচের দাগ ও De Morgan সূত্র</a></li>
+      <li><a href="labeled-arrow-o-rasayon">লেবেলযুক্ত অ্যারো ও রাসায়নিক সমীকরণ</a></li>
+      <li><a href="set-o-matrix">সেট তত্ত্ব ও ম্যাট্রিক্স</a></li>
+      <li><a href="onushilon-o-mcq">অনুশীলনী ও MCQ: অনুশীলনী ৮, বহুনির্বাচনি প্রশ্ন ও সারসংক্ষেপ</a></li>
+    </ol>
+  </nav>
+  <p class="credit wrap">তথ্যসূত্র: জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB), দশম শ্রেণি (ভোকেশনাল) কম্পিউটার এপ্লিকেশন-২ (২০২৬), অষ্টম অধ্যায়। "বইয়ে ছাপা আছে … সঠিক হলো …" নোটগুলো বইয়ের ভুলের সংশোধন; "নতুন সংস্করণে" অংশ শিক্ষকের সাথে মিলিয়ে নিতে হবে। ইকুয়েশন বিল্ডার, হিসাব, অনুশীলনীর উত্তর ও MCQ আমাদের তৈরি। বইয়ে অনুশীলনীর উত্তর নেই।</p>
+
+  <script type="module" src="../assets/main.js"></script>
+  <script src="/shared/js/search.js" defer></script>
+  <script src="/shared/js/pwa.js" defer></script>
+  <script src="/account/report.js" defer></script>
+</body>
+</html>

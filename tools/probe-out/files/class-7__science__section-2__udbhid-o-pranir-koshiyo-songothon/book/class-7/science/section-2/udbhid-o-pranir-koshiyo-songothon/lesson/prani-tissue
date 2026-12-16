@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQNZPCRB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>পাঠ ৮–১১: প্রাণিটিস্যু — উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন — সপ্তম শ্রেণি বিজ্ঞান, অধ্যায় ২</title>
+  <meta name="description" content="প্রাণিটিস্যুর বৈশিষ্ট্য ও কাজ: আবরণী, পেশি, যোজক ও স্নায়ুটিস্যু — চার ধরনের টিস্যুর ট্যাব আর কনুই ভাঁজে পেশির কাজের ইন্টারঅ্যাকটিভ।">
+  <meta property="og:title" content="পাঠ ৮–১১: প্রাণিটিস্যু — উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন — সপ্তম শ্রেণি বিজ্ঞান, অধ্যায় ২">
+  <meta property="og:description" content="প্রাণিটিস্যুর বৈশিষ্ট্য ও কাজ: আবরণী, পেশি, যোজক ও স্নায়ুটিস্যু — চার ধরনের টিস্যুর ট্যাব আর কনুই ভাঁজে পেশির কাজের ইন্টারঅ্যাকটিভ।">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="bn_BD">
+  <link rel="canonical" href="https://porashona.bd/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/lesson/prani-tissue">
+  <meta property="og:site_name" content="পড়াশোনা">
+  <meta property="og:url" content="https://porashona.bd/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/lesson/prani-tissue">
+  <meta property="og:image" content="https://porashona.bd/shared/og/class-7-science-2.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="পাঠ ৮–১১: প্রাণিটিস্যু — উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন — সপ্তম শ্রেণি বিজ্ঞান, অধ্যায় ২">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#fffaf0">
+  <link rel="prev" href="/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/lesson/udbhid-tissue">
+  <link rel="next" href="/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/lesson/masha-kamrale-dehe-ki-ghote">
+  <link rel="icon" type="image/svg+xml" href="../../../../../../shared/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="../../../../../../shared/css/base.css">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+  <meta name="pb-points" content="">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/shared/icons/pwa/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="পড়াশোনা">
+</head>
+<body data-lesson="prani-tissue">
+  <a class="skip" href="#main">মূল পাঠে যাও</a>
+  <!-- ===== Top bar: city-tour passport ===== -->
+
+  <header class="topbar">
+    <nav class="crumbs" aria-label="অবস্থান">
+      <a href="../../../../../../#shelf">পড়াশোনা</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-7">শ্রেণি ৭</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-7/science">বিজ্ঞান</a><span aria-hidden="true">›</span>
+      <a href="intro">অধ্যায় ২</a><span aria-hidden="true">›</span><span aria-current="page">পাঠ ৮–১১: প্রাণিটিস্যু</span>
+    </nav>
+    <div class="passport" aria-label="নগর ভ্রমণ পাসপোর্ট — সংগ্রহ করা সিল">
+      <span class="passport-label">ভ্রমণ পাসপোর্ট</span>
+      <ol id="stamp-list">
+        <li data-stamp="cell" title="কোষের গঠন"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-cell-plant"/></svg></li>
+        <li data-stamp="organelle" title="অঙ্গাণু"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-bolt"/></svg></li>
+        <li data-stamp="nucleus" title="নিউক্লিয়াস"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-city-hall"/></svg></li>
+        <li data-stamp="plant" title="উদ্ভিদ টিস্যু"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-leaf"/></svg></li>
+        <li data-stamp="animal" title="প্রাণী টিস্যু"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-arm"/></svg></li>
+        <li data-stamp="nerve" title="স্নায়ু টিস্যু"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-brain"/></svg></li>
+      </ol>
+    </div>
+  </header>
+
+  <div class="chapter-strip wrap">
+    <p class="cs-chapter"><a href="intro">সপ্তম শ্রেণি · বিজ্ঞান · দ্বিতীয় অধ্যায়: উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন</a></p>
+    <p class="cs-count">৯ অংশের ৬ নম্বর</p>
+  </div>
+  <main id="main">
+
+    <section id="animal-tissue" class="block lesson-part" data-stamp-trigger="animal" aria-labelledby="at-title">
+      <div class="wrap">
+        <p class="part-tag">পাঠ ৮–১১</p>
+        <h2 id="at-title">প্রাণিটিস্যুর বৈশিষ্ট্য ও কাজ</h2>
+        <p data-reveal>আমরা পা দিয়ে হাঁটি, হাত দিয়ে লিখি, মুখ দিয়ে খাই, দাঁত দিয়ে খাবার চিবাই। এ কাজগুলো করে আলাদা আলাদা অঙ্গ, আর এই অঙ্গগুলোর কোষের গঠন ও কাজ আলাদা। বহুকোষী প্রাণীতে অনেকগুলো কোষ যখন কোনো নির্দিষ্ট কাজ করে, তখন সেই কোষগুলোকে একত্রে <strong>টিস্যু (tissue) বা কলা</strong> বলে। প্রাণিদেহে টিস্যু সাধারণত চার ধরনের:</p>
+
+        <div class="four" data-reveal role="tablist" aria-label="চার ধরনের প্রাণিটিস্যু">
+          <button role="tab" class="four-btn" data-t="epi" aria-selected="true" style="--c: var(--sky)"><svg class="ic ic-lg" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-hand"/></svg><span>ক. আবরণী</span></button>
+          <button role="tab" class="four-btn" data-t="muscle" aria-selected="false" style="--c: var(--rose)"><svg class="ic ic-lg" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-arm"/></svg><span>খ. পেশি</span></button>
+          <button role="tab" class="four-btn" data-t="conn" aria-selected="false" style="--c: var(--lemon)"><svg class="ic ic-lg" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-bone"/></svg><span>গ. যোজক</span></button>
+          <button role="tab" class="four-btn" data-t="nerve" aria-selected="false" style="--c: var(--grape)"><svg class="ic ic-lg" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-neuron"/></svg><span>ঘ. স্নায়ু</span></button>
+        </div>
+
+        <!-- epithelial -->
+        <div class="t-panel" id="tp-epi" role="tabpanel">
+          <h3>ক. আবরণী টিস্যু বা এপিথেলিয়াল টিস্যু</h3>
+          <p>যে টিস্যু দেহের খোলা অংশ ঢেকে রাখে এবং দেহের ভেতরের আবরণ তৈরি করে, তাকে <strong>আবরণী টিস্যু</strong> বলে। আমাদের ত্বকের বাইরের আবরণ, মুখগহ্বরের ভেতরের আবরণ ইত্যাদি আবরণী টিস্যু দিয়ে তৈরি। দেহের বিভিন্ন গ্রন্থিও আবরণী টিস্যু দিয়ে তৈরি।</p>
+          <div class="grid-2">
+            <div class="card"><h4>বৈশিষ্ট্য</h4><ul><li>এক বা একাধিক স্তরে সাজানো থাকে।</li><li>কোষগুলো একটি পাতলা ভিত্তি পর্দার ওপর সাজানো থাকে।</li><li>এ ধরনের কলায় কোনো আন্তঃকোষীয় ধাত্র (matrix) থাকে না।</li></ul></div>
+            <div class="card"><h4>কাজ</h4><ul><li>দেহের ভেতরের ও বাইরের অঙ্গগুলোকে আঘাত থেকে রক্ষা করে।</li><li>পাকস্থলী ও অন্ত্রের আবরণী কলা পাচকরস ক্ষরণ করে।</li></ul>
+              <svg viewBox="0 0 240 70" class="epi-svg" aria-hidden="true"><rect x="0" y="58" width="240" height="8" fill="#ffd23f" stroke="#1d2433" stroke-width="2"/><g stroke="#1d2433" stroke-width="2" fill="#bfe6ff"><rect x="2" y="14" width="38" height="44"/><rect x="42" y="14" width="38" height="44"/><rect x="82" y="14" width="38" height="44"/><rect x="122" y="14" width="38" height="44"/><rect x="162" y="14" width="38" height="44"/><rect x="202" y="14" width="36" height="44"/></g><g fill="#7b5cff"><circle cx="21" cy="40" r="6"/><circle cx="61" cy="40" r="6"/><circle cx="101" cy="40" r="6"/><circle cx="141" cy="40" r="6"/><circle cx="181" cy="40" r="6"/><circle cx="220" cy="40" r="6"/></g><text x="120" y="10" text-anchor="middle" font-size="11" font-family="Noto Serif Bengali, serif">কোষগুলো গায়ে গায়ে লাগানো · নিচে ভিত্তি পর্দা</text></svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- muscle -->
+        <div class="t-panel" id="tp-muscle" role="tabpanel" hidden>
+          <h3>খ. পেশি টিস্যু বা মাসকুলার টিস্যু</h3>
+          <p>দেহের কোনো কোনো পেশি আমরা ইচ্ছামতো চালাতে পারি (যেমন হাত বা পায়ের পেশি), আবার কোনো কোনো পেশি নিজের ইচ্ছামতো চলে (যেমন পাকস্থলীর পেশি)। পেশি তিন প্রকার:</p>
+          <div class="elbow">
+            <svg id="elbow-svg" viewBox="0 0 320 240" role="img" aria-label="কনুই বাঁকানোর সময় ঊর্ধ্ব বাহুর সামনের পেশির সংকোচন">
+              <rect x="10" y="40" width="40" height="160" rx="18" fill="#dfe9f2" stroke="#1d2433" stroke-width="3"/>
+              <g id="upper-arm">
+                <rect x="40" y="150" width="150" height="34" rx="17" fill="#f6c48f" stroke="#1d2433" stroke-width="3"/>
+                <ellipse id="biceps" cx="115" cy="148" rx="48" ry="14" fill="#ff8fb1" stroke="#1d2433" stroke-width="3"/>
+              </g>
+              <g id="forearm" transform="rotate(0 190 167)">
+                <rect x="180" y="152" width="120" height="30" rx="15" fill="#f6c48f" stroke="#1d2433" stroke-width="3"/>
+                <circle cx="300" cy="167" r="18" fill="#f6c48f" stroke="#1d2433" stroke-width="3"/>
+              </g>
+              <circle cx="190" cy="167" r="10" fill="#fff" stroke="#1d2433" stroke-width="3"/>
+              <text id="biceps-label" x="115" y="118" text-anchor="middle" font-family="Noto Serif Bengali, serif" font-size="15" fill="#c2185b" font-weight="700">প্রসারিত</text>
+            </svg>
+            <div>
+              <h4>কাজ: কনুই বাঁকাও আর সোজা করো</h4>
+              <label class="slider-row"><span>কনুই বাঁকানো</span><input type="range" id="elbow" min="0" max="100" value="0" aria-label="কনুই কতটা বাঁকানো"></label>
+              <p id="elbow-note" aria-live="polite"></p>
+            </div>
+          </div>
+          <div class="muscles">
+            <article class="m-card"><svg class="ic ic-lg" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-arm"/></svg><h4>১. ঐচ্ছিক পেশি</h4><p>যে পেশি আমরা <b>ইচ্ছামতো</b> সংকুচিত ও প্রসারিত করে দেহের অঙ্গ নাড়াতে পারি। মানবদেহে ঐচ্ছিক পেশির সংখ্যা বেশি। এ পেশি হাড়ের সঙ্গে লেগে থাকে, তাই এদের <strong>কঙ্কাল পেশি</strong>ও বলে।</p></article>
+            <article class="m-card"><svg class="ic ic-lg" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-stomach"/></svg><h4>২. অনৈচ্ছিক পেশি</h4><p>যেসব পেশি আমাদের ইচ্ছামতো সংকুচিত হয় না। যেমন — খাদ্যনালিতে খাদ্য পরিবহনকারী <b>অন্ত্রের পেশি</b>। এর ওপর আমাদের কোনো নিয়ন্ত্রণ নেই।</p></article>
+            <article class="m-card heart-card"><svg class="ic ic-lg beat" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-heart"/></svg><h4>৩. হৃদপেশি</h4><p>এ পেশি <b>নিজ ছন্দে</b> পর্যায়ক্রমে সংকুচিত হয়ে দেহে রক্ত সঞ্চালন করে। শুধু হৃৎপিণ্ড এই পেশি দিয়ে গঠিত। দেখতে অনেকটা ঐচ্ছিক পেশির মতো হলেও কাজে <strong>অনৈচ্ছিক</strong>।</p></article>
+          </div>
+          <div class="card"><h4>পেশির কাজ</h4><ul class="cols-2"><li>দেহের আকৃতি দেয় ও অস্থি সঞ্চালনে সাহায্য করে।</li><li>নড়াচড়া ও চলাচলে সাহায্য করে।</li><li>দেহের ভেতরের অঙ্গগুলোকে রক্ষা করে।</li><li>হৃৎপেশি দেহে রক্ত সঞ্চালনে সাহায্য করে।</li></ul></div>
+        </div>
+
+        <!-- connective -->
+        <div class="t-panel" id="tp-conn" role="tabpanel" hidden>
+          <h3>গ. যোজক টিস্যু</h3>
+          <p>যোজক টিস্যু প্রাণিদেহের বিভিন্ন টিস্যু এবং অঙ্গের মধ্যে <strong>সংযোগ</strong> ঘটায়। এই টিস্যু প্রধানত কঠিন, তরল ও মেদময় হয়। যেমন — রক্ত, হাড়, তরুণাস্থি, মেদময় কলা।</p>
+          <div class="conn-grid">
+            <article class="c-card"><svg class="ic ic-lg" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-bone"/></svg><h4>হাড়</h4><p>প্রধান উপাদান <b>ক্যালসিয়াম</b>। দেহের কাঠামো গঠন করে, দেহের ভার বহন করে ও দৃঢ়তা দেয়।</p></article>
+            <article class="c-card"><svg class="ic ic-lg" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-blood"/></svg><h4>রক্ত</h4><p><b>তরল যোজক টিস্যু</b>। অক্সিজেন, খাদ্য, রেচন পদার্থ দেহের এক স্থান থেকে অন্য স্থানে পরিবহন করে; রোগজীবাণুর আক্রমণ প্রতিরোধ করে।</p></article>
+            <article class="c-card"><svg class="ic ic-lg" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-ear"/></svg><h4>তরুণাস্থি</h4><p>হাড়ের চেয়ে নরম, কিন্তু অন্যান্য টিস্যুর চেয়ে বেশি চাপ ও টান সহ্য করতে পারে। যেমন — নাক ও কানের তরুণাস্থি।</p></article>
+            <article class="c-card"><svg class="ic ic-lg" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-tank"/></svg><h4>মেদ টিস্যু</h4><p>স্নেহ পদার্থ (চর্বি) সঞ্চিত রাখে।</p></article>
+            <article class="c-card"><svg class="ic ic-lg" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-road"/></svg><h4>পেশিবন্ধনী (টেন্ডন)</h4><p>পেশিকে হাড়ের সঙ্গে যুক্ত করে।</p></article>
+            <article class="c-card"><svg class="ic ic-lg" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-wind"/></svg><h4>তন্তুময় যোজক টিস্যু</h4><p>ফুসফুস ও রক্তনালির প্রাচীর সংকোচন ও প্রসারণে সাহায্য করে।</p></article>
+          </div>
+        </div>
+
+        <!-- nerve -->
+        <div class="t-panel" id="tp-nerve" role="tabpanel" hidden>
+          <h3>ঘ. স্নায়ুটিস্যু বা নার্ভটিস্যু</h3>
+          <p>প্রাণিদেহের যে টিস্যু <b>উদ্দীপনায় সাড়া দিয়ে</b> উপযুক্ত প্রতিবেদন সৃষ্টি করতে পারে, তাকে স্নায়ুটিস্যু বলে। স্নায়ুটিস্যুর একক হচ্ছে <strong>স্নায়ুকোষ বা নিউরন</strong>। মস্তিষ্ক অসংখ্য নিউরন দিয়ে তৈরি। নিচের ভিডিও-দৃশ্যে নিউরনের কাজ দেখো!</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="lesson-pager wrap" aria-label="এই অধ্যায়ের অংশগুলো">
+    <p class="lp-row"><a class="lp-prev" rel="prev" href="udbhid-tissue">← আগের অংশ: পাঠ ৬–৭: উদ্ভিদটিস্যু</a><a class="lp-next" rel="next" href="masha-kamrale-dehe-ki-ghote">পরের অংশ: ভিডিও-দৃশ্য: মশা কামড়ালে দেহে কী ঘটে →</a></p>
+    <p class="lp-label">এই অধ্যায়ের সব অংশ</p>
+    <ol class="lp-list">
+      <li><a href="intro">ভূমিকা</a></li>
+      <li><a href="koser-shadharon-gothon">পাঠ ১–২: কোষের সাধারণ গঠন</a></li>
+      <li><a href="saitoplazmiyo-ongganu">পাঠ ৩–৫: সাইটোপ্লাজমীয় অঙ্গাণু</a></li>
+      <li><a href="nucleus">পাঠ ৩–৫ (নিউক্লিয়াস): নিউক্লিয়াস</a></li>
+      <li><a href="udbhid-tissue">পাঠ ৬–৭: উদ্ভিদটিস্যু</a></li>
+      <li><span aria-current="page">পাঠ ৮–১১: প্রাণিটিস্যু</span></li>
+      <li><a href="masha-kamrale-dehe-ki-ghote">ভিডিও-দৃশ্য: মশা কামড়ালে দেহে কী ঘটে</a></li>
+      <li><a href="nije-kore-dekho">নিজে করে দেখো</a></li>
+      <li><a href="mcq">অনুশীলন: যাচাই ও সারসংক্ষেপ</a></li>
+    </ol>
+  </nav>
+  <p class="credit wrap">তথ্যসূত্র: জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB), সপ্তম শ্রেণি বিজ্ঞান, দ্বিতীয় অধ্যায়।</p>
+
+  <script type="module" src="../assets/main.js"></script>
+  <script src="/shared/js/search.js" defer></script>
+  <script src="/shared/js/pwa.js" defer></script>
+  <script src="/account/report.js" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"36b93cb9ee4d4722b8a41215466a009f","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

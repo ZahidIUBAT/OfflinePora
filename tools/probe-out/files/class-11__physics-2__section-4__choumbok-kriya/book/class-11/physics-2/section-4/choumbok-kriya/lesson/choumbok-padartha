@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQNZPCRB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>৪.৪: চৌম্বক পদার্থ, ডোমেন ও হিস্টেরিসিস লেখচিত্র — অধ্যায় ৪: তড়িৎ প্রবাহের চৌম্বক ক্রিয়া ও চুম্বকত্ব — একাদশ-দ্বাদশ শ্রেণি পদার্থবিজ্ঞান দ্বিতীয় পত্র — পড়াশোনা</title>
+  <meta name="description" content="ডায়াচুম্বক, প্যারাচুম্বক ও ফেরোচুম্বকের তুলনা, কুরি তাপমাত্রা, চৌম্বক ডোমেন; হিস্টেরিসিস লুপে অবশিষ্ট চুম্বকত্ব ও প্রতিবলের লাইভ ল্যাব।">
+  <meta property="og:title" content="৪.৪: চৌম্বক পদার্থ, ডোমেন ও হিস্টেরিসিস লেখচিত্র — অধ্যায় ৪: তড়িৎ প্রবাহের চৌম্বক ক্রিয়া ও চুম্বকত্ব — একাদশ-দ্বাদশ শ্রেণি পদার্থবিজ্ঞান দ্বিতীয় পত্র — পড়াশোনা">
+  <meta property="og:description" content="ডায়াচুম্বক, প্যারাচুম্বক ও ফেরোচুম্বকের তুলনা, কুরি তাপমাত্রা, চৌম্বক ডোমেন; হিস্টেরিসিস লুপে অবশিষ্ট চুম্বকত্ব ও প্রতিবলের লাইভ ল্যাব।">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="bn_BD">
+  <link rel="canonical" href="https://porashona.bd/book/class-11/physics-2/section-4/choumbok-kriya/lesson/choumbok-padartha">
+  <meta property="og:site_name" content="পড়াশোনা">
+  <meta property="og:url" content="https://porashona.bd/book/class-11/physics-2/section-4/choumbok-kriya/lesson/choumbok-padartha">
+  <meta property="og:image" content="https://porashona.bd/shared/og/class-11-physics-2-4.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="৪.৪: চৌম্বক পদার্থ, ডোমেন ও হিস্টেরিসিস লেখচিত্র — অধ্যায় ৪: তড়িৎ প্রবাহের চৌম্বক ক্রিয়া ও চুম্বকত্ব — একাদশ-দ্বাদশ শ্রেণি পদার্থবিজ্ঞান দ্বিতীয় পত্র — পড়াশোনা">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#242a31">
+  <link rel="prev" href="/book/class-11/physics-2/section-4/choumbok-kriya/lesson/kokkhopothe-electron">
+  <link rel="next" href="/book/class-11/physics-2/section-4/choumbok-kriya/lesson/tarit-choumbok">
+  <link rel="icon" type="image/svg+xml" href="../../../../../../shared/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="../../../../../../shared/css/base.css">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+  <meta name="pb-points" content="domain44,hyst44">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/shared/icons/pwa/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="পড়াশোনা">
+</head>
+<body data-lesson="choumbok-padartha">
+  <a class="skip" href="#main">মূল পাঠে যাও</a>
+
+  <header class="topbar">
+    <nav class="crumbs" aria-label="অবস্থান">
+      <a href="../../../../../../#shelf">পড়াশোনা</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-11">শ্রেণি ১১–১২</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-11/physics-2">পদার্থবিজ্ঞান দ্বিতীয় পত্র</a><span aria-hidden="true">›</span>
+      <a href="intro">অধ্যায় ৪</a><span aria-hidden="true">›</span><span aria-current="page">৪.৪: চৌম্বক পদার্থ, ডোমেন ও হিস্টেরিসিস লেখচিত্র</span>
+    </nav>
+    <div class="sondebadge" title="প্রতিটি কাজ শেষ করলে কম্পাসের কাঁটা উত্তরে স্থির হয়">
+      <svg id="sb-svg" viewBox="0 0 150 26" width="150" height="26" aria-hidden="true"></svg>
+      <span class="badges" id="badges">কাঁটা: ০</span>
+    </div>
+  </header>
+
+  <div class="chapter-strip wrap">
+    <p class="cs-chapter"><a href="intro">একাদশ-দ্বাদশ শ্রেণি · পদার্থবিজ্ঞান দ্বিতীয় পত্র · অধ্যায় ৪: তড়িৎ প্রবাহের চৌম্বক ক্রিয়া ও চুম্বকত্ব Magnetic Effects of Electric Current and Magnetism</a></p>
+    <p class="cs-count">৯ অংশের ৫ নম্বর</p>
+  </div>
+    <main id="main">
+
+    <section id="s44" class="block lesson-part alt" aria-labelledby="s44-title">
+      <div class="wrap">
+        <p class="part-tag">৪.৪</p>
+        <h2 id="s44-title">চৌম্বক পদার্থ, ডোমেন ও হিস্টেরিসিস <span class="en">Magnetic materials, domains and hysteresis</span></h2>
+
+        <p>সব পদার্থ চৌম্বক ক্ষেত্রে একই আচরণ করে না। কিছু পদার্থ ক্ষেত্রের দিকে সামান্য টানে, কিছু সামান্য বিকর্ষণ করে, আর কিছু অনেক জোরে টানে। এই পার্থক্য বোঝানোর জন্য <b>চৌম্বকায়ন</b> (magnetization) \(M\) এবং <b>চৌম্বক সহগ</b> (magnetic susceptibility) \(\chi\) ব্যবহার করা হয়।</p>
+        <div class="eq"><span class="eq-body">\[ M = \chi H,\qquad B = \mu_0(H+M) = \mu_0\mu_r H,\qquad \mu_r = 1+\chi \]</span><span class="eq-no">(৪.৬)</span></div>
+
+        <h3 class="sub">চৌম্বক পদার্থের তিন শ্রেণি <span class="en">Three classes</span></h3>
+        <div class="table-wrap">
+          <table class="cmp">
+            <caption>চৌম্বক পদার্থের তুলনা (চৌম্বক সহগের মানগুলো আনুমানিক)</caption>
+            <thead><tr><th scope="col">শ্রেণি</th><th scope="col">চৌম্বক সহগ \(\chi\)</th><th scope="col">আচরণ</th><th scope="col">উদাহরণ</th></tr></thead>
+            <tbody>
+              <tr><td>ডায়াচুম্বক</td><td>ছোট ও ঋণাত্মক (\(\approx -10^{-5}\))</td><td>ক্ষেত্র থেকে সামান্য বিকর্ষিত হয়</td><td>বিসমাথ, তামা, পানি</td></tr>
+              <tr><td>প্যারাচুম্বক</td><td>ছোট ও ধনাত্মক (\(\approx 10^{-5}\)–\(10^{-3}\))</td><td>ক্ষেত্রের দিকে দুর্বল আকৃষ্ট হয়</td><td>অ্যালুমিনিয়াম, ম্যাঙ্গানিজ</td></tr>
+              <tr><td>ফেরোচুম্বক</td><td>খুব বড় ও ধনাত্মক (\(\approx 10^{3}\)–\(10^{5}\))</td><td>জোরে আকৃষ্ট হয়, স্থায়ী চুম্বক হতে পারে</td><td>লোহা, নিকেল, কোবাল্ট</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>প্যারাচুম্বকের ক্ষেত্রে তাপমাত্রা বাড়লে \(\chi\) কমে (কুরি সূত্র \(\chi \propto 1/T\))। ফেরোচুম্বক একটি নির্দিষ্ট তাপমাত্রার ওপরে প্যারাচুম্বকে পরিণত হয়; এই তাপমাত্রাকে <b>কুরি তাপমাত্রা</b> (Curie temperature) বলে। লোহার কুরি তাপমাত্রা প্রায় \(1043\,\text{K}\) (প্রায় ৭৭০ °C), নিকেলের প্রায় \(627\,\text{K}\)।</p>
+
+        <h3 class="sub">চৌম্বক ডোমেন <span class="en">Magnetic domains</span></h3>
+        <p>ফেরোচুম্বক পদার্থের ভেতরে ছোট ছোট অঞ্চল থাকে, যাদের প্রতিটিতে পরমাণুর চৌম্বক ভ্রামক একই দিকে সারিবদ্ধ। এদের বলে <b>ডোমেন</b> (domain)। সাধারণ অবস্থায় ডোমেনগুলো এলোমেলো থাকে, তাই বাইরে মোট চৌম্বকত্ব শূন্য। বাইরের ক্ষেত্র দিলে ডোমেনগুলো ক্ষেত্রের দিকে ঘুরে বা বড় হয়ে সারিবদ্ধ হয়, আর তখন বস্তুটি চুম্বক হয়।</p>
+
+        <div class="lab card" id="domain-lab">
+          <h3 class="calc-h">ল্যাব ও 3D দৃশ্য: ডোমেন কীভাবে সারিবদ্ধ হয়</h3>
+          <div class="lab-controls">
+            <label>বাইরের ক্ষেত্র H (আপেক্ষিক একক) <output id="dom-h-out">০</output>
+              <input id="dom-h" type="range" min="0" max="10" step="0.1" value="0"></label>
+          </div>
+          <p class="readout" id="dom-out" aria-live="polite"></p>
+          <figure class="stage3d" id="stage-domain" aria-describedby="stage-domain-alt">
+            <p class="stage-msg">টেনে ঘোরাও</p>
+          </figure>
+          <p class="stage-alt" id="stage-domain-alt">3D দৃশ্যের বর্ণনা (টেক্সট): একটি পাতের ওপর পাঁচ-পাঁচ তীরের গ্রিড। প্রতিটি ৩×৩ গুচ্ছ একটি ডোমেন; H বাড়লে তীরগুলো উপরের দিকে (বাইরের ক্ষেত্রের দিকে) ঘোরে। H = 0 হলে তীরগুলো এলোমেলো, তাই মোট চৌম্বকত্ব শূন্য।</p>
+          <p class="reading"><b>কী দেখছ:</b> H বাড়লে এলোমেলো তীর একই দিকে সারিবদ্ধ হয়; একসময় সব তীর এক দিকে গেলে চৌম্বকায়ন সম্পৃক্ত হয়।</p>
+        </div>
+        <p class="why"><b>কেন গুরুত্বপূর্ণ:</b> চুম্বক বানানো আসলে ডোমেনগুলোকে একই দিকে সারিবদ্ধ করা। এই ধারণা না বুঝলে হিস্টেরিসিস লুপের আকৃতি বোঝা যায় না।</p>
+
+        <h3 class="sub">হিস্টেরিসিস লেখচিত্র <span class="en">Hysteresis loop</span></h3>
+        <p>বাইরের চুম্বক-ক্ষেত্র \(H\) একবার ধনাত্মক থেকে ঋণাত্মক এবং আবার ফিরিয়ে আনলে \(B\) সমান পথে ফেরে না। এই পিছিয়ে থাকাকে <b>হিস্টেরিসিস</b> (hysteresis) বলে। লেখচিত্রে দুটি গুরুত্বপূর্ণ বিন্দু:</p>
+        <ul class="laws">
+          <li><b>অবশিষ্ট চুম্বকত্ব</b> (retentivity) \(B_r\): \(H = 0\) হলে \(B\)-এর মান; বাইরের ক্ষেত্র সরালেও চুম্বক থেকে যায়।</li>
+          <li><b>প্রতিবল</b> (coercivity) \(H_c\): \(B\) শূন্য করতে প্রয়োজনীয় বিপরীত \(H\)-এর মান।</li>
+        </ul>
+        <p>লুপের ক্ষেত্রফল হলো প্রতি চক্রে এক একক আয়তনে শক্তির ক্ষয় (তাপ হয়ে যায়), \(\oint H\,dB\)। নরম লোহার লুপ সরু, তাই ক্ষয় কম; ইস্পাতের লুপ চওড়া, তাই স্থায়ী চুম্বক হিসেবে ভালো।</p>
+
+        <div class="lab card" id="hyst-lab">
+          <h3 class="calc-h">ল্যাব: চৌম্বক লুপ তুলনা করো</h3>
+          <div class="lab-controls">
+            <label>পদার্থ
+              <select id="hyst-mat">
+                <option value="soft">নরম লোহা</option>
+                <option value="steel">ইস্পাত</option>
+              </select></label>
+          </div>
+          <svg id="hyst-svg" viewBox="0 0 320 260" role="img" aria-label="হিস্টেরিসিস লুপ, B বনাম H">
+            <line x1="40" y1="130" x2="300" y2="130" stroke="#75848b" stroke-width="1.5"/>
+            <line x1="160" y1="20" x2="160" y2="240" stroke="#75848b" stroke-width="1.5"/>
+            <text x="290" y="124" font-size="13" fill="#44545c" font-family="Noto Serif Bengali, serif">H</text>
+            <text x="166" y="30" font-size="13" fill="#44545c" font-family="Noto Serif Bengali, serif">B</text>
+            <path id="hyst-path" d="" fill="none" stroke="#b4541f" stroke-width="3"/>
+            <circle id="hyst-r1" r="5" fill="#2b64b5"/>
+            <circle id="hyst-r2" r="5" fill="#2b64b5"/>
+          </svg>
+          <p class="readout" id="hyst-out" aria-live="polite"></p>
+          <p class="muted">লুপের আকৃতি সরলীকৃত ও শিক্ষার জন্য আঁকা; প্রকৃত মান উপাদানভেদে আলাদা। সংখ্যাগুলো উদাহরণমাত্র।</p>
+          <p class="reading"><b>কী দেখছ:</b> নীল বিন্দু দুটি: একটি \(H_c\) (B শূন্য), অন্যটি \(B_r\) (H শূন্য)। লুপের ভেতরের ক্ষেত্রফল যত বড়, প্রতি চক্রে ক্ষয় তত বেশি।</p>
+        </div>
+
+        <div class="tip card">
+          <p class="tip-h">পরীক্ষার টিপ</p>
+          <p>ডায়াচুম্বক ও প্যারাচুম্বক চুম্বকের কাছে কেন আকৃষ্ট বা বিকর্ষিত হয়, তা প্রশ্নে আসে। মনে রাখো, হিস্টেরিসিস লুপ থেকে প্রতিবল ও অবশিষ্ট চুম্বকত্ব আর লুপের ক্ষেত্রফল থেকে ক্ষয় বোঝা যায়।</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="lesson-pager wrap" aria-label="এই অধ্যায়ের অংশগুলো">
+    <p class="lp-row"><a class="lp-prev" rel="prev" href="kokkhopothe-electron">← আগের অংশ: ৪.৩: কক্ষপথে ঘূর্ণায়মান ইলেকট্রন ও পৃথিবীর চৌম্বকত্ব</a><a class="lp-next" rel="next" href="tarit-choumbok">পরের অংশ: ৪.৫: তড়িৎ চুম্বক ও স্থায়ী চুম্বক →</a></p>
+    <p class="lp-label">এই অধ্যায়ের সব অংশ</p>
+    <ol class="lp-list">
+      <li><a href="intro">ভূমিকা</a></li>
+      <li><a href="tarit-choumbok-khetra">৪.১: তড়িৎ প্রবাহের চৌম্বক ক্ষেত্র: অ্যাম্পিয়ার ও বিয়োঁ-স্যাভার</a></li>
+      <li><a href="bol-o-hol-prabhab">৪.২: চৌম্বক ক্ষেত্রে বল, টর্ক ও হল প্রভাব</a></li>
+      <li><a href="kokkhopothe-electron">৪.৩: কক্ষপথে ঘূর্ণায়মান ইলেকট্রন ও পৃথিবীর চৌম্বকত্ব</a></li>
+      <li><span aria-current="page">৪.৪: চৌম্বক পদার্থ, ডোমেন ও হিস্টেরিসিস লেখচিত্র</span></li>
+      <li><a href="tarit-choumbok">৪.৫: তড়িৎ চুম্বক ও স্থায়ী চুম্বক</a></li>
+      <li><a href="chart">সোজা তারের চৌম্বক ক্ষেত্র কীভাবে কমে B against distance</a></li>
+      <li><a href="srijonshil">সৃজনশীল প্রশ্ন ও সূত্রের পাতা</a></li>
+      <li><a href="mcq">অনুশীলন: বহুনির্বাচনি প্রশ্ন ও সারসংক্ষেপ</a></li>
+    </ol>
+  </nav>
+  <p class="credit">তথ্যসূত্র: এইচএসসি পদার্থবিজ্ঞান দ্বিতীয় পত্র শিক্ষাক্রম (জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড); তথ্য যাচাই: CODATA 2018 (NIST), BIPM SI Brochure, OpenStax University Physics Vol. 2, HyperPhysics। লেখা ও প্রশ্ন পড়াশোনার নিজস্ব।</p>
+
+
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+  <script type="module" src="../assets/main.js"></script>
+  <script src="/shared/js/search.js" defer></script>
+  <script src="/shared/js/pwa.js" defer></script>
+  <script src="/account/report.js" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"36b93cb9ee4d4722b8a41215466a009f","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

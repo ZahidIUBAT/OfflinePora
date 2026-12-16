@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQNZPCRB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>সৃজনশীল প্রশ্ন ও সূত্রের পাতা — পরিমাণগত রসায়ন — একাদশ-দ্বাদশ শ্রেণি রসায়ন দ্বিতীয় পত্র, অধ্যায় ৩</title>
+  <meta name="description" content="পরিমাণগত রসায়নের চারটি সৃজনশীল প্রশ্নের (ক-ঘ) পূর্ণ সমাধান: CaCO₃-এর গণনা, KMnO₄ টাইট্রেশন, NaCl দ্রবণ আর বিয়ার্ট-ল্যাম্বার্ট সূত্র; সঙ্গে সূত্রের পাতা।">
+  <meta property="og:title" content="সৃজনশীল প্রশ্ন ও সূত্রের পাতা — পরিমাণগত রসায়ন — একাদশ-দ্বাদশ শ্রেণি রসায়ন দ্বিতীয় পত্র, অধ্যায় ৩">
+  <meta property="og:description" content="পরিমাণগত রসায়নের চারটি সৃজনশীল প্রশ্নের (ক-ঘ) পূর্ণ সমাধান: CaCO₃-এর গণনা, KMnO₄ টাইট্রেশন, NaCl দ্রবণ আর বিয়ার্ট-ল্যাম্বার্ট সূত্র; সঙ্গে সূত্রের পাতা।">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="bn_BD">
+  <link rel="canonical" href="https://porashona.bd/book/class-11/chemistry-2/section-3/porimangato-roshayon/lesson/srijonshil">
+  <meta property="og:site_name" content="পড়াশোনা">
+  <meta property="og:url" content="https://porashona.bd/book/class-11/chemistry-2/section-3/porimangato-roshayon/lesson/srijonshil">
+  <meta property="og:image" content="https://porashona.bd/shared/og/class-11-chemistry-2-3.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="সৃজনশীল প্রশ্ন ও সূত্রের পাতা — পরিমাণগত রসায়ন — একাদশ-দ্বাদশ শ্রেণি রসায়ন দ্বিতীয় পত্র, অধ্যায় ৩">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#7a4a12">
+  <link rel="prev" href="/book/class-11/chemistry-2/section-3/porimangato-roshayon/lesson/jontro-bhittik-bishleshon">
+  <link rel="next" href="/book/class-11/chemistry-2/section-3/porimangato-roshayon/lesson/mcq">
+  <link rel="icon" type="image/svg+xml" href="../../../../../../shared/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="../../../../../../shared/css/base.css">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+  <meta name="pb-points" content="cq">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/shared/icons/pwa/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="পড়াশোনা">
+</head>
+<body data-lesson="srijonshil">
+  <a class="skip" href="#main">মূল পাঠে যাও</a>
+
+  <header class="topbar">
+    <nav class="crumbs" aria-label="অবস্থান">
+      <a href="../../../../../../#shelf">পড়াশোনা</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-11">শ্রেণি ১১–১২</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-11/chemistry-2">রসায়ন দ্বিতীয় পত্র</a><span aria-hidden="true">›</span>
+      <a href="intro">অধ্যায় ৩</a><span aria-hidden="true">›</span><span aria-current="page">সৃজনশীল প্রশ্ন ও সূত্রের পাতা</span>
+    </nav>
+    <div class="scalebadge" title="প্রতিটি কাজ শেষ করলে দাঁড়িপাল্লার একটি পাল্লায় একটি মোল-প্যাকেট ওঠে">
+      <svg id="sb-svg" viewBox="0 0 150 26" width="150" height="26" aria-hidden="true"></svg>
+      <span class="badges" id="badges">দাঁড়িপাল্লা: ০</span>
+    </div>
+  </header>
+
+  <div class="chapter-strip wrap">
+    <p class="cs-chapter"><a href="intro">একাদশ-দ্বাদশ শ্রেণি · রসায়ন দ্বিতীয় পত্র · তৃতীয় অধ্যায়: পরিমাণগত রসায়ন Quantitative Chemistry</a></p>
+    <p class="cs-count">৮ অংশের ৭ নম্বর</p>
+  </div>
+    <main id="main">
+
+    <section id="cq" class="block wrap" aria-labelledby="cq-title">
+      <h2 id="cq-title" class="sec-title">সৃজনশীল প্রশ্ন</h2>
+      <p class="note">উত্তরগুলো আমাদের করা; শিক্ষকের সাথে মিলিয়ে নিও। প্রতিটি উত্তর খুলে ধাপগুলো দেখো।</p>
+      <details class="cq" data-cq="ক">
+        <summary><b>ক-প্রশ্ন।</b> একটি কারখানায় \(25\ \text{g}\) \(\mathrm{CaCO_3}\) অতিরিক্ত \(\mathrm{HCl}\)-এ দেওয়া হলো। (ক) \(\mathrm{CaCO_3}\)-এর মোল সংখ্যা কত? (খ) STP-তে উৎপন্ন \(\mathrm{CO_2}\)-এর আয়তন কত? (গ) উৎপন্ন \(\mathrm{CaCl_2}\)-এর ভর কত? (ঘ) \(0.50\ \text{M}\) \(\mathrm{HCl}\) লাগলে কত L দ্রবণ লাগবে?</summary>
+        <div class="ans">
+          <p><b>(ক)</b> \(n = \dfrac{25}{100.09} = 0.2498 \approx 0.250\ \text{mol}\)।</p>
+          <p><b>(খ)</b> \(1 : 1\) অনুপাতে \(n(\mathrm{CO_2}) = 0.2498\ \text{mol}\); \(V = 0.2498 \times 22.414 = 5.60\ \text{L}\)।</p>
+          <p><b>(গ)</b> \(n(\mathrm{CaCl_2}) = 0.2498\ \text{mol}\); \(m = 0.2498 \times 110.98 = 27.72\ \text{g}\)।</p>
+          <p><b>(ঘ)</b> \(n(\mathrm{HCl}) = 2 \times 0.2498 = 0.4996\ \text{mol}\); \(V = \dfrac{0.4996}{0.50} = 0.999 \approx 1.00\ \text{L}\)।</p>
+        </div>
+      </details>
+      <details class="cq" data-cq="খ">
+        <summary><b>খ-প্রশ্ন।</b> \(0.020\ \text{M}\) \(\mathrm{KMnO_4}\) দ্রবণের \(20.00\ \text{mL}\) একটি অম্লীকৃত \(\mathrm{Fe^{2+}}\) দ্রবণের \(25.00\ \text{mL}\)-কে সমতায় আনল। (ক) Mn-এর জারণ সংখ্যা কত? (খ) \(\mathrm{Fe^{2+}}\)-এর মোলারিটি কত? (গ) বিজারণ অর্ধবিক্রিয়াটি লেখো। (ঘ) \(\mathrm{KMnO_4}\) কেন নিজেই নির্দেশকের কাজ করে?</summary>
+        <div class="ans">
+          <p><b>(ক)</b> \(\mathrm{KMnO_4}\)-এ K \(= +1\), O \(= -8\); Mn \(= +7\)।</p>
+          <p><b>(খ)</b> \(\mathrm{KMnO_4} = 0.020 \times 0.020 = 4.0 \times 10^{-4}\ \text{mol}\); প্রতি \(\mathrm{MnO_4^-}\) ৫টি \(\mathrm{Fe^{2+}}\)-এর সাথে বিক্রিয়া করে, তাই \(\mathrm{Fe^{2+}} = 2.0 \times 10^{-3}\ \text{mol}\)। \(M = \dfrac{2.0 \times 10^{-3}}{0.025} = 0.080\ \text{M}\)।</p>
+          <p><b>(গ)</b> \(\mathrm{MnO_4^-} + 8\,\mathrm{H^+} + 5\,\mathrm{e^-} \longrightarrow \mathrm{Mn^{2+}} + 4\,\mathrm{H_2O}\)।</p>
+          <p><b>(ঘ)</b> \(\mathrm{KMnO_4}\)-এর গাঢ় বেগুনি রং বিজারিত হয়ে প্রায় বর্ণহীন \(\mathrm{Mn^{2+}}\) হয়। সমতা পার হলে এক ফোঁটা বেশি \(\mathrm{KMnO_4}\)-এর হালকা গোলাপি রং স্থায়ী হয়, তাই আলাদা নির্দেশক লাগে না।</p>
+        </div>
+      </details>
+      <details class="cq" data-cq="গ">
+        <summary><b>গ-প্রশ্ন।</b> \(500\ \text{mL}\) \(0.10\ \text{M}\) \(\mathrm{NaCl}\) দ্রবণ তৈরি করতে হবে (\(\mathrm{NaCl} = 58.44\ \text{g mol}^{-1}\))। (ক) কত g লবণ লাগবে? (খ) ওই দ্রবণের \(10\ \text{mL}\)-কে \(100\ \text{mL}\)-এ তনুকরণ করলে নতুন মোলারিটি কত? (গ) \(\mathrm{Na^+}\)-এর মোলারিটি কত? (ঘ) মূল দ্রবণের শতকরা ঘনমাত্রা (w/v) কত?</summary>
+        <div class="ans">
+          <p><b>(ক)</b> \(n = 0.10 \times 0.500 = 0.050\ \text{mol}\); ভর \(= 0.050 \times 58.44 = 2.922 \approx 2.92\ \text{g}\)।</p>
+          <p><b>(খ)</b> \(M_2 = \dfrac{0.10 \times 10}{100} = 0.010\ \text{M}\)।</p>
+          <p><b>(গ)</b> \(\mathrm{NaCl} \longrightarrow \mathrm{Na^+} + \mathrm{Cl^-}\), \(1 : 1\); তাই \(\mathrm{Na^+} = 0.10\ \text{M}\)।</p>
+          <p><b>(ঘ)</b> \(\text{w/v}\,\% = \dfrac{2.922}{500} \times 100 = 0.5844\%\)।</p>
+        </div>
+      </details>
+      <details class="cq" data-cq="ঘ">
+        <summary><b>ঘ-প্রশ্ন।</b> একটি রঙিন দ্রবণের মোলার শোষণ সহগ \(\varepsilon = 2.4 \times 10^{3}\ \text{L mol}^{-1}\text{cm}^{-1}\), পথ \(l = 1.0\ \text{cm}\), এবং শোষণ \(A = 0.48\)। (ক) ঘনমাত্রা কত? (খ) ট্রান্সমিট্যান্স কত শতাংশ? (গ) দ্রবণটি ৫ গুণ তনুকরণ করলে শোষণ কত হবে? (ঘ) ক্যালিব্রেশন লেখচিত্র কেন দরকার হতে পারে?</summary>
+        <div class="ans">
+          <p><b>(ক)</b> \(c = \dfrac{A}{\varepsilon l} = \dfrac{0.48}{2400} = 2.0 \times 10^{-4}\ \text{M}\)।</p>
+          <p><b>(খ)</b> \(T = 10^{-0.48} = 0.331\); অর্থাৎ \(33.1\%\)।</p>
+          <p><b>(গ)</b> ৫ গুণ তনুকরণে ঘনমাত্রা ৫ ভাগ কমে; শোষণ সমানুপাতিক, তাই \(A = \dfrac{0.48}{5} = 0.096\)।</p>
+          <p><b>(ঘ)</b> বিয়ার্ট-ল্যাম্বার্ট সূত্র খুব বেশি ঘনমাত্রায় সরলরেখা থাকে না, আর যন্ত্র বা দ্রবণের পরিবেশে \(\varepsilon\) বদলাতে পারে। তাই জানা ঘনমাত্রার কয়েকটি প্রমাণ দ্রবণ মেপে লেখচিত্র আঁকা হয়।</p>
+        </div>
+      </details>
+    </section>
+
+    <section id="formulas" class="block wrap" aria-labelledby="formulas-title">
+      <h2 id="formulas-title" class="sec-title">সূত্রের পাতা</h2>
+      <div class="card">
+        <ul class="formula-list">
+          <li>মোল: \(n = \dfrac{m}{M}\); সংখ্যা: \(N = n \times N_{\mathrm{A}}\)</li>
+          <li>মোলারিটি: \(M = \dfrac{n}{V\ (\text{L})}\); তনুকরণ: \(M_1V_1 = M_2V_2\)</li>
+          <li>STP-তে গ্যাসের আয়তন: \(V = n \times 22.414\ \text{L}\)</li>
+          <li>প্রশমন ও টাইট্রেশন: \(n_aM_aV_a = n_bM_bV_b\)</li>
+          <li>শতকরা (w/v): \(\dfrac{\text{দ্রবের ভর (g)}}{\text{দ্রবণের আয়তন (mL)}} \times 100\); ppm: \(1\ \text{ppm} \approx 1\ \text{mg L}^{-1}\) (পানি)</li>
+          <li>বিয়ার্ট-ল্যাম্বার্ট: \(A = \log_{10}\dfrac{I_0}{I} = \varepsilon l c\); \(T = \dfrac{I}{I_0}\)</li>
+          <li>অ্যাভোগাড্রো সংখ্যা: \(N_{\mathrm{A}} = 6.02214076 \times 10^{23}\ \text{mol}^{-1}\)</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <nav class="lesson-pager wrap" aria-label="এই অধ্যায়ের অংশগুলো">
+    <p class="lp-row"><a class="lp-prev" rel="prev" href="jontro-bhittik-bishleshon">← আগের অংশ: ৩.৫: যন্ত্রভিত্তিক বিশ্লেষণ: AAS, UV-Vis, HPLC ও GC</a><a class="lp-next" rel="next" href="mcq">পরের অংশ: অনুশীলন: বহুনির্বাচনি প্রশ্ন ও সারসংক্ষেপ →</a></p>
+    <p class="lp-label">এই অধ্যায়ের সব অংশ</p>
+    <ol class="lp-list">
+      <li><a href="intro">ভূমিকা</a></li>
+      <li><a href="rasayanik-ganona">৩.১: রাসায়নিক গণনা: মোল, সুষম সমীকরণ ও গ্যাসের আয়তন</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="ghonomatra">৩.২: ঘনমাত্রা: মোলারিটি, শতকরা ও ppm</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="proshomon-o-jaron-bijaron">৩.৩: প্রশমন বিক্রিয়া ও জারণ-বিজারণ</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="nirdeshok-o-titration">৩.৪: নির্দেশক, টাইট্রেশন, আয়োডোমিতি ও বিয়ার্ট-ল্যাম্বার্ট</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="jontro-bhittik-bishleshon">৩.৫: যন্ত্রভিত্তিক বিশ্লেষণ: AAS, UV-Vis, HPLC ও GC</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><span aria-current="page">সৃজনশীল প্রশ্ন ও সূত্রের পাতা</span><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="mcq">অনুশীলন: বহুনির্বাচনি প্রশ্ন ও সারসংক্ষেপ</a></li>
+    </ol>
+  </nav>
+  <p class="credit wrap">তথ্যসূত্র: এইচএসসি রসায়ন দ্বিতীয় পত্র শিক্ষাক্রম (জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড); তথ্য যাচাই: IUPAC Gold Book ও CIAAW পারমাণবিক ভর (২০১৩), NIST CODATA ২০১৮ (\(N_{\mathrm{A}}\)), IUPAC STP সংজ্ঞা, Harris, Quantitative Chemical Analysis (নির্দেশক ও বিশ্লেষণ), OpenStax Chemistry 2e। লেখা ও প্রশ্ন পড়াশোনার নিজস্ব।</p>
+
+  <script type="module" src="../assets/main.js"></script>
+  <script src="/shared/js/search.js" defer></script>
+  <script src="/shared/js/pwa.js" defer></script>
+  <script src="/account/report.js" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"36b93cb9ee4d4722b8a41215466a009f","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

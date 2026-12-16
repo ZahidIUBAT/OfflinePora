@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQNZPCRB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>৩.২: ঘনমাত্রা: মোলারিটি, শতকরা ও ppm — পরিমাণগত রসায়ন — একাদশ-দ্বাদশ শ্রেণি রসায়ন দ্বিতীয় পত্র, অধ্যায় ৩</title>
+  <meta name="description" content="মোলারিটি ও মোলালিটির পার্থক্য, শতকরা (w/v) ও ppm; M₁V₁ = M₂V₂ দিয়ে তনুকরণ, আর খাবার লবণের দ্রবণ বানানোর স্লাইডারসহ হিসাব।">
+  <meta property="og:title" content="৩.২: ঘনমাত্রা: মোলারিটি, শতকরা ও ppm — পরিমাণগত রসায়ন — একাদশ-দ্বাদশ শ্রেণি রসায়ন দ্বিতীয় পত্র, অধ্যায় ৩">
+  <meta property="og:description" content="মোলারিটি ও মোলালিটির পার্থক্য, শতকরা (w/v) ও ppm; M₁V₁ = M₂V₂ দিয়ে তনুকরণ, আর খাবার লবণের দ্রবণ বানানোর স্লাইডারসহ হিসাব।">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="bn_BD">
+  <link rel="canonical" href="https://porashona.bd/book/class-11/chemistry-2/section-3/porimangato-roshayon/lesson/ghonomatra">
+  <meta property="og:site_name" content="পড়াশোনা">
+  <meta property="og:url" content="https://porashona.bd/book/class-11/chemistry-2/section-3/porimangato-roshayon/lesson/ghonomatra">
+  <meta property="og:image" content="https://porashona.bd/shared/og/class-11-chemistry-2-3.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="৩.২: ঘনমাত্রা: মোলারিটি, শতকরা ও ppm — পরিমাণগত রসায়ন — একাদশ-দ্বাদশ শ্রেণি রসায়ন দ্বিতীয় পত্র, অধ্যায় ৩">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#7a4a12">
+  <link rel="prev" href="/book/class-11/chemistry-2/section-3/porimangato-roshayon/lesson/rasayanik-ganona">
+  <link rel="next" href="/book/class-11/chemistry-2/section-3/porimangato-roshayon/lesson/proshomon-o-jaron-bijaron">
+  <link rel="icon" type="image/svg+xml" href="../../../../../../shared/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="../../../../../../shared/css/base.css">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+  <meta name="pb-points" content="conc,dil,lattice">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/shared/icons/pwa/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="পড়াশোনা">
+</head>
+<body data-lesson="ghonomatra">
+  <a class="skip" href="#main">মূল পাঠে যাও</a>
+
+  <header class="topbar">
+    <nav class="crumbs" aria-label="অবস্থান">
+      <a href="../../../../../../#shelf">পড়াশোনা</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-11">শ্রেণি ১১–১২</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-11/chemistry-2">রসায়ন দ্বিতীয় পত্র</a><span aria-hidden="true">›</span>
+      <a href="intro">অধ্যায় ৩</a><span aria-hidden="true">›</span><span aria-current="page">৩.২: ঘনমাত্রা: মোলারিটি, শতকরা ও ppm</span>
+    </nav>
+    <div class="scalebadge" title="প্রতিটি কাজ শেষ করলে দাঁড়িপাল্লার একটি পাল্লায় একটি মোল-প্যাকেট ওঠে">
+      <svg id="sb-svg" viewBox="0 0 150 26" width="150" height="26" aria-hidden="true"></svg>
+      <span class="badges" id="badges">দাঁড়িপাল্লা: ০</span>
+    </div>
+  </header>
+
+  <div class="chapter-strip wrap">
+    <p class="cs-chapter"><a href="intro">একাদশ-দ্বাদশ শ্রেণি · রসায়ন দ্বিতীয় পত্র · তৃতীয় অধ্যায়: পরিমাণগত রসায়ন Quantitative Chemistry</a></p>
+    <p class="cs-count">৮ অংশের ৩ নম্বর</p>
+  </div>
+    <main id="main">
+
+    <section id="s32" class="block wrap" aria-labelledby="s32-title">
+      <h2 id="s32-title" class="sec-title"><span class="part-no">৩.২</span> ঘনমাত্রা: মোলারিটি, শতকরা ও ppm</h2>
+      <div class="card">
+        <p class="def"><b>মোলারিটি</b> <span class="en">(molarity, M)</span> হলো দ্রবণের প্রতি লিটারে দ্রবের মোল সংখ্যা।</p>
+        <div class="formula-card">\[ M = \dfrac{n}{V\ (\text{L})} \]</div>
+        <p><b>মোলালিটি</b> <span class="en">(molality, m)</span> হলো দ্রাবকের প্রতি কিলোগ্রামে দ্রবের মোল সংখ্যা: \(m = \dfrac{n}{W\ (\text{kg})}\), যেখানে \(W\) দ্রাবকের ভর। মোলারিটি দ্রবণের আয়তনের ওপর নির্ভর করে, তাই তাপমাত্রায় আয়তন বদলালে মোলারিটিও বদলায়; মোলালিটি তাপমাত্রার সাথে বদলায় না।</p>
+        <p><b>শতকরা ঘনমাত্রা (w/v)</b> হলো দ্রবের ভর (g) ÷ দ্রবণের আয়তন (mL) × ১০০।</p>
+        <div class="formula-card">\[ \text{w/v}\,\% = \dfrac{m_{\text{দ্রব}}\ (\text{g})}{V\ (\text{mL})} \times 100 \]</div>
+        <p><b>ppm</b> (parts per million) = দশ লক্ষ ভাগের ভাগ; পানির দ্রবণে \(1\ \text{ppm} \approx 1\ \text{mg L}^{-1}\)।</p>
+        <div class="rule-box">
+          <p><b>মনে রাখো:</b> ঘনমাত্রার হিসাবে আয়তন সবসময় লিটারে নাও: \(250\ \text{mL} = 0.250\ \text{L}\)।</p>
+        </div>
+        <p class="why"><b>কেন গুরুত্বপূর্ণ:</b> স্যালাইন, ওষুধের সিরাপ, পানির আর্সেনিক-পরীক্ষা ও শিল্পের রাসায়নিক মিশ্রণ, সবখানে ঘনমাত্রার একক বুঝতে হয়। পরীক্ষায় একক ভুল হলে উত্তর ভুল হয়।</p>
+
+        <h3 class="sub-title">মোলারিটি হিসাব: খাবার লবণ (\(\mathrm{NaCl}\), \(M = 58.44\ \text{g mol}^{-1}\))</h3>
+        <div class="widget" id="conc">
+          <label class="slider-row"><span>লবণের ভর (g)</span><input type="range" id="conc-g" min="1" max="20" step="0.1" value="5.85" aria-label="লবণের ভর গ্রাম"><output id="conc-gv">৫.৮৫</output></label>
+          <label class="slider-row"><span>দ্রবণের আয়তন (mL)</span><input type="range" id="conc-ml" min="100" max="1000" step="10" value="500" aria-label="দ্রবণের আয়তন মিলিলিটার"><output id="conc-mlv">৫০০</output></label>
+          <div class="readout" id="conc-out" aria-live="polite"></div>
+          <p class="look"><b>কী দেখছ:</b> লবণ বাড়লে মোল বাড়ে, আয়তন বাড়লে একই মোল ছড়িয়ে পড়ে ও মোলারিটি কমে। \(5.85\ \text{g}\) আর \(500\ \text{mL}\) হলে \(0.200\ \text{M}\)।</p>
+        </div>
+
+        <h3 class="sub-title">তনুকরণ: \(M_1V_1 = M_2V_2\)</h3>
+        <p>তনুকরণে দ্রবের মোল সংখ্যা বদলায় না; তাই স্টক দ্রবণ থেকে যতটা নেওয়া হলো (\(V_1\)) আর চূড়ান্ত আয়তন (\(V_2\)) থেকে নতুন ঘনমাত্রা বের হয়।</p>
+        <div class="formula-card">\[ M_1 V_1 = M_2 V_2 \qquad M_2 = \dfrac{M_1 V_1}{V_2} \]</div>
+        <div class="widget" id="dil">
+          <label class="slider-row"><span>স্টক দ্রবণ \(M_1\) (\(\text{mol L}^{-1}\))</span><input type="range" id="dil-m1" min="0.5" max="3" step="0.1" value="2" aria-label="স্টক দ্রবণের মোলারিটি"><output id="dil-m1v">২.০</output></label>
+          <label class="slider-row"><span>নেওয়া স্টক \(V_1\) (mL)</span><input type="range" id="dil-v1" min="5" max="100" step="5" value="25" aria-label="স্টক দ্রবণের আয়তন মিলিলিটার"><output id="dil-v1v">২৫</output></label>
+          <label class="slider-row"><span>চূড়ান্ত আয়তন \(V_2\) (mL)</span><input type="range" id="dil-v2" min="100" max="1000" step="50" value="500" aria-label="চূড়ান্ত আয়তন মিলিলিটার"><output id="dil-v2v">৫০০</output></label>
+          <svg id="dil-svg" viewBox="0 0 300 190" role="img" aria-label="বাঁয়ে নেওয়া স্টক দ্রবণ, ডানে মোট আয়তনের দ্রবণ; ডানেরটি ফিকে"></svg>
+          <div class="readout" id="dil-out" aria-live="polite"></div>
+          <p class="look"><b>কী দেখছ:</b> বাঁয়ের ফ্লাস্ক নেওয়া স্টক, ডানেরটি মোট আয়তন। \(V_2\) বাড়লে ডানের রং ফিকে হয়; দ্রবের মোল একই থাকে, তাই \(M_1V_1 = M_2V_2\)।</p>
+        </div>
+
+        <div class="case">
+          <p class="fig-label">ppm ও শতকরা</p>
+          <p>১ L পানিতে \(2\ \text{mg}\) আর্সেনিক থাকলে ঘনমাত্রা \(2\ \text{ppm}\) (\(= 2\ \text{mg L}^{-1}\))। \(5\ \text{g}\) চিনি \(100\ \text{mL}\) দ্রবণে থাকলে ঘনমাত্রা \(5\%\) (w/v)। এই দুটি একক মিলিয়ে দেখো: \(2\ \text{ppm} = 0.0002\%\)।</p>
+        </div>
+
+        <h3 class="sub-title">ত্রিমাত্রিক: লবণ কঠিন থেকে দ্রবণে</h3>
+        <div class="widget scene3d" id="lattice3d" data-alt="সোডিয়াম ক্লোরাইডের ঘনক: নীল সোডিয়াম ও সবুজ ক্লোরাইড আয়ন একান্তর বিন্যাসে সাজানো">
+          <div class="stage3d"><p class="loading3d">ত্রিমাত্রিক ছবি লোড হচ্ছে। না এলে নিচের বর্ণনা পড়ো।</p></div>
+          <p class="fb3d"><b>ছবিতে যা দেখা যায়:</b> নীল গোলক \(\mathrm{Na^+}\) ও সবুজ গোলক \(\mathrm{Cl^-}\) একান্তর বিন্যাসে সাজানো। এটি কঠিন NaCl-এর ভেতরের গঠন। স্লাইডার টানলে আয়নগুলো দূরে সরে যায়, যেমন পানিতে গললে ঘটে। দ্রবণে প্রতিটি আয়ন পানির অণু দিয়ে ঘেরা থাকে।</p>
+          <label class="slider-row"><span>আয়নগুলো কতটা দূরে সরেছে (পানিতে গলা)</span><input type="range" id="lat-sep" min="0" max="1" step="0.05" value="0" aria-label="আয়নের বিচ্ছিন্নতা"></label>
+          <div class="readout" id="lat-out" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="lesson-pager wrap" aria-label="এই অধ্যায়ের অংশগুলো">
+    <p class="lp-row"><a class="lp-prev" rel="prev" href="rasayanik-ganona">← আগের অংশ: ৩.১: রাসায়নিক গণনা: মোল, সুষম সমীকরণ ও গ্যাসের আয়তন</a><a class="lp-next" rel="next" href="proshomon-o-jaron-bijaron">পরের অংশ: ৩.৩: প্রশমন বিক্রিয়া ও জারণ-বিজারণ →</a></p>
+    <p class="lp-label">এই অধ্যায়ের সব অংশ</p>
+    <ol class="lp-list">
+      <li><a href="intro">ভূমিকা</a></li>
+      <li><a href="rasayanik-ganona">৩.১: রাসায়নিক গণনা: মোল, সুষম সমীকরণ ও গ্যাসের আয়তন</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><span aria-current="page">৩.২: ঘনমাত্রা: মোলারিটি, শতকরা ও ppm</span><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="proshomon-o-jaron-bijaron">৩.৩: প্রশমন বিক্রিয়া ও জারণ-বিজারণ</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="nirdeshok-o-titration">৩.৪: নির্দেশক, টাইট্রেশন, আয়োডোমিতি ও বিয়ার্ট-ল্যাম্বার্ট</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="jontro-bhittik-bishleshon">৩.৫: যন্ত্রভিত্তিক বিশ্লেষণ: AAS, UV-Vis, HPLC ও GC</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="srijonshil">সৃজনশীল প্রশ্ন ও সূত্রের পাতা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="mcq">অনুশীলন: বহুনির্বাচনি প্রশ্ন ও সারসংক্ষেপ</a></li>
+    </ol>
+  </nav>
+  <p class="credit wrap">তথ্যসূত্র: এইচএসসি রসায়ন দ্বিতীয় পত্র শিক্ষাক্রম (জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড); তথ্য যাচাই: IUPAC Gold Book ও CIAAW পারমাণবিক ভর (২০১৩), NIST CODATA ২০১৮ (\(N_{\mathrm{A}}\)), IUPAC STP সংজ্ঞা, Harris, Quantitative Chemical Analysis (নির্দেশক ও বিশ্লেষণ), OpenStax Chemistry 2e। লেখা ও প্রশ্ন পড়াশোনার নিজস্ব।</p>
+
+  <script type="module" src="../assets/main.js"></script>
+  <script src="/shared/js/search.js" defer></script>
+  <script src="/shared/js/pwa.js" defer></script>
+  <script src="/account/report.js" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"36b93cb9ee4d4722b8a41215466a009f","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

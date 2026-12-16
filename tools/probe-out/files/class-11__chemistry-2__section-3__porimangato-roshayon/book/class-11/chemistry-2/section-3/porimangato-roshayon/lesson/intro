@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQNZPCRB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>পরিমাণগত রসায়ন — একাদশ-দ্বাদশ শ্রেণি রসায়ন দ্বিতীয় পত্র, অধ্যায় ৩</title>
+  <meta name="description" content="এইচএসসি রসায়ন দ্বিতীয় পত্রের তৃতীয় অধ্যায় পরিমাণগত রসায়ন: অধ্যায়ের লক্ষ্য, মুদির দাঁড়িপাল্লার তুলনা আর স্কুল-ল্যাবে ৫০০ mL লবণ-দ্রবণের মোলারিটি নির্ণয়ের গল্প।">
+  <meta property="og:title" content="পরিমাণগত রসায়ন — একাদশ-দ্বাদশ শ্রেণি রসায়ন দ্বিতীয় পত্র, অধ্যায় ৩">
+  <meta property="og:description" content="এইচএসসি রসায়ন দ্বিতীয় পত্রের তৃতীয় অধ্যায় পরিমাণগত রসায়ন: অধ্যায়ের লক্ষ্য, মুদির দাঁড়িপাল্লার তুলনা আর স্কুল-ল্যাবে ৫০০ mL লবণ-দ্রবণের মোলারিটি নির্ণয়ের গল্প।">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="bn_BD">
+  <link rel="canonical" href="https://porashona.bd/book/class-11/chemistry-2/section-3/porimangato-roshayon/lesson/intro">
+  <meta property="og:site_name" content="পড়াশোনা">
+  <meta property="og:url" content="https://porashona.bd/book/class-11/chemistry-2/section-3/porimangato-roshayon/lesson/intro">
+  <meta property="og:image" content="https://porashona.bd/shared/og/class-11-chemistry-2-3.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="পরিমাণগত রসায়ন — একাদশ-দ্বাদশ শ্রেণি রসায়ন দ্বিতীয় পত্র, অধ্যায় ৩">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#7a4a12">
+  <link rel="next" href="/book/class-11/chemistry-2/section-3/porimangato-roshayon/lesson/rasayanik-ganona">
+  <link rel="icon" type="image/svg+xml" href="../../../../../../shared/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="../../../../../../shared/css/base.css">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+  <meta name="pb-points" content="guess">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/shared/icons/pwa/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="পড়াশোনা">
+</head>
+<body data-lesson="intro">
+  <a class="skip" href="#main">মূল পাঠে যাও</a>
+
+  <header class="topbar">
+    <nav class="crumbs" aria-label="অবস্থান">
+      <a href="../../../../../../#shelf">পড়াশোনা</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-11">শ্রেণি ১১–১২</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-11/chemistry-2">রসায়ন দ্বিতীয় পত্র</a><span aria-hidden="true">›</span>
+      <span aria-current="page">অধ্যায় ৩</span>
+    </nav>
+    <div class="scalebadge" title="প্রতিটি কাজ শেষ করলে দাঁড়িপাল্লার একটি পাল্লায় একটি মোল-প্যাকেট ওঠে">
+      <svg id="sb-svg" viewBox="0 0 150 26" width="150" height="26" aria-hidden="true"></svg>
+      <span class="badges" id="badges">দাঁড়িপাল্লা: ০</span>
+    </div>
+  </header>
+
+    <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <p class="eyebrow">একাদশ-দ্বাদশ শ্রেণি · রসায়ন দ্বিতীয় পত্র · তৃতীয় অধ্যায়</p>
+        <h1 id="hero-title">পরিমাণগত রসায়ন <span class="en">Quantitative Chemistry</span></h1>
+        <p class="lede">মুদির দোকানে চাল মাপতে দাঁড়িপাল্লা লাগে। ল্যাবে বিক্রিয়ার পরিমাণ মাপতেও একটি দাঁড়িপাল্লা লাগে; তার নাম <strong>মোল</strong>। সমীকরণের সহগ বলে দেয় কতটা কী লাগবে, আর ঘনমাত্রা বলে একটি নির্দিষ্ট পাত্রে কতটা দ্রবণ মেশানো আছে।</p>
+        <p class="hint">পাশের ছবিতে দাঁড়িপাল্লার এক পাল্লায় \(\mathrm{H_2}\), অন্য পাল্লায় \(\mathrm{O_2}\) প্যাকেট। সঠিক অনুপাতে মাপলে দুই পাল্লা সমান থাকে; একটি বেশি হলে কাঁটা এক দিকে ঝুঁকে পড়ে।</p>
+      </div>
+      <figure class="hero-fig">
+        <svg id="hero-svg" viewBox="0 0 520 340" role="img" aria-label="একটি দাঁড়িপাল্লা: বাঁ পাল্লায় হাইড্রোজেনের প্যাকেট, ডান পাল্লায় অক্সিজেনের প্যাকেট; দুটি পাল্লা সমান"></svg>
+        <figcaption class="fig-cap">\[ 2\,\mathrm{H_2} + \mathrm{O_2} \longrightarrow 2\,\mathrm{H_2O} \]</figcaption>
+      </figure>
+    </div>
+  </section>
+
+    <main id="main">
+
+    <section id="outcomes" class="block wrap" aria-labelledby="outcomes-title">
+      <h2 id="outcomes-title" class="sec-title">এই অধ্যায়ে আমরা শিখব</h2>
+      <ol class="goals" data-reveal>
+        <li>মোল, মোলার ভর ও অ্যাভোগাড্রো সংখ্যার সম্পর্ক বুঝে সুষম সমীকরণ থেকে ভর, মোল ও আয়তনের হিসাব করতে।</li>
+        <li>সীমাবদ্ধ বিকারক চিহ্নিত করতে এবং গে-লুসাকের আয়তন-সূত্র প্রয়োগ করতে।</li>
+        <li>মোলারিটি, শতকরা ঘনমাত্রা ও ppm হিসাব করতে এবং ঘনমাত্রার দ্রবণ তনুকরণ (dilution) করতে।</li>
+        <li>প্রশমন বিক্রিয়ার আয়তন নির্ণয়, জারণ সংখ্যা ও অর্ধবিক্রিয়া থেকে জারণ-বিজারণ সুষম করতে।</li>
+        <li>নির্দেশক, টাইট্রেশন, আয়োডোমিতি এবং বিয়ার্ট-ল্যাম্বার্ট সূত্রে শোষণ থেকে ঘনমাত্রা নির্ণয় করতে।</li>
+        <li>পারমাণবিক শোষণ (AAS), UV-দৃশ্যমান, HPLC ও GC যন্ত্রের নীতি তুলনা করতে।</li>
+      </ol>
+    </section>
+
+    <section id="story" class="block wrap" aria-labelledby="story-title">
+      <div class="card story" data-reveal>
+        <p class="fig-label">গল্প দিয়ে শুরু</p>
+        <h2 id="story-title" class="sec-title">স্কুল-ল্যাবের লবণের দ্রবণ</h2>
+        <p>রাতুল স্কুলের ল্যাবে একটি কাজ পেয়েছে: ৫০০ mL পানিতে ঠিক কতটা খাবার লবণ (NaCl) মেশালে দ্রবণটি প্রমাণ ঘনমাত্রার হবে। সে ব্যালেন্সে ৫.৮৫ g লবণ মাপল, বিকারে পানিতে গুলে ৫০০ mL-এর চিহ্নে এনে নাড়ল। স্যার বললেন, এখন মোলারিটি বলো। রাতুল ভাবল, ভর তো আছে, কিন্তু "মোল" কোথা থেকে আসবে?</p>
+        <p>উত্তরটি একটি সংখ্যা: \(\mathrm{NaCl}\)-এর মোলার ভর \(58.44\ \text{g mol}^{-1}\)। \(5.85\ \text{g}\) মানে \(0.100\ \text{mol}\), আর তা \(0.500\ \text{L}\) দ্রবণে থাকলে মোলারিটি \(0.200\ \text{M}\)। এই অধ্যায়ে এই পথটাই শিখব: ভর → মোল → ঘনমাত্রা।</p>
+        <div class="formula-card">\[ n = \dfrac{m}{M} \qquad\qquad M = \dfrac{n}{V\ (\text{L})} \]</div>
+        <p class="why"><b>কেন গুরুত্বপূর্ণ:</b> স্যালাইন, ওষুধ, পানির দূষণ-পরীক্ষা ও শিল্পকারখানা, সবখানে ঘনমাত্রা সঠিক হওয়া দরকার। ভুল ঘনমাত্রায় ওষুধ বা রাসায়নিক মিশলে ফল উল্টে যায়।</p>
+        <div class="guess" id="guess">
+          <p class="q"><b>আগে অনুমান করো:</b> \(1\ \text{mol}\) অক্সিজেন গ্যাস (\(\mathrm{O_2}\))-এর ভর কত গ্রাম?</p>
+          <div class="opts" id="guess-opts">
+            <button type="button" data-a="0">প্রায় \(16\ \text{g}\)</button>
+            <button type="button" data-a="1">প্রায় \(32\ \text{g}\)</button>
+            <button type="button" data-a="0">প্রায় \(8\ \text{g}\)</button>
+            <button type="button" data-a="0">প্রায় \(64\ \text{g}\)</button>
+          </div>
+          <p class="out" id="guess-out" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="lesson-pager wrap" aria-label="এই অধ্যায়ের অংশগুলো">
+    <p class="lp-row"><a class="lp-prev" href="../../../../../../book/class-11/chemistry-2/section-2/jaiba-roshayon/lesson/intro">← আগের অধ্যায়: জৈব রসায়ন</a><a class="lp-next" rel="next" href="rasayanik-ganona">পরের অংশ: ৩.১: রাসায়নিক গণনা: মোল, সুষম সমীকরণ ও গ্যাসের আয়তন →</a></p>
+    <p class="lp-label">এই অধ্যায়ের সব অংশ</p>
+    <ol class="lp-list">
+      <li><span aria-current="page">ভূমিকা</span></li>
+      <li><a href="rasayanik-ganona">৩.১: রাসায়নিক গণনা: মোল, সুষম সমীকরণ ও গ্যাসের আয়তন</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="ghonomatra">৩.২: ঘনমাত্রা: মোলারিটি, শতকরা ও ppm</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="proshomon-o-jaron-bijaron">৩.৩: প্রশমন বিক্রিয়া ও জারণ-বিজারণ</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="nirdeshok-o-titration">৩.৪: নির্দেশক, টাইট্রেশন, আয়োডোমিতি ও বিয়ার্ট-ল্যাম্বার্ট</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="jontro-bhittik-bishleshon">৩.৫: যন্ত্রভিত্তিক বিশ্লেষণ: AAS, UV-Vis, HPLC ও GC</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="srijonshil">সৃজনশীল প্রশ্ন ও সূত্রের পাতা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="mcq">অনুশীলন: বহুনির্বাচনি প্রশ্ন ও সারসংক্ষেপ</a></li>
+    </ol>
+  </nav>
+  <p class="credit wrap">তথ্যসূত্র: এইচএসসি রসায়ন দ্বিতীয় পত্র শিক্ষাক্রম (জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড); তথ্য যাচাই: IUPAC Gold Book ও CIAAW পারমাণবিক ভর (২০১৩), NIST CODATA ২০১৮ (\(N_{\mathrm{A}}\)), IUPAC STP সংজ্ঞা, Harris, Quantitative Chemical Analysis (নির্দেশক ও বিশ্লেষণ), OpenStax Chemistry 2e। লেখা ও প্রশ্ন পড়াশোনার নিজস্ব।</p>
+
+  <script type="module" src="../assets/main.js"></script>
+  <script src="/shared/js/search.js" defer></script>
+  <script src="/shared/js/pwa.js" defer></script>
+  <script src="/account/report.js" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"36b93cb9ee4d4722b8a41215466a009f","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

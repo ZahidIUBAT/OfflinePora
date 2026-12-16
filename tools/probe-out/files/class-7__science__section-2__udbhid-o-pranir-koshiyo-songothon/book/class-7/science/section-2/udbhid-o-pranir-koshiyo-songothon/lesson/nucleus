@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQNZPCRB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>পাঠ ৩–৫ (নিউক্লিয়াস): নিউক্লিয়াস — উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন — সপ্তম শ্রেণি বিজ্ঞান, অধ্যায় ২</title>
+  <meta name="description" content="নিউক্লিয়াস: কোষ নগরীর নিয়ন্ত্রণ কেন্দ্রের চার অংশ — নিউক্লিয়ার পর্দা, নিউক্লিওপ্লাজম, নিউক্লিওলাস ও ক্রোমাটিন, সঙ্গে কার বৈশিষ্ট্য খেলা।">
+  <meta property="og:title" content="পাঠ ৩–৫ (নিউক্লিয়াস): নিউক্লিয়াস — উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন — সপ্তম শ্রেণি বিজ্ঞান, অধ্যায় ২">
+  <meta property="og:description" content="নিউক্লিয়াস: কোষ নগরীর নিয়ন্ত্রণ কেন্দ্রের চার অংশ — নিউক্লিয়ার পর্দা, নিউক্লিওপ্লাজম, নিউক্লিওলাস ও ক্রোমাটিন, সঙ্গে কার বৈশিষ্ট্য খেলা।">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="bn_BD">
+  <link rel="canonical" href="https://porashona.bd/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/lesson/nucleus">
+  <meta property="og:site_name" content="পড়াশোনা">
+  <meta property="og:url" content="https://porashona.bd/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/lesson/nucleus">
+  <meta property="og:image" content="https://porashona.bd/shared/og/class-7-science-2.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="পাঠ ৩–৫ (নিউক্লিয়াস): নিউক্লিয়াস — উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন — সপ্তম শ্রেণি বিজ্ঞান, অধ্যায় ২">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#fffaf0">
+  <link rel="prev" href="/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/lesson/saitoplazmiyo-ongganu">
+  <link rel="next" href="/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/lesson/udbhid-tissue">
+  <link rel="icon" type="image/svg+xml" href="../../../../../../shared/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="../../../../../../shared/css/base.css">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+  <meta name="pb-points" content="">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/shared/icons/pwa/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="পড়াশোনা">
+</head>
+<body data-lesson="nucleus">
+  <a class="skip" href="#main">মূল পাঠে যাও</a>
+  <!-- ===== Top bar: city-tour passport ===== -->
+
+  <header class="topbar">
+    <nav class="crumbs" aria-label="অবস্থান">
+      <a href="../../../../../../#shelf">পড়াশোনা</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-7">শ্রেণি ৭</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-7/science">বিজ্ঞান</a><span aria-hidden="true">›</span>
+      <a href="intro">অধ্যায় ২</a><span aria-hidden="true">›</span><span aria-current="page">পাঠ ৩–৫ (নিউক্লিয়াস): নিউক্লিয়াস</span>
+    </nav>
+    <div class="passport" aria-label="নগর ভ্রমণ পাসপোর্ট — সংগ্রহ করা সিল">
+      <span class="passport-label">ভ্রমণ পাসপোর্ট</span>
+      <ol id="stamp-list">
+        <li data-stamp="cell" title="কোষের গঠন"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-cell-plant"/></svg></li>
+        <li data-stamp="organelle" title="অঙ্গাণু"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-bolt"/></svg></li>
+        <li data-stamp="nucleus" title="নিউক্লিয়াস"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-city-hall"/></svg></li>
+        <li data-stamp="plant" title="উদ্ভিদ টিস্যু"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-leaf"/></svg></li>
+        <li data-stamp="animal" title="প্রাণী টিস্যু"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-arm"/></svg></li>
+        <li data-stamp="nerve" title="স্নায়ু টিস্যু"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-brain"/></svg></li>
+      </ol>
+    </div>
+  </header>
+
+  <div class="chapter-strip wrap">
+    <p class="cs-chapter"><a href="intro">সপ্তম শ্রেণি · বিজ্ঞান · দ্বিতীয় অধ্যায়: উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন</a></p>
+    <p class="cs-count">৯ অংশের ৪ নম্বর</p>
+  </div>
+  <main id="main">
+
+    <section id="nucleus" class="block lesson-part" data-stamp-trigger="nucleus" aria-labelledby="nucleus-title">
+      <div class="wrap">
+        <p class="part-tag">পাঠ ৩–৫ (নিউক্লিয়াস)</p>
+        <h2 id="nucleus-title">গ) নিউক্লিয়াস: নগরীর নিয়ন্ত্রণ কেন্দ্র</h2>
+        <div class="grid-2">
+          <div data-reveal>
+            <p>প্রোটোপ্লাজমে পর্দা দিয়ে ঘেরা <strong>সবচেয়ে ঘন বস্তুকে</strong> নিউক্লিয়াস বলে। কোষ বিভাজনের ঠিক আগে <b>ইন্টারফেজ</b> দশায় নিউক্লিয়াসের চারটি অংশ দেখা যায়। নিচের নামগুলোতে চাপ দিয়ে দেখো:</p>
+            <div class="n-parts" id="n-parts" role="tablist" aria-label="নিউক্লিয়াসের চার অংশ">
+              <button role="tab" data-n="membrane" aria-selected="false"><span>i</span> নিউক্লিয়ার পর্দা</button>
+              <button role="tab" data-n="plasm" aria-selected="false"><span>ii</span> নিউক্লিওপ্লাজম</button>
+              <button role="tab" data-n="nucleolus" aria-selected="false"><span>iii</span> নিউক্লিওলাস</button>
+              <button role="tab" data-n="chromatin" aria-selected="false"><span>iv</span> ক্রোমাটিন তন্তু</button>
+            </div>
+            <div class="n-info" id="n-info" aria-live="polite">একটি অংশ বেছে নাও।</div>
+          </div>
+          <figure class="nucleus-fig" data-reveal>
+            <svg id="nucleus-svg" viewBox="0 0 320 320" role="img" aria-label="নিউক্লিয়াসের বিভিন্ন অংশ (চিত্র ২.৫ অবলম্বনে)">
+              <circle class="np np-plasm" data-n="plasm" cx="160" cy="160" r="128" fill="#efe8ff"/>
+              <g class="np np-chromatin" data-n="chromatin" fill="none" stroke="#7b5cff" stroke-width="2.5" stroke-linecap="round">
+                <path d="M70 120 C100 80 140 140 170 100 S230 90 240 140"/>
+                <path d="M80 200 C110 170 120 230 160 210 S220 240 250 190"/>
+                <path d="M100 250 C130 230 170 270 200 240"/>
+                <path d="M90 160 C120 140 110 190 140 180"/>
+                <path d="M200 120 C230 150 190 170 230 180"/>
+              </g>
+              <circle class="np np-nucleolus" data-n="nucleolus" cx="175" cy="155" r="26" fill="#5a3fbf" stroke="#1d2433" stroke-width="3"/>
+              <circle class="np np-membrane" data-n="membrane" cx="160" cy="160" r="132" fill="none" stroke="#1d2433" stroke-width="9" stroke-dasharray="40 9"/>
+              <circle cx="160" cy="160" r="132" fill="none" stroke="#a98bea" stroke-width="4" stroke-dasharray="40 9" pointer-events="none"/>
+            </svg>
+            <figcaption>নিউক্লিয়ার পর্দার ফাঁকগুলো = <b>নিউক্লিয়ার রন্ধ্র</b></figcaption>
+          </figure>
+        </div>
+        <div class="remember" data-reveal><b>মনে রাখো</b> কোষ বিভাজনের সময় ক্রোমাটিন তন্তু খাটো ও মোটা হয়ে <strong>ক্রোমোজোম</strong> হিসেবে দেখা যায়। প্রতি নিউক্লিয়াসে সাধারণত একটি নিউক্লিওলাস থাকে।</div>
+        <p class="new-words" data-reveal><b>নতুন শব্দ:</b> কোষপর্দা, প্রোটোপ্লাজম, সাইটোপ্লাজম, প্লাস্টিড, মাইটোকন্ড্রিয়া, এন্ডোপ্লাজমিক রেটিকুলাম, লাইসোজোম, নিউক্লিক অ্যাসিড ও ক্রোমোজোম</p>
+
+        <!-- plant vs animal sorter -->
+        <div class="sorter" data-reveal>
+          <h3><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-game"/></svg> খেলা: কার বৈশিষ্ট্য?</h3>
+          <p>বইয়ের কাজ: “প্রাণী ও উদ্ভিদকোষের পার্থক্য পোস্টারে লেখো।” প্রতিটি কার্ড পড়ে ঠিক জায়গায় পাঠাও — শেষে তোমার পোস্টার তৈরি হয়ে যাবে!</p>
+          <div class="sort-card" id="sort-card" aria-live="polite"></div>
+          <div class="sort-btns">
+            <button class="btn b-plant" data-ans="plant"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-cell-plant"/></svg> উদ্ভিদকোষ</button>
+            <button class="btn b-both" data-ans="both">দুটোতেই</button>
+            <button class="btn b-animal" data-ans="animal"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-cell-animal"/></svg> প্রাণিকোষ</button>
+          </div>
+          <p class="sort-fb" id="sort-fb" aria-live="polite"></p>
+          <div class="poster" id="poster" hidden>
+            <h4><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-poster"/></svg> আমার পোস্টার: উদ্ভিদকোষ বনাম প্রাণিকোষ</h4>
+            <div class="poster-cols">
+              <div><h5>উদ্ভিদকোষ</h5><ul id="pl-plant"></ul></div>
+              <div><h5>দুটোতেই</h5><ul id="pl-both"></ul></div>
+              <div><h5>প্রাণিকোষ</h5><ul id="pl-animal"></ul></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="table-scroll" data-reveal tabindex="0" aria-label="উদ্ভিদকোষ ও প্রাণিকোষের তুলনা — পাশে সরিয়ে দেখো">
+          <table class="cmp">
+            <caption>উদ্ভিদকোষ ও প্রাণিকোষের তুলনা</caption>
+            <thead><tr><th scope="col">বৈশিষ্ট্য</th><th scope="col">উদ্ভিদকোষ</th><th scope="col">প্রাণিকোষ</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">কোষপ্রাচীর</th><td>আছে (সেলুলোজের তৈরি)</td><td>নেই — আবরণ প্লাজমা পর্দা</td></tr>
+              <tr><th scope="row">প্লাস্টিড</th><td>আছে</td><td>সাধারণত নেই</td></tr>
+              <tr><th scope="row">সেন্ট্রিওল</th><td>সাধারণত নেই (ছত্রাকে আছে)</td><td>আছে</td></tr>
+              <tr><th scope="row">কোষগহ্বর</th><td>বেশি ও বড়</td><td>সাধারণত নেই, থাকলেও খুব ছোট</td></tr>
+              <tr><th scope="row">নিউক্লিয়াসের অবস্থান</th><td>একপাশে</td><td>মাঝে</td></tr>
+              <tr><th scope="row">মাইটোকন্ড্রিয়া, রাইবোজোম, গলজি বডি</th><td>আছে</td><td>আছে</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="lesson-pager wrap" aria-label="এই অধ্যায়ের অংশগুলো">
+    <p class="lp-row"><a class="lp-prev" rel="prev" href="saitoplazmiyo-ongganu">← আগের অংশ: পাঠ ৩–৫: সাইটোপ্লাজমীয় অঙ্গাণু</a><a class="lp-next" rel="next" href="udbhid-tissue">পরের অংশ: পাঠ ৬–৭: উদ্ভিদটিস্যু →</a></p>
+    <p class="lp-label">এই অধ্যায়ের সব অংশ</p>
+    <ol class="lp-list">
+      <li><a href="intro">ভূমিকা</a></li>
+      <li><a href="koser-shadharon-gothon">পাঠ ১–২: কোষের সাধারণ গঠন</a></li>
+      <li><a href="saitoplazmiyo-ongganu">পাঠ ৩–৫: সাইটোপ্লাজমীয় অঙ্গাণু</a></li>
+      <li><span aria-current="page">পাঠ ৩–৫ (নিউক্লিয়াস): নিউক্লিয়াস</span></li>
+      <li><a href="udbhid-tissue">পাঠ ৬–৭: উদ্ভিদটিস্যু</a></li>
+      <li><a href="prani-tissue">পাঠ ৮–১১: প্রাণিটিস্যু</a></li>
+      <li><a href="masha-kamrale-dehe-ki-ghote">ভিডিও-দৃশ্য: মশা কামড়ালে দেহে কী ঘটে</a></li>
+      <li><a href="nije-kore-dekho">নিজে করে দেখো</a></li>
+      <li><a href="mcq">অনুশীলন: যাচাই ও সারসংক্ষেপ</a></li>
+    </ol>
+  </nav>
+  <p class="credit wrap">তথ্যসূত্র: জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB), সপ্তম শ্রেণি বিজ্ঞান, দ্বিতীয় অধ্যায়।</p>
+
+  <script type="module" src="../assets/main.js"></script>
+  <script src="/shared/js/search.js" defer></script>
+  <script src="/shared/js/pwa.js" defer></script>
+  <script src="/account/report.js" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"36b93cb9ee4d4722b8a41215466a009f","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

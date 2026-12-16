@@ -1,32 +1,33 @@
 [
  {
-  "chapter": "class-1/math/section-1/tulona-kori",
+  "chapter": "class-11/chemistry-2/section-3/porimangato-roshayon",
   "vocational": false,
   "parts": [
    "intro",
-   "kom-beshi",
-   "choto-boro-khato-lomba",
-   "kache-dure",
-   "halka-bhari",
-   "kheli",
+   "rasayanik-ganona",
+   "ghonomatra",
+   "proshomon-o-jaron-bijaron",
+   "nirdeshok-o-titration",
+   "jontro-bhittik-bishleshon",
+   "srijonshil",
    "mcq"
   ],
   "fetched": 28,
   "remaining_queue": 0,
-  "elapsed": 2.3,
-  "total_bytes": 6640011,
+  "elapsed": 2.2,
+  "total_bytes": 6672132,
   "bytes_by_ext": {
    ".json": 6285920,
-   ".js": 139922,
-   "text/html": 89175,
+   ".js": 137053,
+   "text/html": 133051,
    ".svg": 67232,
-   ".css": 51639,
+   ".css": 42753,
    ".png": 4039,
    ".webmanifest": 2084
   },
   "exts": {
-   ".js": 8,
-   "text/html": 7,
+   "text/html": 8,
+   ".js": 7,
    ".css": 3,
    ".svg": 2,
    ".png": 2,
@@ -34,35 +35,19 @@
    ".webmanifest": 1
   },
   "missing": {
-   "/book/class-1/math/section-1/tulona-kori/assets/scene.js": 1,
-   "/shared/js/${videoStoreBase()}index.json": 1,
-   "/shared/js/${url}5e.json": 1
+   "/book/class-11/chemistry-2/section-3/porimangato-roshayon/assets/${CDN.three}": 1,
+   "/shared/js/${url}5e.json": 1,
+   "/shared/js/${videoStoreBase()}index.json": 1
   },
   "external": {
-   "cdn.jsdelivr.net": 9,
-   "fonts.googleapis.com": 9,
-   "www.googletagmanager.com": 7,
-   "fonts.gstatic.com": 7,
-   "static.cloudflareinsights.com": 7
+   "cdn.jsdelivr.net": 12,
+   "fonts.googleapis.com": 10,
+   "fonts.gstatic.com": 8,
+   "static.cloudflareinsights.com": 8,
+   "www.googletagmanager.com": 8
   },
   "files": {
-   "/book/class-1/math/section-1/tulona-kori/assets/main.js": {
-    "status": 200,
-    "size": 35063,
-    "ctype": "text/javascript",
-    "host": "https://porashona.bd",
-    "etag": "\"70d8dbb57b8a0510625b1875cedbdd10\"",
-    "lm": ""
-   },
-   "/book/class-1/math/section-1/tulona-kori/assets/pics.js": {
-    "status": 200,
-    "size": 16899,
-    "ctype": "text/javascript",
-    "host": "https://porashona.bd",
-    "etag": "\"7a724e2d824dbcb41b46e5c5f114d1e8\"",
-    "lm": ""
-   },
-   "/book/class-1/math/section-1/tulona-kori/assets/scene.js": {
+   "/book/class-11/chemistry-2/section-3/porimangato-roshayon/assets/${CDN.three}": {
     "status": 403,
     "size": 0,
     "ctype": "application/xml",
@@ -70,65 +55,81 @@
     "etag": "",
     "lm": ""
    },
-   "/book/class-1/math/section-1/tulona-kori/assets/style.css": {
+   "/book/class-11/chemistry-2/section-3/porimangato-roshayon/assets/main.js": {
     "status": 200,
-    "size": 25396,
+    "size": 49093,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"847bef8d96788ff10bd1fcfe0d05ab26\"",
+    "lm": ""
+   },
+   "/book/class-11/chemistry-2/section-3/porimangato-roshayon/assets/style.css": {
+    "status": 200,
+    "size": 16510,
     "ctype": "text/css",
     "host": "https://porashona.bd",
-    "etag": "\"c41804bfa01946facd8c5782db32a4b6\"",
+    "etag": "\"2c8de389affb272990aa6f68f4c7acec\"",
     "lm": ""
    },
-   "/book/class-1/math/section-1/tulona-kori/lesson/choto-boro-khato-lomba": {
+   "/book/class-11/chemistry-2/section-3/porimangato-roshayon/lesson/ghonomatra": {
     "status": 200,
-    "size": 15904,
+    "size": 17428,
     "ctype": "text/html",
     "host": "https://porashona.bd",
     "etag": "",
     "lm": ""
    },
-   "/book/class-1/math/section-1/tulona-kori/lesson/halka-bhari": {
+   "/book/class-11/chemistry-2/section-3/porimangato-roshayon/lesson/intro": {
     "status": 200,
-    "size": 12128,
+    "size": 15476,
     "ctype": "text/html",
     "host": "https://porashona.bd",
     "etag": "",
     "lm": ""
    },
-   "/book/class-1/math/section-1/tulona-kori/lesson/intro": {
+   "/book/class-11/chemistry-2/section-3/porimangato-roshayon/lesson/jontro-bhittik-bishleshon": {
     "status": 200,
-    "size": 11543,
+    "size": 15384,
     "ctype": "text/html",
     "host": "https://porashona.bd",
     "etag": "",
     "lm": ""
    },
-   "/book/class-1/math/section-1/tulona-kori/lesson/kache-dure": {
+   "/book/class-11/chemistry-2/section-3/porimangato-roshayon/lesson/mcq": {
     "status": 200,
-    "size": 12269,
+    "size": 12912,
     "ctype": "text/html",
     "host": "https://porashona.bd",
     "etag": "",
     "lm": ""
    },
-   "/book/class-1/math/section-1/tulona-kori/lesson/kheli": {
+   "/book/class-11/chemistry-2/section-3/porimangato-roshayon/lesson/nirdeshok-o-titration": {
     "status": 200,
-    "size": 13152,
+    "size": 18319,
     "ctype": "text/html",
     "host": "https://porashona.bd",
     "etag": "",
     "lm": ""
    },
-   "/book/class-1/math/section-1/tulona-kori/lesson/kom-beshi": {
+   "/book/class-11/chemistry-2/section-3/porimangato-roshayon/lesson/proshomon-o-jaron-bijaron": {
     "status": 200,
-    "size": 13647,
+    "size": 17352,
     "ctype": "text/html",
     "host": "https://porashona.bd",
     "etag": "",
     "lm": ""
    },
-   "/book/class-1/math/section-1/tulona-kori/lesson/mcq": {
+   "/book/class-11/chemistry-2/section-3/porimangato-roshayon/lesson/rasayanik-ganona": {
     "status": 200,
-    "size": 10532,
+    "size": 19116,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-11/chemistry-2/section-3/porimangato-roshayon/lesson/srijonshil": {
+    "status": 200,
+    "size": 17064,
     "ctype": "text/html",
     "host": "https://porashona.bd",
     "etag": "",
@@ -236,6 +237,1196 @@
     "ctype": "text/javascript",
     "host": "https://porashona.bd",
     "etag": "\"b418c9d7f46b039975fd349be03dfdb9\"",
+    "lm": ""
+   },
+   "/shared/js/pwa.js": {
+    "status": 200,
+    "size": 4686,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"d38e1c92b1d9a6da921bbb76a6a85806\"",
+    "lm": ""
+   },
+   "/shared/js/search.js": {
+    "status": 200,
+    "size": 28333,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"a45eb14aee23ba1aee48f39e35644176\"",
+    "lm": ""
+   },
+   "/shared/js/site-header.js": {
+    "status": 200,
+    "size": 13206,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"d5c3c141ae25a22eb213a0226305eb21\"",
+    "lm": ""
+   },
+   "/sw.js": {
+    "status": 200,
+    "size": 3369,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"1720703507cde867dc190aa01348fba1\"",
+    "lm": ""
+   }
+  },
+  "queue_sample": []
+ },
+ {
+  "chapter": "class-11/physics-2/section-4/choumbok-kriya",
+  "vocational": false,
+  "parts": [
+   "intro",
+   "tarit-choumbok-khetra",
+   "bol-o-hol-prabhab",
+   "kokkhopothe-electron",
+   "choumbok-padartha",
+   "tarit-choumbok",
+   "chart",
+   "srijonshil",
+   "mcq"
+  ],
+  "fetched": 29,
+  "remaining_queue": 0,
+  "elapsed": 1.7,
+  "total_bytes": 6712928,
+  "bytes_by_ext": {
+   ".json": 6285920,
+   "text/html": 166878,
+   ".js": 141803,
+   ".svg": 67232,
+   ".css": 44972,
+   ".png": 4039,
+   ".webmanifest": 2084
+  },
+  "exts": {
+   "text/html": 9,
+   ".js": 8,
+   ".css": 3,
+   ".svg": 2,
+   ".png": 2,
+   ".json": 2,
+   ".webmanifest": 1
+  },
+  "missing": {
+   "/shared/js/${url}5e.json": 1,
+   "/shared/js/${videoStoreBase()}index.json": 1
+  },
+  "external": {
+   "cdn.jsdelivr.net": 12,
+   "fonts.googleapis.com": 11,
+   "fonts.gstatic.com": 9,
+   "static.cloudflareinsights.com": 9,
+   "www.googletagmanager.com": 9
+  },
+  "files": {
+   "/book/class-11/physics-2/section-4/choumbok-kriya/assets/main.js": {
+    "status": 200,
+    "size": 38176,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"9d3acc333d815b790ecde22169bc0d8c\"",
+    "lm": ""
+   },
+   "/book/class-11/physics-2/section-4/choumbok-kriya/assets/scene3d.js": {
+    "status": 200,
+    "size": 15667,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"cfab8f48ed38d1e58609efe989b82775\"",
+    "lm": ""
+   },
+   "/book/class-11/physics-2/section-4/choumbok-kriya/assets/style.css": {
+    "status": 200,
+    "size": 18729,
+    "ctype": "text/css",
+    "host": "https://porashona.bd",
+    "etag": "\"a39696bc6c8c16461ad2b2b53641c8b8\"",
+    "lm": ""
+   },
+   "/book/class-11/physics-2/section-4/choumbok-kriya/lesson/bol-o-hol-prabhab": {
+    "status": 200,
+    "size": 26633,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-11/physics-2/section-4/choumbok-kriya/lesson/chart": {
+    "status": 200,
+    "size": 10744,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-11/physics-2/section-4/choumbok-kriya/lesson/choumbok-padartha": {
+    "status": 200,
+    "size": 19635,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-11/physics-2/section-4/choumbok-kriya/lesson/intro": {
+    "status": 200,
+    "size": 15267,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-11/physics-2/section-4/choumbok-kriya/lesson/kokkhopothe-electron": {
+    "status": 200,
+    "size": 20011,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-11/physics-2/section-4/choumbok-kriya/lesson/mcq": {
+    "status": 200,
+    "size": 14053,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-11/physics-2/section-4/choumbok-kriya/lesson/srijonshil": {
+    "status": 200,
+    "size": 22455,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-11/physics-2/section-4/choumbok-kriya/lesson/tarit-choumbok": {
+    "status": 200,
+    "size": 16532,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-11/physics-2/section-4/choumbok-kriya/lesson/tarit-choumbok-khetra": {
+    "status": 200,
+    "size": 21548,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/manifest.webmanifest": {
+    "status": 200,
+    "size": 2084,
+    "ctype": "application/manifest+json",
+    "host": "https://porashona.bd",
+    "etag": "\"f14069fde2390de725749e6db8a573de\"",
+    "lm": ""
+   },
+   "/shared/css/base.css": {
+    "status": 200,
+    "size": 7439,
+    "ctype": "text/css",
+    "host": "https://porashona.bd",
+    "etag": "\"07c4c974d042e4f28116c77c23f01d1f\"",
+    "lm": ""
+   },
+   "/shared/css/site-header.css": {
+    "status": 200,
+    "size": 18804,
+    "ctype": "text/css",
+    "host": "https://porashona.bd",
+    "etag": "\"6cc15dd3fe9f60600cc3725578c2c1a1\"",
+    "lm": ""
+   },
+   "/shared/data/search.json": {
+    "status": 200,
+    "size": 6054331,
+    "ctype": "application/json",
+    "host": "https://porashona.bd",
+    "etag": "\"c099c30e39ba7e96f5a5259e0c2bcf62\"",
+    "lm": ""
+   },
+   "/shared/i18n/en.json": {
+    "status": 200,
+    "size": 231589,
+    "ctype": "application/json",
+    "host": "https://porashona.bd",
+    "etag": "\"2c9413b8a74b44d000fc3bc1d605519f\"",
+    "lm": ""
+   },
+   "/shared/icons/favicon.svg": {
+    "status": 200,
+    "size": 658,
+    "ctype": "image/svg+xml",
+    "host": "https://porashona.bd",
+    "etag": "\"16ff497bd3e53703d595e64d594778e3\"",
+    "lm": ""
+   },
+   "/shared/icons/icons.svg": {
+    "status": 200,
+    "size": 66574,
+    "ctype": "image/svg+xml",
+    "host": "https://porashona.bd",
+    "etag": "\"04b891e78cc62c8284c1c1871a76a793\"",
+    "lm": ""
+   },
+   "/shared/icons/pwa/apple-touch-icon.png": {
+    "status": 200,
+    "size": 1270,
+    "ctype": "image/png",
+    "host": "https://porashona.bd",
+    "etag": "\"012e3015f00f16cb95ee7ecef0fe50eb\"",
+    "lm": ""
+   },
+   "/shared/icons/pwa/icon-192.png": {
+    "status": 200,
+    "size": 2769,
+    "ctype": "image/png",
+    "host": "https://porashona.bd",
+    "etag": "\"de8b4c38e65deeb2bf8e62026d386b2f\"",
+    "lm": ""
+   },
+   "/shared/js/${url}5e.json": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/shared/js/${videoStoreBase()}index.json": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/shared/js/lesson-kit.js": {
+    "status": 200,
+    "size": 36738,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"71277fb30f3446462c83776cfddcba64\"",
+    "lm": ""
+   },
+   "/shared/js/math.js": {
+    "status": 200,
+    "size": 1628,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"b418c9d7f46b039975fd349be03dfdb9\"",
+    "lm": ""
+   },
+   "/shared/js/pwa.js": {
+    "status": 200,
+    "size": 4686,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"d38e1c92b1d9a6da921bbb76a6a85806\"",
+    "lm": ""
+   },
+   "/shared/js/search.js": {
+    "status": 200,
+    "size": 28333,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"a45eb14aee23ba1aee48f39e35644176\"",
+    "lm": ""
+   },
+   "/shared/js/site-header.js": {
+    "status": 200,
+    "size": 13206,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"d5c3c141ae25a22eb213a0226305eb21\"",
+    "lm": ""
+   },
+   "/sw.js": {
+    "status": 200,
+    "size": 3369,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"1720703507cde867dc190aa01348fba1\"",
+    "lm": ""
+   }
+  },
+  "queue_sample": []
+ },
+ {
+  "chapter": "class-3/bgs/section-5/mohadesh-o-mohashagor",
+  "vocational": false,
+  "parts": [
+   "intro",
+   "mohadesh",
+   "mohadesher-naam-o-rong",
+   "mohasagor",
+   "mohasagorer-chok",
+   "bhougolik-boichitro",
+   "ayotoner-shiri",
+   "eshiay-bangladesh",
+   "chart",
+   "onushiloni",
+   "mcq"
+  ],
+  "fetched": 32,
+  "remaining_queue": 0,
+  "elapsed": 2.0,
+  "total_bytes": 6912274,
+  "bytes_by_ext": {
+   ".json": 6285920,
+   ".js": 317611,
+   "text/html": 182552,
+   ".svg": 67232,
+   ".css": 52836,
+   ".png": 4039,
+   ".webmanifest": 2084
+  },
+  "exts": {
+   "text/html": 11,
+   ".js": 9,
+   ".css": 3,
+   ".svg": 2,
+   ".png": 2,
+   ".json": 2,
+   ".webmanifest": 1
+  },
+  "missing": {
+   "/shared/js/${url}5e.json": 1,
+   "/shared/js/${videoStoreBase()}index.json": 1
+  },
+  "external": {
+   "cdn.jsdelivr.net": 13,
+   "fonts.googleapis.com": 13,
+   "fonts.gstatic.com": 11,
+   "static.cloudflareinsights.com": 11,
+   "www.googletagmanager.com": 11
+  },
+  "files": {
+   "/book/class-3/bgs/section-5/mohadesh-o-mohashagor/assets/geo.js": {
+    "status": 200,
+    "size": 158556,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"934b98646962abd7c1538788ff5f6e97\"",
+    "lm": ""
+   },
+   "/book/class-3/bgs/section-5/mohadesh-o-mohashagor/assets/main.js": {
+    "status": 200,
+    "size": 62307,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"59a5e560e78c81c102deef3cd224f5c8\"",
+    "lm": ""
+   },
+   "/book/class-3/bgs/section-5/mohadesh-o-mohashagor/assets/pics.js": {
+    "status": 200,
+    "size": 8788,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"a454f4e84d84b6b9fbfb9aae9e2d76fe\"",
+    "lm": ""
+   },
+   "/book/class-3/bgs/section-5/mohadesh-o-mohashagor/assets/style.css": {
+    "status": 200,
+    "size": 26593,
+    "ctype": "text/css",
+    "host": "https://porashona.bd",
+    "etag": "\"6b108e224ed3939434e96bd488282c50\"",
+    "lm": ""
+   },
+   "/book/class-3/bgs/section-5/mohadesh-o-mohashagor/lesson/ayotoner-shiri": {
+    "status": 200,
+    "size": 16016,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-3/bgs/section-5/mohadesh-o-mohashagor/lesson/bhougolik-boichitro": {
+    "status": 200,
+    "size": 14132,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-3/bgs/section-5/mohadesh-o-mohashagor/lesson/chart": {
+    "status": 200,
+    "size": 16325,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-3/bgs/section-5/mohadesh-o-mohashagor/lesson/eshiay-bangladesh": {
+    "status": 200,
+    "size": 18054,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-3/bgs/section-5/mohadesh-o-mohashagor/lesson/intro": {
+    "status": 200,
+    "size": 17033,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-3/bgs/section-5/mohadesh-o-mohashagor/lesson/mcq": {
+    "status": 200,
+    "size": 18419,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-3/bgs/section-5/mohadesh-o-mohashagor/lesson/mohadesh": {
+    "status": 200,
+    "size": 18360,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-3/bgs/section-5/mohadesh-o-mohashagor/lesson/mohadesher-naam-o-rong": {
+    "status": 200,
+    "size": 14773,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-3/bgs/section-5/mohadesh-o-mohashagor/lesson/mohasagor": {
+    "status": 200,
+    "size": 17430,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-3/bgs/section-5/mohadesh-o-mohashagor/lesson/mohasagorer-chok": {
+    "status": 200,
+    "size": 16757,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-3/bgs/section-5/mohadesh-o-mohashagor/lesson/onushiloni": {
+    "status": 200,
+    "size": 15253,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/manifest.webmanifest": {
+    "status": 200,
+    "size": 2084,
+    "ctype": "application/manifest+json",
+    "host": "https://porashona.bd",
+    "etag": "\"f14069fde2390de725749e6db8a573de\"",
+    "lm": ""
+   },
+   "/shared/css/base.css": {
+    "status": 200,
+    "size": 7439,
+    "ctype": "text/css",
+    "host": "https://porashona.bd",
+    "etag": "\"07c4c974d042e4f28116c77c23f01d1f\"",
+    "lm": ""
+   },
+   "/shared/css/site-header.css": {
+    "status": 200,
+    "size": 18804,
+    "ctype": "text/css",
+    "host": "https://porashona.bd",
+    "etag": "\"6cc15dd3fe9f60600cc3725578c2c1a1\"",
+    "lm": ""
+   },
+   "/shared/data/search.json": {
+    "status": 200,
+    "size": 6054331,
+    "ctype": "application/json",
+    "host": "https://porashona.bd",
+    "etag": "\"c099c30e39ba7e96f5a5259e0c2bcf62\"",
+    "lm": ""
+   },
+   "/shared/i18n/en.json": {
+    "status": 200,
+    "size": 231589,
+    "ctype": "application/json",
+    "host": "https://porashona.bd",
+    "etag": "\"2c9413b8a74b44d000fc3bc1d605519f\"",
+    "lm": ""
+   },
+   "/shared/icons/favicon.svg": {
+    "status": 200,
+    "size": 658,
+    "ctype": "image/svg+xml",
+    "host": "https://porashona.bd",
+    "etag": "\"16ff497bd3e53703d595e64d594778e3\"",
+    "lm": ""
+   },
+   "/shared/icons/icons.svg": {
+    "status": 200,
+    "size": 66574,
+    "ctype": "image/svg+xml",
+    "host": "https://porashona.bd",
+    "etag": "\"04b891e78cc62c8284c1c1871a76a793\"",
+    "lm": ""
+   },
+   "/shared/icons/pwa/apple-touch-icon.png": {
+    "status": 200,
+    "size": 1270,
+    "ctype": "image/png",
+    "host": "https://porashona.bd",
+    "etag": "\"012e3015f00f16cb95ee7ecef0fe50eb\"",
+    "lm": ""
+   },
+   "/shared/icons/pwa/icon-192.png": {
+    "status": 200,
+    "size": 2769,
+    "ctype": "image/png",
+    "host": "https://porashona.bd",
+    "etag": "\"de8b4c38e65deeb2bf8e62026d386b2f\"",
+    "lm": ""
+   },
+   "/shared/js/${url}5e.json": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/shared/js/${videoStoreBase()}index.json": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/shared/js/lesson-kit.js": {
+    "status": 200,
+    "size": 36738,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"71277fb30f3446462c83776cfddcba64\"",
+    "lm": ""
+   },
+   "/shared/js/math.js": {
+    "status": 200,
+    "size": 1628,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"b418c9d7f46b039975fd349be03dfdb9\"",
+    "lm": ""
+   },
+   "/shared/js/pwa.js": {
+    "status": 200,
+    "size": 4686,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"d38e1c92b1d9a6da921bbb76a6a85806\"",
+    "lm": ""
+   },
+   "/shared/js/search.js": {
+    "status": 200,
+    "size": 28333,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"a45eb14aee23ba1aee48f39e35644176\"",
+    "lm": ""
+   },
+   "/shared/js/site-header.js": {
+    "status": 200,
+    "size": 13206,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"d5c3c141ae25a22eb213a0226305eb21\"",
+    "lm": ""
+   },
+   "/sw.js": {
+    "status": 200,
+    "size": 3369,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"1720703507cde867dc190aa01348fba1\"",
+    "lm": ""
+   }
+  },
+  "queue_sample": []
+ },
+ {
+  "chapter": "class-9/computer-application-2/section-8/equation-editor-byabohar",
+  "vocational": true,
+  "parts": [
+   "intro",
+   "niyom-o-bondhoni",
+   "bhinnangsho-o-mul",
+   "script-upor-nicher",
+   "jog-chinho",
+   "integral",
+   "upor-nicher-dag",
+   "labeled-arrow-o-rasayon",
+   "set-o-matrix",
+   "onushilon-o-mcq"
+  ],
+  "fetched": 28,
+  "remaining_queue": 0,
+  "elapsed": 2.9,
+  "total_bytes": 6672305,
+  "bytes_by_ext": {
+   ".json": 6285920,
+   "text/html": 155929,
+   ".js": 118349,
+   ".svg": 67232,
+   ".css": 40836,
+   ".png": 4039
+  },
+  "exts": {
+   "text/html": 10,
+   ".js": 7,
+   ".css": 3,
+   ".svg": 2,
+   ".png": 2,
+   ".json": 2
+  },
+  "missing": {
+   "/shared/js/${url}5e.json": 1,
+   "/shared/js/${videoStoreBase()}index.json": 1
+  },
+  "external": {
+   "cdn.jsdelivr.net": 13,
+   "www.googletagmanager.com": 10,
+   "fonts.googleapis.com": 2
+  },
+  "files": {
+   "/book/class-9/computer-application-2/section-8/equation-editor-byabohar/assets/main.js": {
+    "status": 200,
+    "size": 30389,
+    "ctype": "text/javascript",
+    "host": "https://cdn.porashona.bd",
+    "etag": "\"a999790cbbcc858606f9b3abdf9f6ec5\"",
+    "lm": "Sun, 13 Dec 2026 20:26:38 GMT"
+   },
+   "/book/class-9/computer-application-2/section-8/equation-editor-byabohar/assets/style.css": {
+    "status": 200,
+    "size": 14593,
+    "ctype": "text/css",
+    "host": "https://cdn.porashona.bd",
+    "etag": "\"a875252f4299edccca5cf1e976926852\"",
+    "lm": "Sun, 13 Dec 2026 20:26:38 GMT"
+   },
+   "/book/class-9/computer-application-2/section-8/equation-editor-byabohar/lesson/bhinnangsho-o-mul": {
+    "status": 200,
+    "size": 14066,
+    "ctype": "text/html",
+    "host": "https://cdn.porashona.bd",
+    "etag": "",
+    "lm": "Mon, 14 Dec 2026 10:30:05 GMT"
+   },
+   "/book/class-9/computer-application-2/section-8/equation-editor-byabohar/lesson/integral": {
+    "status": 200,
+    "size": 13565,
+    "ctype": "text/html",
+    "host": "https://cdn.porashona.bd",
+    "etag": "",
+    "lm": "Mon, 14 Dec 2026 10:30:05 GMT"
+   },
+   "/book/class-9/computer-application-2/section-8/equation-editor-byabohar/lesson/intro": {
+    "status": 200,
+    "size": 21669,
+    "ctype": "text/html",
+    "host": "https://cdn.porashona.bd",
+    "etag": "",
+    "lm": "Mon, 14 Dec 2026 10:30:05 GMT"
+   },
+   "/book/class-9/computer-application-2/section-8/equation-editor-byabohar/lesson/jog-chinho": {
+    "status": 200,
+    "size": 14727,
+    "ctype": "text/html",
+    "host": "https://cdn.porashona.bd",
+    "etag": "",
+    "lm": "Mon, 14 Dec 2026 10:30:05 GMT"
+   },
+   "/book/class-9/computer-application-2/section-8/equation-editor-byabohar/lesson/labeled-arrow-o-rasayon": {
+    "status": 200,
+    "size": 13562,
+    "ctype": "text/html",
+    "host": "https://cdn.porashona.bd",
+    "etag": "",
+    "lm": "Mon, 14 Dec 2026 10:30:05 GMT"
+   },
+   "/book/class-9/computer-application-2/section-8/equation-editor-byabohar/lesson/niyom-o-bondhoni": {
+    "status": 200,
+    "size": 15147,
+    "ctype": "text/html",
+    "host": "https://cdn.porashona.bd",
+    "etag": "",
+    "lm": "Mon, 14 Dec 2026 10:30:05 GMT"
+   },
+   "/book/class-9/computer-application-2/section-8/equation-editor-byabohar/lesson/onushilon-o-mcq": {
+    "status": 200,
+    "size": 18873,
+    "ctype": "text/html",
+    "host": "https://cdn.porashona.bd",
+    "etag": "",
+    "lm": "Mon, 14 Dec 2026 10:30:05 GMT"
+   },
+   "/book/class-9/computer-application-2/section-8/equation-editor-byabohar/lesson/script-upor-nicher": {
+    "status": 200,
+    "size": 14282,
+    "ctype": "text/html",
+    "host": "https://cdn.porashona.bd",
+    "etag": "",
+    "lm": "Mon, 14 Dec 2026 10:30:05 GMT"
+   },
+   "/book/class-9/computer-application-2/section-8/equation-editor-byabohar/lesson/set-o-matrix": {
+    "status": 200,
+    "size": 16399,
+    "ctype": "text/html",
+    "host": "https://cdn.porashona.bd",
+    "etag": "",
+    "lm": "Mon, 14 Dec 2026 10:30:05 GMT"
+   },
+   "/book/class-9/computer-application-2/section-8/equation-editor-byabohar/lesson/upor-nicher-dag": {
+    "status": 200,
+    "size": 13639,
+    "ctype": "text/html",
+    "host": "https://cdn.porashona.bd",
+    "etag": "",
+    "lm": "Mon, 14 Dec 2026 10:30:05 GMT"
+   },
+   "/shared/css/base.css": {
+    "status": 200,
+    "size": 7439,
+    "ctype": "text/css",
+    "host": "https://cdn.porashona.bd",
+    "etag": "\"f88a47fec17d2d2350e1a2da5daaacc0\"",
+    "lm": "Sun, 13 Dec 2026 13:40:33 GMT"
+   },
+   "/shared/css/site-header.css": {
+    "status": 200,
+    "size": 18804,
+    "ctype": "text/css",
+    "host": "https://cdn.porashona.bd",
+    "etag": "\"ed3867ce52b479553cecce59d8bf9212\"",
+    "lm": "Sun, 13 Dec 2026 13:40:33 GMT"
+   },
+   "/shared/data/search.json": {
+    "status": 200,
+    "size": 6054331,
+    "ctype": "application/json",
+    "host": "https://porashona.bd",
+    "etag": "\"c099c30e39ba7e96f5a5259e0c2bcf62\"",
+    "lm": ""
+   },
+   "/shared/i18n/en.json": {
+    "status": 200,
+    "size": 231589,
+    "ctype": "application/json",
+    "host": "https://cdn.porashona.bd",
+    "etag": "\"c74c86771c06bed04506f794857563e2\"",
+    "lm": "Tue, 15 Dec 2026 10:19:06 GMT"
+   },
+   "/shared/icons/favicon.svg": {
+    "status": 200,
+    "size": 658,
+    "ctype": "image/svg+xml",
+    "host": "https://cdn.porashona.bd",
+    "etag": "\"2cecccda743382e5eabb0a6e078fb3aa\"",
+    "lm": "Sun, 13 Dec 2026 13:40:33 GMT"
+   },
+   "/shared/icons/icons.svg": {
+    "status": 200,
+    "size": 66574,
+    "ctype": "image/svg+xml",
+    "host": "https://cdn.porashona.bd",
+    "etag": "\"d614d4b70c758bb7c71a9f5a802fed8c\"",
+    "lm": "Sun, 13 Dec 2026 13:40:33 GMT"
+   },
+   "/shared/icons/pwa/apple-touch-icon.png": {
+    "status": 200,
+    "size": 1270,
+    "ctype": "image/png",
+    "host": "https://cdn.porashona.bd",
+    "etag": "\"ab2927339baf3746ce99ea8a4b29c9aa\"",
+    "lm": "Sun, 13 Dec 2026 13:40:33 GMT"
+   },
+   "/shared/icons/pwa/icon-192.png": {
+    "status": 200,
+    "size": 2769,
+    "ctype": "image/png",
+    "host": "https://cdn.porashona.bd",
+    "etag": "\"5b4e398df9b6b50e7f81c9915a9dbcfe\"",
+    "lm": "Sun, 13 Dec 2026 13:40:33 GMT"
+   },
+   "/shared/js/${url}5e.json": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://cdn.porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/shared/js/${videoStoreBase()}index.json": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://cdn.porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/shared/js/lesson-kit.js": {
+    "status": 200,
+    "size": 36738,
+    "ctype": "text/javascript",
+    "host": "https://cdn.porashona.bd",
+    "etag": "\"ea37d0015a43d887e831759fabb8ff1e\"",
+    "lm": "Tue, 15 Dec 2026 10:19:06 GMT"
+   },
+   "/shared/js/math.js": {
+    "status": 200,
+    "size": 1628,
+    "ctype": "text/javascript",
+    "host": "https://cdn.porashona.bd",
+    "etag": "\"23fe47514d30dc4c6491679ea132b533\"",
+    "lm": "Sun, 13 Dec 2026 13:40:33 GMT"
+   },
+   "/shared/js/pwa.js": {
+    "status": 200,
+    "size": 4686,
+    "ctype": "text/javascript",
+    "host": "https://cdn.porashona.bd",
+    "etag": "\"6e744e82b91b097b14d5c932574c5086\"",
+    "lm": "Sun, 13 Dec 2026 13:47:45 GMT"
+   },
+   "/shared/js/search.js": {
+    "status": 200,
+    "size": 28333,
+    "ctype": "text/javascript",
+    "host": "https://cdn.porashona.bd",
+    "etag": "\"4e1b75a2970f7a15a79e7c9fae7f93e8\"",
+    "lm": "Mon, 14 Dec 2026 09:25:46 GMT"
+   },
+   "/shared/js/site-header.js": {
+    "status": 200,
+    "size": 13206,
+    "ctype": "text/javascript",
+    "host": "https://cdn.porashona.bd",
+    "etag": "\"269b96456c83641f693a768ea446ea7d\"",
+    "lm": "Sun, 13 Dec 2026 13:40:33 GMT"
+   },
+   "/sw.js": {
+    "status": 200,
+    "size": 3369,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"1720703507cde867dc190aa01348fba1\"",
+    "lm": ""
+   }
+  },
+  "queue_sample": []
+ },
+ {
+  "chapter": "class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon",
+  "vocational": false,
+  "parts": [
+   "intro",
+   "koser-shadharon-gothon",
+   "saitoplazmiyo-ongganu",
+   "nucleus",
+   "udbhid-tissue",
+   "prani-tissue",
+   "masha-kamrale-dehe-ki-ghote",
+   "nije-kore-dekho",
+   "mcq"
+  ],
+  "fetched": 34,
+  "remaining_queue": 0,
+  "elapsed": 2.7,
+  "total_bytes": 6757097,
+  "bytes_by_ext": {
+   ".json": 6285920,
+   ".js": 175842,
+   "text/html": 162774,
+   ".svg": 67232,
+   ".css": 59206,
+   ".png": 4039,
+   ".webmanifest": 2084
+  },
+  "exts": {
+   ".js": 10,
+   "text/html": 9,
+   ".css": 3,
+   ".svg": 2,
+   ".png": 2,
+   ".json": 2,
+   ".webmanifest": 1
+  },
+  "missing": {
+   "/shared/js/${url}5e.json": 1,
+   "/shared/js/${videoStoreBase()}index.json": 1,
+   "/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/assets/three": 1,
+   "/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/assets/three/addons/controls/OrbitControls.js": 1,
+   "/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/assets/three/addons/geometries/RoundedBoxGeometry.js": 1
+  },
+  "external": {
+   "cdn.jsdelivr.net": 12,
+   "fonts.googleapis.com": 11,
+   "fonts.gstatic.com": 9,
+   "static.cloudflareinsights.com": 9,
+   "www.googletagmanager.com": 9
+  },
+  "files": {
+   "/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/assets/cell3d.js": {
+    "status": 200,
+    "size": 8643,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"8af012f7d2d4d8867e243d619801b25c\"",
+    "lm": ""
+   },
+   "/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/assets/main.js": {
+    "status": 200,
+    "size": 43725,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"0c1bf3247f00f9c13581010e34579e6e\"",
+    "lm": ""
+   },
+   "/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/assets/scene.js": {
+    "status": 200,
+    "size": 14590,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"18a20238fd9bb496971820b07dd2876a\"",
+    "lm": ""
+   },
+   "/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/assets/style.css": {
+    "status": 200,
+    "size": 32963,
+    "ctype": "text/css",
+    "host": "https://porashona.bd",
+    "etag": "\"8f8487c4163156083b73472b86e86417\"",
+    "lm": ""
+   },
+   "/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/assets/three": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/assets/three/addons/controls/OrbitControls.js": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/assets/three/addons/geometries/RoundedBoxGeometry.js": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/lesson/intro": {
+    "status": 200,
+    "size": 12858,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/lesson/koser-shadharon-gothon": {
+    "status": 200,
+    "size": 18335,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/lesson/masha-kamrale-dehe-ki-ghote": {
+    "status": 200,
+    "size": 13648,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/lesson/mcq": {
+    "status": 200,
+    "size": 22611,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/lesson/nije-kore-dekho": {
+    "status": 200,
+    "size": 13263,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/lesson/nucleus": {
+    "status": 200,
+    "size": 16720,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/lesson/prani-tissue": {
+    "status": 200,
+    "size": 22427,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/lesson/saitoplazmiyo-ongganu": {
+    "status": 200,
+    "size": 26728,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/lesson/udbhid-tissue": {
+    "status": 200,
+    "size": 16184,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/manifest.webmanifest": {
+    "status": 200,
+    "size": 2084,
+    "ctype": "application/manifest+json",
+    "host": "https://porashona.bd",
+    "etag": "\"f14069fde2390de725749e6db8a573de\"",
+    "lm": ""
+   },
+   "/shared/css/base.css": {
+    "status": 200,
+    "size": 7439,
+    "ctype": "text/css",
+    "host": "https://porashona.bd",
+    "etag": "\"07c4c974d042e4f28116c77c23f01d1f\"",
+    "lm": ""
+   },
+   "/shared/css/site-header.css": {
+    "status": 200,
+    "size": 18804,
+    "ctype": "text/css",
+    "host": "https://porashona.bd",
+    "etag": "\"6cc15dd3fe9f60600cc3725578c2c1a1\"",
+    "lm": ""
+   },
+   "/shared/data/search.json": {
+    "status": 200,
+    "size": 6054331,
+    "ctype": "application/json",
+    "host": "https://porashona.bd",
+    "etag": "\"c099c30e39ba7e96f5a5259e0c2bcf62\"",
+    "lm": ""
+   },
+   "/shared/i18n/en.json": {
+    "status": 200,
+    "size": 231589,
+    "ctype": "application/json",
+    "host": "https://porashona.bd",
+    "etag": "\"2c9413b8a74b44d000fc3bc1d605519f\"",
+    "lm": ""
+   },
+   "/shared/icons/favicon.svg": {
+    "status": 200,
+    "size": 658,
+    "ctype": "image/svg+xml",
+    "host": "https://porashona.bd",
+    "etag": "\"16ff497bd3e53703d595e64d594778e3\"",
+    "lm": ""
+   },
+   "/shared/icons/icons.svg": {
+    "status": 200,
+    "size": 66574,
+    "ctype": "image/svg+xml",
+    "host": "https://porashona.bd",
+    "etag": "\"04b891e78cc62c8284c1c1871a76a793\"",
+    "lm": ""
+   },
+   "/shared/icons/pwa/apple-touch-icon.png": {
+    "status": 200,
+    "size": 1270,
+    "ctype": "image/png",
+    "host": "https://porashona.bd",
+    "etag": "\"012e3015f00f16cb95ee7ecef0fe50eb\"",
+    "lm": ""
+   },
+   "/shared/icons/pwa/icon-192.png": {
+    "status": 200,
+    "size": 2769,
+    "ctype": "image/png",
+    "host": "https://porashona.bd",
+    "etag": "\"de8b4c38e65deeb2bf8e62026d386b2f\"",
+    "lm": ""
+   },
+   "/shared/js/${url}5e.json": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/shared/js/${videoStoreBase()}index.json": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/shared/js/lesson-kit.js": {
+    "status": 200,
+    "size": 36738,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"71277fb30f3446462c83776cfddcba64\"",
+    "lm": ""
+   },
+   "/shared/js/math.js": {
+    "status": 200,
+    "size": 1628,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"b418c9d7f46b039975fd349be03dfdb9\"",
+    "lm": ""
+   },
+   "/shared/js/narration.js": {
+    "status": 200,
+    "size": 20924,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"d4732bee94f9dc7e23a0cc68a99a0cdc\"",
     "lm": ""
    },
    "/shared/js/pwa.js": {

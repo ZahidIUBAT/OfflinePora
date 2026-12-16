@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQNZPCRB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>কুইজ ও সারসংক্ষেপ — মহাদেশ ও মহাসাগর — তৃতীয় শ্রেণি বাংলাদেশ ও বিশ্বপরিচয়, অধ্যায় ৫ — পড়াশোনা</title>
+  <meta name="description" content="মহাদেশ ও মহাসাগর অধ্যায়ের দশটি প্রশ্নের কুইজ (বইয়ের তিনটিসহ), সংক্ষিপ্ত ও বর্ণনামূলক প্রশ্নের উত্তর আর সাত মহাদেশ-পাঁচ মহাসাগরের সারসংক্ষেপ।">
+  <meta property="og:title" content="কুইজ ও সারসংক্ষেপ — মহাদেশ ও মহাসাগর — তৃতীয় শ্রেণি বাংলাদেশ ও বিশ্বপরিচয়, অধ্যায় ৫ — পড়াশোনা">
+  <meta property="og:description" content="মহাদেশ ও মহাসাগর অধ্যায়ের দশটি প্রশ্নের কুইজ (বইয়ের তিনটিসহ), সংক্ষিপ্ত ও বর্ণনামূলক প্রশ্নের উত্তর আর সাত মহাদেশ-পাঁচ মহাসাগরের সারসংক্ষেপ।">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="bn_BD">
+  <link rel="canonical" href="https://porashona.bd/book/class-3/bgs/section-5/mohadesh-o-mohashagor/lesson/mcq">
+  <meta property="og:site_name" content="পড়াশোনা">
+  <meta property="og:url" content="https://porashona.bd/book/class-3/bgs/section-5/mohadesh-o-mohashagor/lesson/mcq">
+  <meta property="og:image" content="https://porashona.bd/shared/og/class-3-bgs-5.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="কুইজ ও সারসংক্ষেপ — মহাদেশ ও মহাসাগর — তৃতীয় শ্রেণি বাংলাদেশ ও বিশ্বপরিচয়, অধ্যায় ৫ — পড়াশোনা">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#14304f">
+  <link rel="prev" href="/book/class-3/bgs/section-5/mohadesh-o-mohashagor/lesson/onushiloni">
+  <link rel="icon" type="image/svg+xml" href="../../../../../../shared/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="../../../../../../shared/css/base.css">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+  <meta name="pb-points" content="quiz">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/shared/icons/pwa/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="পড়াশোনা">
+</head>
+<body data-lesson="mcq">
+  <a class="skip" href="#main">মূল পাঠে যাও</a>
+  <!-- book people: unnamed boy + girl → রাফি, তুলি; guide = sea turtle কাছু (সামুদ্রিক কাছিম) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="ch-rafi" viewBox="0 0 100 100">
+      <path d="M18 100 C18 78 32 70 50 70 C68 70 82 78 82 100Z" fill="#2a9d8f" stroke="#14304f" stroke-width="2.5"/>
+      <path d="M42 70 L50 80 L58 70" fill="#fff" stroke="#14304f" stroke-width="2"/>
+      <rect x="44" y="60" width="12" height="11" fill="#c78a5c"/>
+      <circle cx="29" cy="46" r="5" fill="#dca077" stroke="#14304f" stroke-width="2"/>
+      <circle cx="71" cy="46" r="5" fill="#dca077" stroke="#14304f" stroke-width="2"/>
+      <ellipse cx="50" cy="44" rx="21" ry="22" fill="#dca077" stroke="#14304f" stroke-width="2.5"/>
+      <path d="M28 42 C27 22 40 16 52 17 C64 18 74 25 72 42 C70 34 64 28 56 28 C50 33 38 34 28 42Z" fill="#2b1c18"/>
+      <circle cx="42" cy="46" r="2.8" fill="#2b1c18"/><circle cx="58" cy="46" r="2.8" fill="#2b1c18"/>
+      <circle cx="36" cy="53" r="3.5" fill="#f2836f" opacity=".5"/><circle cx="64" cy="53" r="3.5" fill="#f2836f" opacity=".5"/>
+      <path d="M44 55 Q50 60 56 55" fill="none" stroke="#14304f" stroke-width="2.5" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="ch-tuli" viewBox="0 0 100 100">
+      <path d="M24 42 C14 56 16 76 22 86 C26 74 28 62 30 52Z" fill="#2b1c18"/>
+      <path d="M76 42 C86 56 84 76 78 86 C74 74 72 62 70 52Z" fill="#2b1c18"/>
+      <path d="M18 100 C18 78 32 70 50 70 C68 70 82 78 82 100Z" fill="#e4572e" stroke="#14304f" stroke-width="2.5"/>
+      <path d="M38 70 Q50 80 62 70" fill="#fff" stroke="#14304f" stroke-width="2"/>
+      <rect x="44" y="60" width="12" height="11" fill="#d39a70"/>
+      <ellipse cx="50" cy="44" rx="21" ry="22" fill="#e6ad84" stroke="#14304f" stroke-width="2.5"/>
+      <path d="M28 46 C25 22 40 15 50 15 C64 15 77 24 72 46 C69 34 60 27 50 27 C40 27 31 34 28 46Z" fill="#2b1c18"/>
+      <path d="M30 26 Q50 12 70 26" fill="none" stroke="#f6c344" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="42" cy="46" r="2.8" fill="#2b1c18"/><circle cx="58" cy="46" r="2.8" fill="#2b1c18"/>
+      <circle cx="36" cy="53" r="3.5" fill="#f2836f" opacity=".6"/><circle cx="64" cy="53" r="3.5" fill="#f2836f" opacity=".6"/>
+      <path d="M44 55 Q50 59 56 55" fill="none" stroke="#14304f" stroke-width="2.5" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="ch-kachu" viewBox="0 0 100 100">
+      <path d="M22 36 C10 26 4 30 6 38 C8 44 16 46 26 46Z" fill="#7cc4a4" stroke="#14304f" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M22 66 C10 76 4 72 6 64 C8 58 16 56 26 56Z" fill="#7cc4a4" stroke="#14304f" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M62 30 C70 18 80 18 80 26 C80 32 74 36 66 38Z" fill="#7cc4a4" stroke="#14304f" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M62 72 C70 84 80 84 80 76 C80 70 74 66 66 64Z" fill="#7cc4a4" stroke="#14304f" stroke-width="2.5" stroke-linejoin="round"/>
+      <ellipse cx="46" cy="51" rx="28" ry="23" fill="#3f8f6b" stroke="#14304f" stroke-width="3"/>
+      <path d="M46 30 L56 40 L52 54 L40 54 L36 40Z M36 40 L22 46 M56 40 L70 46 M52 54 L60 68 M40 54 L32 68 M46 30 V28" fill="#5fae86" stroke="#14304f" stroke-width="2" stroke-linejoin="round"/>
+      <ellipse cx="84" cy="51" rx="13" ry="11" fill="#7cc4a4" stroke="#14304f" stroke-width="2.5"/>
+      <circle cx="88" cy="47" r="2.6" fill="#14304f"/><circle cx="89" cy="46" r=".9" fill="#fff"/>
+      <path d="M86 55 Q91 57 95 53" fill="none" stroke="#14304f" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="81" cy="54" r="2.4" fill="#f2836f" opacity=".7"/>
+    </symbol>
+  </svg>
+
+  <header class="topbar">
+    <nav class="crumbs" aria-label="অবস্থান">
+      <a href="../../../../../../#shelf">পড়াশোনা</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-3">শ্রেণি ৩</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-3/bgs">বাংলাদেশ ও বিশ্বপরিচয়</a><span aria-hidden="true">›</span>
+      <a href="intro">অধ্যায় ৫</a><span aria-hidden="true">›</span><span aria-current="page">কুইজ ও সারসংক্ষেপ</span>
+    </nav>
+    <div class="pass-badge" title="প্রতিটি কাজ বা খেলা শেষ করলে কাছুর পাসপোর্টে একটি সিল পড়ে">
+      <svg class="badge-pass" viewBox="0 0 64 24" aria-hidden="true"><g id="badge-stamps"></g></svg>
+      <span id="badge-txt">সিল: ০</span>
+    </div>
+  </header>
+
+  <div class="chapter-strip wrap">
+    <p class="cs-chapter"><a href="intro">তৃতীয় শ্রেণি · বাংলাদেশ ও বিশ্বপরিচয় · পঞ্চম অধ্যায়: মহাদেশ ও মহাসাগর</a></p>
+    <p class="cs-count">১১ অংশের ১১ নম্বর</p>
+  </div>
+  <main id="main">
+
+    <section id="quiz" class="block wrap" aria-labelledby="quiz-title">
+      <h2 id="quiz-title">কুইজ: সঠিক উত্তরে টিক দিই</h2>
+      <p>প্রথম তিনটি প্রশ্ন বইয়ের অনুশীলনী থেকে, বাকিগুলো আমাদের বানানো। <span class="score-pill" id="score-pill">স্কোর: ০ / ১০</span></p>
+      <div id="mcq"></div>
+    </section>
+
+    <section id="qa" class="block wrap qa" aria-labelledby="qa-title">
+      <h2 id="qa-title">সংক্ষিপ্ত ও বর্ণনামূলক প্রশ্ন</h2>
+      <p class="muted">উত্তরগুলো আমাদের করা; শিক্ষকের সাথে মিলিয়ে নিও।</p>
+      <h3 class="sub-title">সংক্ষিপ্ত প্রশ্ন</h3>
+      <details><summary>১. পৃথিবীর কতভাগ জল আর কতভাগ স্থল?</summary><p>পৃথিবীর চার ভাগের তিন ভাগ জল আর এক ভাগ স্থল।</p></details>
+      <details><summary>২. সবচেয়ে বড়ো এবং সবচেয়ে ছোটো মহাসাগরের নাম লেখ।</summary><p>সবচেয়ে বড়ো মহাসাগর প্রশান্ত মহাসাগর, আর সবচেয়ে ছোটো মহাসাগর আর্কটিক মহাসাগর।</p></details>
+      <details><summary>৩. দ্বীপ মহাদেশ কোনটি?</summary><p>অস্ট্রেলিয়া/ওশেনিয়া দ্বীপ মহাদেশ নামে পরিচিত। এটি সবচেয়ে ছোটো মহাদেশ।</p></details>
+      <h3 class="sub-title">বর্ণনামূলক প্রশ্ন</h3>
+      <details><summary>১. যেকোনো দুইটি মহাদেশের ভৌগোলিক বৈচিত্র্য লেখ।</summary>
+        <p><b>এশিয়া মহাদেশ:</b> এশিয়া পৃথিবীর সবচেয়ে বড়ো মহাদেশ। পৃথিবীর উচ্চতম পর্বতশৃঙ্গ মাউন্ট এভারেস্ট এখানে অবস্থিত। আমাদের বাংলাদেশও এশিয়া মহাদেশে।</p>
+        <p><b>আফ্রিকা মহাদেশ:</b> আফ্রিকা দ্বিতীয় বৃহত্তম মহাদেশ। পৃথিবীর সবচেয়ে বড়ো উষ্ণ (গরম) মরুভূমি সাহারা এখানে অবস্থিত। প্রাচীন সভ্যতা ও জীববৈচিত্র্যের জন্য আফ্রিকা বিখ্যাত।</p>
+        <p class="small muted">চাইলে অন্য মহাদেশও লিখতে পারো — যেমন এন্টার্কটিকা: আয়তনে পঞ্চম, সারা বছর বরফে ঢাকা, পেঙ্গুইন এর বিখ্যাত পাখি।</p></details>
+      <details><summary>২. বাংলাদেশের উত্তর, দক্ষিণ, পূর্ব ও পশ্চিম দিকে অবস্থিত দেশ ও জলভাগের নাম লেখ।</summary><p>বাংলাদেশ এশিয়া মহাদেশে অবস্থিত। এর উত্তর দিকে ভারত, পশ্চিম দিকে ভারত, পূর্ব দিকে ভারত ও মিয়ানমার এবং দক্ষিণ দিকে বঙ্গোপসাগর। বঙ্গোপসাগর ভারত মহাসাগরেরই একটি অংশ।</p></details>
+    </section>
+
+    <section id="summary" class="block wrap" aria-labelledby="sum-title">
+      <div class="chart-card summary">
+        <h2 id="sum-title">সারসংক্ষেপ</h2>
+        <ul>
+          <li>পৃথিবী সৌরজগতের একটি গ্রহ; দেখতে গোলাকার, তবে উত্তর ও দক্ষিণে কিছুটা চাপা।</li>
+          <li>পৃথিবীর চার ভাগের তিন ভাগ জল, এক ভাগ স্থল। স্থলভাগে আছে সমভূমি, মালভূমি, পাহাড়, পর্বত ও মরুভূমি।</li>
+          <li>স্থলভাগ <b>সাতটি মহাদেশে</b> ভাগ করা: এশিয়া, আফ্রিকা, উত্তর আমেরিকা, দক্ষিণ আমেরিকা, এন্টার্কটিকা, ইউরোপ, অস্ট্রেলিয়া/ওশেনিয়া।</li>
+          <li>সবচেয়ে বড়ো মহাদেশ এশিয়া, সবচেয়ে ছোটো অস্ট্রেলিয়া/ওশেনিয়া (দ্বীপ মহাদেশ)।</li>
+          <li>স্থলভাগের চারপাশের বিশাল লবণাক্ত জলরাশি হলো মহাসাগর; মোট <b>পাঁচটি</b>: প্রশান্ত (সবচেয়ে বড়ো), আটলান্টিক, ভারত, দক্ষিণ আর আর্কটিক (সবচেয়ে ছোটো)।</li>
+          <li>বৈচিত্র্য: এশিয়ায় এভারেস্ট, আফ্রিকায় সাহারা, উত্তর আমেরিকায় এস্কিমো, দক্ষিণ আমেরিকায় এনাকোন্ডা, এন্টার্কটিকায় পেঙ্গুইন, ইউরোপে ভ্যাটিকান সিটি, অস্ট্রেলিয়ায় ক্যাঙ্গারু।</li>
+          <li>বাংলাদেশ এশিয়ায়; উত্তরে ও পশ্চিমে ভারত, পূর্বে ভারত ও মিয়ানমার, দক্ষিণে বঙ্গোপসাগর।</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <nav class="lesson-pager wrap" aria-label="এই অধ্যায়ের অংশগুলো">
+    <p class="lp-row"><a class="lp-prev" rel="prev" href="onushiloni">← আগের অংশ: অনুশীলনী: শূন্যস্থান ও মিলকরণ</a><a class="lp-next" href="../../../../../../book/class-3/bgs/section-6/poribar-o-biddalaye-shishur-bhumika/lesson/intro">পরের অধ্যায়: পরিবার ও বিদ্যালয়ে শিশুর ভূমিকা →</a></p>
+    <p class="lp-label">এই অধ্যায়ের সব অংশ</p>
+    <ol class="lp-list">
+      <li><a href="intro">ভূমিকা</a></li>
+      <li><a href="mohadesh">অংশ ১ (প্রথম ভাগ): মহাদেশ</a></li>
+      <li><a href="mohadesher-naam-o-rong">অংশ ১ (দ্বিতীয় ভাগ): মানচিত্রে মহাদেশের নাম আর রং</a></li>
+      <li><a href="mohasagor">অংশ ২ (প্রথম ভাগ): মহাসাগর</a></li>
+      <li><a href="mohasagorer-chok">অংশ ২ (দ্বিতীয় ভাগ): মহাসাগরের ছক, তালিকা আর মানচিত্র</a></li>
+      <li><a href="bhougolik-boichitro">অংশ ৩ (প্রথম ভাগ): মহাদেশের ভৌগোলিক বৈচিত্র্য</a></li>
+      <li><a href="ayotoner-shiri">অংশ ৩ (দ্বিতীয় ভাগ): আয়তনের সিঁড়ি আর বৈশিষ্ট্যের ছক</a></li>
+      <li><a href="eshiay-bangladesh">অংশ ৪: এশিয়ার মানচিত্রে বাংলাদেশ</a></li>
+      <li><a href="chart">চার্ট: কোনটিতে কয়টা বাংলাদেশ ধরবে?</a></li>
+      <li><a href="onushiloni">অনুশীলনী: শূন্যস্থান ও মিলকরণ</a></li>
+      <li><span aria-current="page">কুইজ ও সারসংক্ষেপ</span></li>
+    </ol>
+  </nav>
+  <p class="credit">তথ্যসূত্র: জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB), তৃতীয় শ্রেণি বাংলাদেশ ও বিশ্বপরিচয় (২০২৬), পঞ্চম অধ্যায়। মানচিত্রের রেখা: ন্যাচারাল আর্থ (Natural Earth, পাবলিক ডোমেইন)।</p>
+
+  <script type="module" src="../assets/main.js"></script>
+  <script src="/shared/js/search.js" defer></script>
+  <script src="/shared/js/pwa.js" defer></script>
+  <script src="/account/report.js" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"36b93cb9ee4d4722b8a41215466a009f","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

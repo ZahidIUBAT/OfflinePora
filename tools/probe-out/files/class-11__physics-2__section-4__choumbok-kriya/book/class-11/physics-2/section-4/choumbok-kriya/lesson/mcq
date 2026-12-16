@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQNZPCRB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>অনুশীলন: বহুনির্বাচনি প্রশ্ন ও সারসংক্ষেপ — অধ্যায় ৪: তড়িৎ প্রবাহের চৌম্বক ক্রিয়া ও চুম্বকত্ব — একাদশ-দ্বাদশ শ্রেণি পদার্থবিজ্ঞান দ্বিতীয় পত্র — পড়াশোনা</title>
+  <meta name="description" content="তড়িৎ প্রবাহের চৌম্বক ক্রিয়া ও চুম্বকত্ব অধ্যায়ের ৩০টি এইচএসসি মানের বহুনির্বাচনি প্রশ্ন ব্যাখ্যাসহ, আর অধ্যায়ের সারসংক্ষেপ।">
+  <meta property="og:title" content="অনুশীলন: বহুনির্বাচনি প্রশ্ন ও সারসংক্ষেপ — অধ্যায় ৪: তড়িৎ প্রবাহের চৌম্বক ক্রিয়া ও চুম্বকত্ব — একাদশ-দ্বাদশ শ্রেণি পদার্থবিজ্ঞান দ্বিতীয় পত্র — পড়াশোনা">
+  <meta property="og:description" content="তড়িৎ প্রবাহের চৌম্বক ক্রিয়া ও চুম্বকত্ব অধ্যায়ের ৩০টি এইচএসসি মানের বহুনির্বাচনি প্রশ্ন ব্যাখ্যাসহ, আর অধ্যায়ের সারসংক্ষেপ।">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="bn_BD">
+  <link rel="canonical" href="https://porashona.bd/book/class-11/physics-2/section-4/choumbok-kriya/lesson/mcq">
+  <meta property="og:site_name" content="পড়াশোনা">
+  <meta property="og:url" content="https://porashona.bd/book/class-11/physics-2/section-4/choumbok-kriya/lesson/mcq">
+  <meta property="og:image" content="https://porashona.bd/shared/og/class-11-physics-2-4.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="অনুশীলন: বহুনির্বাচনি প্রশ্ন ও সারসংক্ষেপ — অধ্যায় ৪: তড়িৎ প্রবাহের চৌম্বক ক্রিয়া ও চুম্বকত্ব — একাদশ-দ্বাদশ শ্রেণি পদার্থবিজ্ঞান দ্বিতীয় পত্র — পড়াশোনা">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#242a31">
+  <link rel="prev" href="/book/class-11/physics-2/section-4/choumbok-kriya/lesson/srijonshil">
+  <link rel="icon" type="image/svg+xml" href="../../../../../../shared/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="../../../../../../shared/css/base.css">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+  <meta name="pb-points" content="quiz-1,quiz-2,quiz-3,quiz-4,quiz-5">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/shared/icons/pwa/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="পড়াশোনা">
+</head>
+<body data-lesson="mcq">
+  <a class="skip" href="#main">মূল পাঠে যাও</a>
+
+  <header class="topbar">
+    <nav class="crumbs" aria-label="অবস্থান">
+      <a href="../../../../../../#shelf">পড়াশোনা</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-11">শ্রেণি ১১–১২</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-11/physics-2">পদার্থবিজ্ঞান দ্বিতীয় পত্র</a><span aria-hidden="true">›</span>
+      <a href="intro">অধ্যায় ৪</a><span aria-hidden="true">›</span><span aria-current="page">অনুশীলন: বহুনির্বাচনি প্রশ্ন ও সারসংক্ষেপ</span>
+    </nav>
+    <div class="sondebadge" title="প্রতিটি কাজ শেষ করলে কম্পাসের কাঁটা উত্তরে স্থির হয়">
+      <svg id="sb-svg" viewBox="0 0 150 26" width="150" height="26" aria-hidden="true"></svg>
+      <span class="badges" id="badges">কাঁটা: ০</span>
+    </div>
+  </header>
+
+  <div class="chapter-strip wrap">
+    <p class="cs-chapter"><a href="intro">একাদশ-দ্বাদশ শ্রেণি · পদার্থবিজ্ঞান দ্বিতীয় পত্র · অধ্যায় ৪: তড়িৎ প্রবাহের চৌম্বক ক্রিয়া ও চুম্বকত্ব Magnetic Effects of Electric Current and Magnetism</a></p>
+    <p class="cs-count">৯ অংশের ৯ নম্বর</p>
+  </div>
+    <main id="main">
+
+    <section id="mcq" class="block lesson-part alt" aria-labelledby="mcq-title">
+      <div class="wrap">
+        <p class="part-tag">অনুশীলন</p>
+        <h2 id="mcq-title">বহুনির্বাচনি প্রশ্ন ও সারসংক্ষেপ</h2>
+        <p>এই অধ্যায়ের সব বহুনির্বাচনি প্রশ্ন নিচে ৪.১ থেকে ৪.৫ অনুসারে সাজানো। প্রতিটি উত্তরের পর ব্যাখ্যা পাবে। প্রশ্নের উত্তর ছাড়া ব্যাখ্যা দেখা যায় না।</p>
+
+        <h3 class="sub">৪.১ তড়িৎ প্রবাহের চৌম্বক ক্ষেত্র <span class="pill" id="pill-41" aria-live="polite">স্কোর: ০</span></h3>
+        <div id="mcq-41" class="quiz"></div>
+
+        <h3 class="sub">৪.২ বল, টর্ক ও হল প্রভাব <span class="pill" id="pill-42" aria-live="polite">স্কোর: ০</span></h3>
+        <div id="mcq-42" class="quiz"></div>
+
+        <h3 class="sub">৪.৩ কক্ষপথের ভ্রামক ও পৃথিবীর চৌম্বকত্ব <span class="pill" id="pill-43" aria-live="polite">স্কোর: ০</span></h3>
+        <div id="mcq-43" class="quiz"></div>
+
+        <h3 class="sub">৪.৪ চৌম্বক পদার্থ ও হিস্টেরিসিস <span class="pill" id="pill-44" aria-live="polite">স্কোর: ০</span></h3>
+        <div id="mcq-44" class="quiz"></div>
+
+        <h3 class="sub">৪.৫ তড়িৎ চুম্বক ও স্থায়ী চুম্বক <span class="pill" id="pill-45" aria-live="polite">স্কোর: ০</span></h3>
+        <div id="mcq-45" class="quiz"></div>
+
+        <div class="summary card" id="summary" aria-labelledby="sum-title">
+          <h3 id="sum-title" class="calc-h">সারসংক্ষেপ</h3>
+          <ul class="laws">
+            <li>তড়িৎ প্রবাহের চারপাশে চৌম্বক ক্ষেত্র তৈরি হয়। সোজা তারের জন্য \(B = \dfrac{\mu_0 I}{2\pi d}\); সলিনয়েডের জন্য \(B = \mu_0 nI\)।</li>
+            <li>চৌম্বক ক্ষেত্রে তড়িৎবাহী তারে বল \(F = BIL\sin\theta\); গতিশীল আধানে বল \(F = qvB\sin\theta\), বৃত্তপথের আবর্তনকাল \(T = \dfrac{2\pi m}{qB}\)।</li>
+            <li>দুটি সমান্তরাল তারের বল প্রতি মিটারে \(\dfrac{\mu_0 I_1 I_2}{2\pi d}\); একই দিকে প্রবাহ হলে আকর্ষণ।</li>
+            <li>হল ভোল্টেজ \(V_H = \dfrac{BI}{net}\); এর থেকে মুক্ত ইলেকট্রনের ঘনত্ব আর চিহ্ন (ধনাত্মক বা ঋণাত্মক বাহক) বোঝা যায়।</li>
+            <li>কক্ষপথের ইলেকট্রনের চৌম্বক ভ্রামক \(\mu = \dfrac{evr}{2} = \dfrac{e}{2m}L\); ভূমি-অবস্থায় প্রায় এক বোর ম্যাগনেটন।</li>
+            <li>পৃথিবীর চৌম্বক ক্ষেত্রের তিন রাশি: দিকচ্যুতি, নতি ও অনুভূমিক উপাংশ \(B_H = B\cos I\)। ভৌগোলিক উত্তরের কাছে চৌম্বক দক্ষিণ মেরু থাকে।</li>
+            <li>ডায়াচুম্বক (\(\chi\) ঋণাত্মক ও ছোট), প্যারাচুম্বক (\(\chi\) ছোট ধনাত্মক), ফেরোচুম্বক (\(\chi\) খুব বড়); ফেরোচুম্বক কুরি তাপমাত্রার ওপরে প্যারাচুম্বক হয়।</li>
+            <li>হিস্টেরিসিস লুপের প্রতিবল ও অবশিষ্ট চুম্বকত্ব বোঝায়; সরু লুপের নরম লোহা তড়িৎ চুম্বকের কোর, চওড়া লুপের ইস্পাত স্থায়ী চুম্বক।</li>
+          </ul>
+        </div>
+
+        <p class="credit">তথ্যসূত্র: এইচএসসি পদার্থবিজ্ঞান দ্বিতীয় পত্র শিক্ষাক্রম (জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড); তথ্য যাচাই: CODATA 2018 (NIST), BIPM SI Brochure, OpenStax University Physics Vol. 2, HyperPhysics। লেখা ও প্রশ্ন পড়াশোনার নিজস্ব।</p>
+      </div>
+    </section>
+  </main>
+
+  <nav class="lesson-pager wrap" aria-label="এই অধ্যায়ের অংশগুলো">
+    <p class="lp-row"><a class="lp-prev" rel="prev" href="srijonshil">← আগের অংশ: সৃজনশীল প্রশ্ন ও সূত্রের পাতা</a><a class="lp-next" href="../../../../../../book/class-11/physics-2/section-5/abesh-o-porborti-probaho/lesson/intro">পরের অধ্যায়: তড়িতচৌম্বক আবেশ ও পরিবর্তী প্রবাহ →</a></p>
+    <p class="lp-label">এই অধ্যায়ের সব অংশ</p>
+    <ol class="lp-list">
+      <li><a href="intro">ভূমিকা</a></li>
+      <li><a href="tarit-choumbok-khetra">৪.১: তড়িৎ প্রবাহের চৌম্বক ক্ষেত্র: অ্যাম্পিয়ার ও বিয়োঁ-স্যাভার</a></li>
+      <li><a href="bol-o-hol-prabhab">৪.২: চৌম্বক ক্ষেত্রে বল, টর্ক ও হল প্রভাব</a></li>
+      <li><a href="kokkhopothe-electron">৪.৩: কক্ষপথে ঘূর্ণায়মান ইলেকট্রন ও পৃথিবীর চৌম্বকত্ব</a></li>
+      <li><a href="choumbok-padartha">৪.৪: চৌম্বক পদার্থ, ডোমেন ও হিস্টেরিসিস লেখচিত্র</a></li>
+      <li><a href="tarit-choumbok">৪.৫: তড়িৎ চুম্বক ও স্থায়ী চুম্বক</a></li>
+      <li><a href="chart">সোজা তারের চৌম্বক ক্ষেত্র কীভাবে কমে B against distance</a></li>
+      <li><a href="srijonshil">সৃজনশীল প্রশ্ন ও সূত্রের পাতা</a></li>
+      <li><span aria-current="page">অনুশীলন: বহুনির্বাচনি প্রশ্ন ও সারসংক্ষেপ</span></li>
+    </ol>
+  </nav>
+  <p class="credit">তথ্যসূত্র: এইচএসসি পদার্থবিজ্ঞান দ্বিতীয় পত্র শিক্ষাক্রম (জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড); তথ্য যাচাই: CODATA 2018 (NIST), BIPM SI Brochure, OpenStax University Physics Vol. 2, HyperPhysics। লেখা ও প্রশ্ন পড়াশোনার নিজস্ব।</p>
+
+
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+  <script type="module" src="../assets/main.js"></script>
+  <script src="/shared/js/search.js" defer></script>
+  <script src="/shared/js/pwa.js" defer></script>
+  <script src="/account/report.js" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"36b93cb9ee4d4722b8a41215466a009f","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

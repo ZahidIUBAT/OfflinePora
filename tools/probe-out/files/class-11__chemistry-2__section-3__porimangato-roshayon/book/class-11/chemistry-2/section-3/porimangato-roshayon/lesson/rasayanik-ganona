@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQNZPCRB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>৩.১: রাসায়নিক গণনা: মোল, সুষম সমীকরণ ও গ্যাসের আয়তন — পরিমাণগত রসায়ন — একাদশ-দ্বাদশ শ্রেণি রসায়ন দ্বিতীয় পত্র, অধ্যায় ৩</title>
+  <meta name="description" content="মোল, মোলার ভর ও অ্যাভোগাড্রো সংখ্যা; সুষম সমীকরণ থেকে ভর-মোল-আয়তনের ধাপে ধাপে হিসাব, গে-লুসাকের আয়তন-সূত্র আর সীমাবদ্ধ বিকারক; ক্যালসিয়াম কার্বনেটের বিক্রিয়ার ক্যালকুলেটর।">
+  <meta property="og:title" content="৩.১: রাসায়নিক গণনা: মোল, সুষম সমীকরণ ও গ্যাসের আয়তন — পরিমাণগত রসায়ন — একাদশ-দ্বাদশ শ্রেণি রসায়ন দ্বিতীয় পত্র, অধ্যায় ৩">
+  <meta property="og:description" content="মোল, মোলার ভর ও অ্যাভোগাড্রো সংখ্যা; সুষম সমীকরণ থেকে ভর-মোল-আয়তনের ধাপে ধাপে হিসাব, গে-লুসাকের আয়তন-সূত্র আর সীমাবদ্ধ বিকারক; ক্যালসিয়াম কার্বনেটের বিক্রিয়ার ক্যালকুলেটর।">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="bn_BD">
+  <link rel="canonical" href="https://porashona.bd/book/class-11/chemistry-2/section-3/porimangato-roshayon/lesson/rasayanik-ganona">
+  <meta property="og:site_name" content="পড়াশোনা">
+  <meta property="og:url" content="https://porashona.bd/book/class-11/chemistry-2/section-3/porimangato-roshayon/lesson/rasayanik-ganona">
+  <meta property="og:image" content="https://porashona.bd/shared/og/class-11-chemistry-2-3.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="৩.১: রাসায়নিক গণনা: মোল, সুষম সমীকরণ ও গ্যাসের আয়তন — পরিমাণগত রসায়ন — একাদশ-দ্বাদশ শ্রেণি রসায়ন দ্বিতীয় পত্র, অধ্যায় ৩">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#7a4a12">
+  <link rel="prev" href="/book/class-11/chemistry-2/section-3/porimangato-roshayon/lesson/intro">
+  <link rel="next" href="/book/class-11/chemistry-2/section-3/porimangato-roshayon/lesson/ghonomatra">
+  <link rel="icon" type="image/svg+xml" href="../../../../../../shared/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="../../../../../../shared/css/base.css">
+  <link rel="stylesheet" href="../assets/style.css">
+  
+  <meta name="pb-points" content="d31,gas,stoi,water">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/shared/icons/pwa/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="পড়াশোনা">
+</head>
+<body data-lesson="rasayanik-ganona">
+  <a class="skip" href="#main">মূল পাঠে যাও</a>
+
+  <header class="topbar">
+    <nav class="crumbs" aria-label="অবস্থান">
+      <a href="../../../../../../#shelf">পড়াশোনা</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-11">শ্রেণি ১১–১২</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-11/chemistry-2">রসায়ন দ্বিতীয় পত্র</a><span aria-hidden="true">›</span>
+      <a href="intro">অধ্যায় ৩</a><span aria-hidden="true">›</span><span aria-current="page">৩.১: রাসায়নিক গণনা: মোল, সুষম সমীকরণ ও গ্যাসের আয়তন</span>
+    </nav>
+    <div class="scalebadge" title="প্রতিটি কাজ শেষ করলে দাঁড়িপাল্লার একটি পাল্লায় একটি মোল-প্যাকেট ওঠে">
+      <svg id="sb-svg" viewBox="0 0 150 26" width="150" height="26" aria-hidden="true"></svg>
+      <span class="badges" id="badges">দাঁড়িপাল্লা: ০</span>
+    </div>
+  </header>
+
+  <div class="chapter-strip wrap">
+    <p class="cs-chapter"><a href="intro">একাদশ-দ্বাদশ শ্রেণি · রসায়ন দ্বিতীয় পত্র · তৃতীয় অধ্যায়: পরিমাণগত রসায়ন Quantitative Chemistry</a></p>
+    <p class="cs-count">৮ অংশের ২ নম্বর</p>
+  </div>
+    <main id="main">
+
+    <section id="s31" class="block wrap" aria-labelledby="s31-title">
+      <h2 id="s31-title" class="sec-title"><span class="part-no">৩.১</span> রাসায়নিক গণনা: মোল, সুষম সমীকরণ ও গ্যাসের আয়তন</h2>
+      <div class="card">
+        <p class="def"><b>মোল</b> <span class="en">(mole)</span> হলো এমন পরিমাণ পদার্থ যাতে ঠিক \(N_{\mathrm{A}} = 6.02214076 \times 10^{23}\) টি কণা (পরমাণু, অণু বা আয়ন) থাকে। এই সংখ্যাটির নাম <b>অ্যাভোগাড্রো সংখ্যা</b> <span class="en">(Avogadro constant)</span>। ২০১৯ সাল থেকে এর মান সংজ্ঞা অনুযায়ী নির্দিষ্ট।</p>
+        <p><b>মোলার ভর</b> <span class="en">(molar mass)</span> হলো ১ মোল পদার্থের ভর, একক \(\text{g mol}^{-1}\)। মৌল বা যৌগের আণবিক ভর থেকে এটি সরাসরি পাওয়া যায়: \(\mathrm{H_2} = 2.016\), \(\mathrm{O_2} = 32.00\), \(\mathrm{H_2O} = 18.02\), \(\mathrm{CO_2} = 44.01\), \(\mathrm{CaCO_3} = 100.09\ \text{g mol}^{-1}\)।</p>
+        <div class="formula-card">\[ n = \dfrac{m}{M} \qquad N = n \times N_{\mathrm{A}} \]</div>
+        <div class="rule-box">
+          <p><b>মনে রাখো:</b> সুষম সমীকরণের সহগ <b>মোল-অনুপাত</b> দেখায়, ভরের অনুপাত নয়। ভর থেকে ভর হিসাব করতে সব সময় পথ এটাই: <b>g → mol → মোল-অনুপাত → mol → g</b>।</p>
+        </div>
+        <p class="why"><b>কেন গুরুত্বপূর্ণ:</b> মোল ছাড়া বিক্রিয়ায় কতটা পদার্থ লাগবে বা কতটা উৎপন্ন হবে, তা হিসাব করা যায় না। পরীক্ষা ও কারখানায় প্রতিটি হিসাবের শুরু এখান থেকে।</p>
+
+        <h3 class="sub-title">ধাপে ধাপে: \(25\ \text{g}\) \(\mathrm{CaCO_3}\) থেকে \(\mathrm{CO_2}\) কত লিটার?</h3>
+        <p>বিক্রিয়া:</p>
+        <div class="formula-card">\[ \mathrm{CaCO_3} + 2\,\mathrm{HCl} \longrightarrow \mathrm{CaCl_2} + \mathrm{H_2O} + \mathrm{CO_2} \]</div>
+        <p>প্রতিটি ধাপ এক এক করে দেখাও।</p>
+        <ol class="steps" id="d31-steps" aria-label="ধাপে ধাপে হিসাব">
+          <li><b>ধাপ ১:</b> \(\mathrm{CaCO_3}\)-এর মোলার ভর \(= 40.078 + 12.011 + 3 \times 15.999 = 100.09\ \text{g mol}^{-1}\)।</li>
+          <li><b>ধাপ ২:</b> \(n(\mathrm{CaCO_3}) = \dfrac{25}{100.09} = 0.2498 \approx 0.250\ \text{mol}\)।</li>
+          <li><b>ধাপ ৩:</b> সমীকরণে \(\mathrm{CaCO_3} : \mathrm{CO_2} = 1 : 1\), তাই \(n(\mathrm{CO_2}) = 0.2498\ \text{mol}\)।</li>
+          <li><b>ধাপ ৪:</b> STP-তে (\(0\ ^\circ\text{C}\), \(1\ \text{atm}\)) \(V_m = 22.414\ \text{L mol}^{-1}\)। তাই \(V = 0.2498 \times 22.414 = 5.60\ \text{L}\)।</li>
+        </ol>
+        <div class="ctrl"><button type="button" id="d31-next" class="btn">পরের ধাপ</button><button type="button" id="d31-reset" class="btn ghost">আবার</button></div>
+
+        <h3 class="sub-title">নিজে নাড়াও: কতটা \(\mathrm{CaCO_3}\) নিলে কী পাওয়া যাবে?</h3>
+        <div class="widget" id="stoi">
+          <label class="slider-row"><span>\(\mathrm{CaCO_3}\) (g)</span><input type="range" id="stoi-g" min="1" max="50" step="1" value="10" aria-label="CaCO3-এর ভর গ্রাম"><output id="stoi-gv">১০</output></label>
+          <div class="readout" id="stoi-out" aria-live="polite"></div>
+          <p class="look"><b>কী দেখছ:</b> ভর বাড়লে মোল, \(\mathrm{CO_2}\)-এর আয়তন, \(\mathrm{HCl}\)-এর প্রয়োজন ও \(\mathrm{CaCl_2}\)-এর ভর সবই সরল অনুপাতে বাড়ে। ভর দ্বিগুণ হলে সব উত্তর দ্বিগুণ।</p>
+        </div>
+
+        <h3 class="sub-title">গে-লুসাকের আয়তন-সূত্র</h3>
+        <p>একই তাপমাত্রা ও চাপে গ্যাসীয় বিক্রিয়ক ও উৎপাদের আয়তনের অনুপাত সমীকরণের সহগের সরল অনুপাতে থাকে।</p>
+        <div class="formula-card">\[ 2\,\mathrm{H_2} + \mathrm{O_2} \longrightarrow 2\,\mathrm{H_2O}\,(\text{বাষ্প}) \qquad V_{\mathrm{H_2}} : V_{\mathrm{O_2}} : V_{\mathrm{H_2O}} = 2 : 1 : 2 \]</div>
+        <div class="widget" id="gas">
+          <label class="slider-row"><span>\(\mathrm{H_2}\)-এর আয়তন (L)</span><input type="range" id="gas-v" min="2" max="20" step="1" value="10" aria-label="হাইড্রোজেনের আয়তন লিটার"><output id="gas-vv">১০</output></label>
+          <svg id="gas-svg" viewBox="0 0 360 210" role="img" aria-label="হাইড্রোজেন, অক্সিজেন ও জলীয় বাষ্পের আয়তনের বার"></svg>
+          <div class="readout" id="gas-out" aria-live="polite"></div>
+          <p class="look"><b>কী দেখছ:</b> হাইড্রোজেন বাড়ালে অক্সিজেন লাগে অর্ধেক, আর জলীয় বাষ্প হাইড্রোজেনের সমান। বারগুলোর অনুপাত সবসময় \(2 : 1 : 2\)।</p>
+        </div>
+
+        <div class="case">
+          <p class="fig-label">সীমাবদ্ধ বিকারক</p>
+          <p>\(4\ \text{g}\) \(\mathrm{H_2}\) (\(= 2\ \text{mol}\)) ও \(16\ \text{g}\) \(\mathrm{O_2}\) (\(= 0.50\ \text{mol}\)) মেশানো হলো। \(2\ \text{mol}\) \(\mathrm{H_2}\)-এর জন্য \(1\ \text{mol}\) \(\mathrm{O_2}\) লাগে, কিন্তু আছে \(0.50\ \text{mol}\)। তাই \(\mathrm{O_2}\) <b>সীমাবদ্ধ বিকারক</b> <span class="en">(limiting reagent)</span>। উৎপন্ন \(\mathrm{H_2O} = 0.50 \times 2 = 1.00\ \text{mol} = 18.02\ \text{g}\)। অবশিষ্ট \(\mathrm{H_2} = 2 - 1 = 1\ \text{mol} = 2.02\ \text{g}\)।</p>
+        </div>
+
+        <h3 class="sub-title">ত্রিমাত্রিক: উৎপন্ন পানির অণুর আকৃতি</h3>
+        <div class="widget scene3d" id="water3d" data-alt="পানির অণু: মাঝে লাল অক্সিজেন, দুই পাশে দুটি সাদা হাইড্রোজেন; বন্ধনগুলোর মধ্যে কোণ প্রায় ১০৪.৫ ডিগ্রি">
+          <div class="stage3d"><p class="loading3d">ত্রিমাত্রিক ছবি লোড হচ্ছে। না এলে নিচের বর্ণনা পড়ো।</p></div>
+          <p class="fb3d"><b>ছবিতে যা দেখা যায়:</b> মাঝে অক্সিজেন (লাল), দুই পাশে দুটি হাইড্রোজেন (সাদা)। হলুদ স্বচ্ছ গোলক দুটি অক্সিজেনের দুটি একক ইলেকট্রন-জোড়া। H–O–H কোণ \(104.5^\circ\), O–H দূরত্ব \(0.957\ \text{Å}\) (\(95.7\ \text{pm}\))। এই বাঁকা আকৃতির কারণে পানি ধ্রুবীয় হয়।</p>
+          <div class="ctrl"><button type="button" id="water-spin" class="btn ghost">ঘোরানো থামাও</button></div>
+          <p class="note">তথ্যসূত্র: NIST CCCBDB, পরীক্ষালব্ধ জ্যামিতি (\(\mathrm{H_2O}\), গ্যাস-অবস্থা)। ছবিতে বন্ধনের দৈর্ঘ্য বড় করে দেখানো হয়েছে।</p>
+        </div>
+
+        <div class="rule-box exam">
+          <p><b>পরীক্ষার টিপ:</b> লিটারকে \(\text{m}^3\) না করে সরাসরি L-এ রাখো। STP-এর জন্য \(22.4\ \text{L}\) ব্যবহার করা হয়, কিন্তু সঠিক মান \(22.414\ \text{L}\)। দুটি বিক্রিয়কের ভর দেওয়া থাকলে আগে দেখো কোনটি সীমাবদ্ধ।</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="lesson-pager wrap" aria-label="এই অধ্যায়ের অংশগুলো">
+    <p class="lp-row"><a class="lp-prev" rel="prev" href="intro">← আগের অংশ: ভূমিকা</a><a class="lp-next" rel="next" href="ghonomatra">পরের অংশ: ৩.২: ঘনমাত্রা: মোলারিটি, শতকরা ও ppm →</a></p>
+    <p class="lp-label">এই অধ্যায়ের সব অংশ</p>
+    <ol class="lp-list">
+      <li><a href="intro">ভূমিকা</a></li>
+      <li><span aria-current="page">৩.১: রাসায়নিক গণনা: মোল, সুষম সমীকরণ ও গ্যাসের আয়তন</span><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="ghonomatra">৩.২: ঘনমাত্রা: মোলারিটি, শতকরা ও ppm</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="proshomon-o-jaron-bijaron">৩.৩: প্রশমন বিক্রিয়া ও জারণ-বিজারণ</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="nirdeshok-o-titration">৩.৪: নির্দেশক, টাইট্রেশন, আয়োডোমিতি ও বিয়ার্ট-ল্যাম্বার্ট</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="jontro-bhittik-bishleshon">৩.৫: যন্ত্রভিত্তিক বিশ্লেষণ: AAS, UV-Vis, HPLC ও GC</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="srijonshil">সৃজনশীল প্রশ্ন ও সূত্রের পাতা</a><svg class="ic lp-vid" role="img" aria-label="এই অংশে ভিডিও আছে"><title>এই অংশে ভিডিও আছে</title><use href="../../../../../../shared/icons/icons.svg#i-film"/></svg></li>
+      <li><a href="mcq">অনুশীলন: বহুনির্বাচনি প্রশ্ন ও সারসংক্ষেপ</a></li>
+    </ol>
+  </nav>
+  <p class="credit wrap">তথ্যসূত্র: এইচএসসি রসায়ন দ্বিতীয় পত্র শিক্ষাক্রম (জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড); তথ্য যাচাই: IUPAC Gold Book ও CIAAW পারমাণবিক ভর (২০১৩), NIST CODATA ২০১৮ (\(N_{\mathrm{A}}\)), IUPAC STP সংজ্ঞা, Harris, Quantitative Chemical Analysis (নির্দেশক ও বিশ্লেষণ), OpenStax Chemistry 2e। লেখা ও প্রশ্ন পড়াশোনার নিজস্ব।</p>
+
+  <script type="module" src="../assets/main.js"></script>
+  <script src="/shared/js/search.js" defer></script>
+  <script src="/shared/js/pwa.js" defer></script>
+  <script src="/account/report.js" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"36b93cb9ee4d4722b8a41215466a009f","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

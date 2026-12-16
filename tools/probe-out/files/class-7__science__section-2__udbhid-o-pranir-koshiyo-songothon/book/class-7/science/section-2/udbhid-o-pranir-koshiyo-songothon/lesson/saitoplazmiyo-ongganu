@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQNZPCRB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>পাঠ ৩–৫: সাইটোপ্লাজমীয় অঙ্গাণু — উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন — সপ্তম শ্রেণি বিজ্ঞান, অধ্যায় ২</title>
+  <meta name="description" content="সাইটোপ্লাজমীয় অঙ্গাণু: প্লাস্টিড, মাইটোকন্ড্রিয়া, গলজি বডি, এন্ডোপ্লাজমিক রেটিকুলাম, রাইবোজোম, লাইসোজোম, সেন্ট্রিওল ও কোষগহ্বরের কাজ।">
+  <meta property="og:title" content="পাঠ ৩–৫: সাইটোপ্লাজমীয় অঙ্গাণু — উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন — সপ্তম শ্রেণি বিজ্ঞান, অধ্যায় ২">
+  <meta property="og:description" content="সাইটোপ্লাজমীয় অঙ্গাণু: প্লাস্টিড, মাইটোকন্ড্রিয়া, গলজি বডি, এন্ডোপ্লাজমিক রেটিকুলাম, রাইবোজোম, লাইসোজোম, সেন্ট্রিওল ও কোষগহ্বরের কাজ।">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="bn_BD">
+  <link rel="canonical" href="https://porashona.bd/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/lesson/saitoplazmiyo-ongganu">
+  <meta property="og:site_name" content="পড়াশোনা">
+  <meta property="og:url" content="https://porashona.bd/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/lesson/saitoplazmiyo-ongganu">
+  <meta property="og:image" content="https://porashona.bd/shared/og/class-7-science-2.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="পাঠ ৩–৫: সাইটোপ্লাজমীয় অঙ্গাণু — উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন — সপ্তম শ্রেণি বিজ্ঞান, অধ্যায় ২">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#fffaf0">
+  <link rel="prev" href="/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/lesson/koser-shadharon-gothon">
+  <link rel="next" href="/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/lesson/nucleus">
+  <link rel="icon" type="image/svg+xml" href="../../../../../../shared/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="../../../../../../shared/css/base.css">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+  <meta name="pb-points" content="">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/shared/icons/pwa/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="পড়াশোনা">
+</head>
+<body data-lesson="saitoplazmiyo-ongganu">
+  <a class="skip" href="#main">মূল পাঠে যাও</a>
+  <!-- ===== Top bar: city-tour passport ===== -->
+
+  <header class="topbar">
+    <nav class="crumbs" aria-label="অবস্থান">
+      <a href="../../../../../../#shelf">পড়াশোনা</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-7">শ্রেণি ৭</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-7/science">বিজ্ঞান</a><span aria-hidden="true">›</span>
+      <a href="intro">অধ্যায় ২</a><span aria-hidden="true">›</span><span aria-current="page">পাঠ ৩–৫: সাইটোপ্লাজমীয় অঙ্গাণু</span>
+    </nav>
+    <div class="passport" aria-label="নগর ভ্রমণ পাসপোর্ট — সংগ্রহ করা সিল">
+      <span class="passport-label">ভ্রমণ পাসপোর্ট</span>
+      <ol id="stamp-list">
+        <li data-stamp="cell" title="কোষের গঠন"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-cell-plant"/></svg></li>
+        <li data-stamp="organelle" title="অঙ্গাণু"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-bolt"/></svg></li>
+        <li data-stamp="nucleus" title="নিউক্লিয়াস"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-city-hall"/></svg></li>
+        <li data-stamp="plant" title="উদ্ভিদ টিস্যু"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-leaf"/></svg></li>
+        <li data-stamp="animal" title="প্রাণী টিস্যু"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-arm"/></svg></li>
+        <li data-stamp="nerve" title="স্নায়ু টিস্যু"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-brain"/></svg></li>
+      </ol>
+    </div>
+  </header>
+
+  <div class="chapter-strip wrap">
+    <p class="cs-chapter"><a href="intro">সপ্তম শ্রেণি · বিজ্ঞান · দ্বিতীয় অধ্যায়: উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন</a></p>
+    <p class="cs-count">৯ অংশের ৩ নম্বর</p>
+  </div>
+  <main id="main">
+
+    <section id="organelles" class="block lesson-part alt" data-stamp-trigger="organelle" aria-labelledby="organelles-title">
+      <div class="wrap">
+        <p class="part-tag">পাঠ ৩–৫</p>
+        <h2 id="organelles-title">সাইটোপ্লাজমীয় অঙ্গাণু: নগরীর বিভাগগুলো</h2>
+
+        <!-- Plastid -->
+        <article class="dept" data-reveal>
+          <header class="dept-head" style="--c: var(--mint)">
+            <svg class="ic ic-lg" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-sun"/></svg>
+            <div><h3>১) প্লাস্টিড</h3><span class="analogy">উপমা: সৌর রান্নাঘর ও রং-কারখানা</span></div>
+          </header>
+          <p>সজীব উদ্ভিদকোষের সাইটোপ্লাজমে বর্ণহীন অথবা বর্ণযুক্ত গোলাকার বা ডিম্বাকার অঙ্গাণুকে <strong>প্লাস্টিড</strong> বলে। সাধারণত প্রাণিকোষে প্লাস্টিড নেই — এটি উদ্ভিদকোষের এক অনন্য বৈশিষ্ট্য। প্লাস্টিড উদ্ভিদের <b>খাদ্য সংশ্লেষণে, বর্ণ গঠনে এবং খাদ্য সঞ্চয়ে</b> মুখ্য ভূমিকা রাখে।</p>
+
+          <div class="ptree" aria-label="প্লাস্টিডের প্রকারভেদ">
+            <div class="pt pt-root">প্লাস্টিড</div>
+            <div class="pt-row">
+              <div class="pt-col">
+                <div class="pt pt-color">ক্রোমোপ্লাস্টিড <small>বর্ণযুক্ত</small></div>
+                <div class="pt-row">
+                  <div class="pt pt-green">ক্লোরোপ্লাস্ট<small>সবুজ ক্লোরোফিল · সালোকসংশ্লেষণ</small></div>
+                  <div class="pt pt-red">ক্রোমোপ্লাস্ট<small>লাল-কমলা-হলুদ ক্যারোটিনয়েড</small></div>
+                </div>
+              </div>
+              <div class="pt-col"><div class="pt pt-white">লিউকোপ্লাস্টিড <small>বর্ণহীন · মূলের কোষে</small></div></div>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div>
+              <p>ক্লোরোপ্লাস্টে তিনটি অংশ দেখা যায় — <b>আবরণী, স্ট্রোমা এবং গ্রানা</b>। এতে সবুজ বর্ণের <strong>ক্লোরোফিল</strong> নামের রঞ্জক থাকায় এটি সবুজ দেখায়। <b>সালোকসংশ্লেষণে সাহায্য করা</b> এর প্রধান কাজ।</p>
+              <p>ক্রোমোপ্লাস্ট ফুলের পাপড়ি ও ফলের ত্বকে নানা রঙের বৈচিত্র্য আনে। উদ্ভিদের যেসব অংশে আলো পৌঁছায় না (যেমন মূলের কোষ), সেখানে থাকে <b>লিউকোপ্লাস্ট</b>। সূর্যালোকে এগুলো ক্লোরোপ্লাস্টে পরিণত হয়।</p>
+            </div>
+            <figure class="chloro-fig">
+              <svg viewBox="0 0 300 170" role="img" aria-label="ক্লোরোপ্লাস্টের গঠন: আবরণী, স্ট্রোমা, গ্রানা">
+                <ellipse cx="150" cy="85" rx="135" ry="70" fill="#c9f2b8" stroke="#1d2433" stroke-width="3"/>
+                <ellipse cx="150" cy="85" rx="124" ry="60" fill="#e6fadd" stroke="#3fae8f" stroke-width="2"/>
+                <g class="grana" fill="#3fae8f" stroke="#1d2433" stroke-width="1.5">
+                  <g transform="translate(70 70)"><rect width="26" height="6" rx="3"/><rect y="8" width="26" height="6" rx="3"/><rect y="16" width="26" height="6" rx="3"/><rect y="24" width="26" height="6" rx="3"/></g>
+                  <g transform="translate(135 50)"><rect width="26" height="6" rx="3"/><rect y="8" width="26" height="6" rx="3"/><rect y="16" width="26" height="6" rx="3"/><rect y="24" width="26" height="6" rx="3"/></g>
+                  <g transform="translate(140 100)"><rect width="26" height="6" rx="3"/><rect y="8" width="26" height="6" rx="3"/><rect y="16" width="26" height="6" rx="3"/></g>
+                  <g transform="translate(200 72)"><rect width="26" height="6" rx="3"/><rect y="8" width="26" height="6" rx="3"/><rect y="16" width="26" height="6" rx="3"/><rect y="24" width="26" height="6" rx="3"/></g>
+                </g>
+                <path d="M96 85 H135 M161 70 H200 M166 112 H200" stroke="#3fae8f" stroke-width="2"/>
+                <g font-family="Noto Serif Bengali, serif" font-size="13" fill="#1d2433">
+                  <text x="20" y="22">আবরণী</text><text x="210" y="160">স্ট্রোমা</text><text x="125" y="44">গ্রানা</text>
+                </g>
+              </svg>
+              <figcaption>চিত্র ২.৩ অবলম্বনে: ক্লোরোপ্লাস্ট</figcaption>
+            </figure>
+          </div>
+
+          <div class="labs2">
+            <div class="mini-lab">
+              <h4><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-tomato"/></svg> টমেটো পাকাও!</h4>
+              <p>সবুজ ফল পাকার সময় <b>ক্লোরোপ্লাস্ট রূপান্তরিত হয়ে ক্রোমোপ্লাস্টে</b> পরিণত হয়। টমেটোর লাল টকটকে রং হয় ক্রোমোপ্লাস্টের <strong>লাইকোপেন</strong> নামের রঞ্জকের জন্য।</p>
+              <div class="tomato-stage">
+                <svg viewBox="0 0 160 150" id="tomato-svg" aria-hidden="true">
+                  <circle id="tomato-body" cx="80" cy="85" r="55" stroke="#1d2433" stroke-width="3"/>
+                  <path d="M80 35 q-4 -14 6 -20" stroke="#1d2433" stroke-width="4" fill="none" stroke-linecap="round"/>
+                  <path d="M56 36l14 6 10-14 10 14 14-6-6 14H62z" fill="#3fae8f" stroke="#1d2433" stroke-width="2.5" stroke-linejoin="round"/>
+                  <path d="M48 70 a30 30 0 0 1 18 -18" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".6"/>
+                </svg>
+                <div class="zoom-cell">
+                  <svg viewBox="0 0 120 120" aria-hidden="true"><rect x="6" y="6" width="108" height="108" rx="14" fill="#fff6e8" stroke="#1d2433" stroke-width="3"/><g id="tomato-plastids"></g></svg>
+                  <small>কোষের ভেতরে</small>
+                </div>
+              </div>
+              <label class="slider-row"><span id="tomato-label">কাঁচা টমেটো</span><input type="range" id="ripen" min="0" max="100" value="0" aria-label="টমেটো কতটা পেকেছে"></label>
+            </div>
+            <div class="mini-lab">
+              <h4><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-brick"/></svg> ঘাসের ওপর ইট</h4>
+              <p>সবুজ দূর্বাঘাস ইট দিয়ে কিছুদিন ঢেকে রাখলে ঘাস <b>সাদা</b> হয়ে যায় — ক্লোরোপ্লাস্ট লিউকোপ্লাস্টে রূপান্তরিত হয়। ইট সরালে সূর্যের আলোয় ঘাস আবার সবুজ হয়।</p>
+              <div class="grass-stage" id="grass-stage">
+                <svg viewBox="0 0 220 130" aria-hidden="true">
+                  <rect x="0" y="110" width="220" height="20" fill="#b9875a"/>
+                  <g id="grass-blades"></g>
+                  <g id="brick" class="brick-g">
+                    <rect x="55" y="62" width="110" height="48" rx="4" fill="#d4643a" stroke="#1d2433" stroke-width="3"/>
+                    <path d="M55 86h110M90 62v24M130 86v24" stroke="#8f3a1d" stroke-width="2.5"/>
+                  </g>
+                  <g id="sun-g"><circle cx="196" cy="22" r="13" fill="#ffd23f" stroke="#1d2433" stroke-width="2.5"/></g>
+                </svg>
+              </div>
+              <div class="row-btns">
+                <button class="btn btn-small" id="brick-btn" aria-pressed="false">ইট রাখো</button>
+                <span class="status-pill" id="grass-status" aria-live="polite">ক্লোরোপ্লাস্ট — ঘাস সবুজ</span>
+              </div>
+              <p class="muted small">এ থেকে প্রমাণ হয়: এক ধরনের প্লাস্টিড অন্য ধরনের প্লাস্টিডে পরিণত হতে পারে।</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Mitochondria -->
+        <article class="dept" data-reveal>
+          <header class="dept-head" style="--c: var(--tangerine)">
+            <svg class="ic ic-lg" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-bolt"/></svg>
+            <div><h3>২) মাইটোকন্ড্রিয়া</h3><span class="analogy">বইয়ের ভাষায়: কোষের ‘পাওয়ার হাউস’</span></div>
+          </header>
+          <div class="grid-2">
+            <div>
+              <p>সজীব উদ্ভিদ ও প্রাণিকোষের সাইটোপ্লাজমে ছড়িয়ে থাকা ছোট ছোট দণ্ডাকার অঙ্গাণুকে <strong>মাইটোকন্ড্রিয়া</strong> বলে (একবচনে মাইটোকন্ড্রিয়ন)। প্রতিটি মাইটোকন্ড্রিয়ন <b>দ্বিস্তর পর্দা</b> দিয়ে ঘেরা। বহিঃপর্দা মসৃণ, কিন্তু অন্তঃপর্দা আঙুলের মতো অনেক ভাঁজ তৈরি করে — এদের বলে <strong>ক্রিস্টি</strong>।</p>
+              <p>জীবের যাবতীয় বিপাকীয় কাজের <b>শক্তির উৎস</b> হচ্ছে মাইটোকন্ড্রিয়া। তাই একে কোষের <strong>‘পাওয়ার হাউস’</strong> বলে। সবুজ উদ্ভিদকোষে এর সংখ্যা বেশি, আর প্রাণীর <b>যকৃৎ কোষে এর সংখ্যা সহস্রাধিক</b>!</p>
+            </div>
+            <figure class="mito-fig">
+              <svg viewBox="0 0 300 160" role="img" aria-label="মাইটোকন্ড্রিয়নের গঠন: ঝিল্লি, ক্রিস্টি, ম্যাট্রিক্স">
+                <rect x="14" y="20" width="272" height="120" rx="60" fill="#ffd2b3" stroke="#1d2433" stroke-width="3"/>
+                <rect x="24" y="30" width="252" height="100" rx="50" fill="#fff1e6" stroke="#ff8a3d" stroke-width="2"/>
+                <path class="cristae" d="M60 32 v50 h14 v-50 M100 128 v-55 h14 v55 M140 32 v55 h14 v-55 M180 128 v-55 h14 v55 M220 32 v50 h14 v-50" fill="#ffb98a" stroke="#ff8a3d" stroke-width="2.5" stroke-linejoin="round"/>
+                <g class="sparks"><path d="M250 8l-8 12h8l-6 12" stroke="#ffb547" stroke-width="3" fill="none"/><path d="M40 8l-6 10h7l-5 10" stroke="#ffb547" stroke-width="3" fill="none"/></g>
+                <g font-family="Noto Serif Bengali, serif" font-size="13" fill="#1d2433"><text x="120" y="156">ক্রিস্টি · ম্যাট্রিক্স · দ্বিস্তর ঝিল্লি</text></g>
+              </svg>
+              <figcaption>চিত্র ২.৪ অবলম্বনে: মাইটোকন্ড্রিয়ন</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <!-- Other organelles grid -->
+        <div class="dept-grid" data-reveal>
+          <article class="mini-dept" style="--c: var(--grape)">
+            <svg class="ic ic-lg" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-parcel"/></svg>
+            <h3>৩) গলজি বডি</h3>
+            <p>পর্দাঘেরা গোলাকার বা সূত্রাকার নালিকাসমৃদ্ধ অঙ্গাণু, যা নিউক্লিয়াসের কাছে থাকে। <b>উৎসেচক, হরমোন ইত্যাদি ক্ষরণ</b> করা এর কাজ।</p>
+            <span class="analogy">উপমা: ডাকঘর — জিনিস তৈরি করে বাইরে পাঠায়</span>
+          </article>
+          <article class="mini-dept" style="--c: var(--sky)">
+            <svg class="ic ic-lg" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-road"/></svg>
+            <h3>৪) এন্ডোপ্লাজমিক রেটিকুলাম</h3>
+            <p>সাইটোপ্লাজমে একক ঝিল্লিবেষ্টিত <b>জালিকাকার</b> অঙ্গাণু। কোষে <b>মসৃণ ও অমসৃণ</b> — দুই রকম এন্ডোপ্লাজমিক রেটিকুলাম পাওয়া যায়।</p>
+            <span class="analogy">উপমা: শহরের রাস্তার জাল</span>
+          </article>
+          <article class="mini-dept" style="--c: var(--rose)">
+            <svg class="ic ic-lg" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-factory"/></svg>
+            <h3>৫) রাইবোজোম</h3>
+            <p>সাইটোপ্লাজমে মুক্ত অবস্থায় বা এন্ডোপ্লাজমিক রেটিকুলামের গায়ে দানার মতো থাকে। রাইবোজোমে <strong>প্রোটিন সংশ্লেষিত</strong> হয়।</p>
+            <span class="analogy">উপমা: প্রোটিন কারখানা</span>
+          </article>
+          <article class="mini-dept" style="--c: var(--lemon)">
+            <svg class="ic ic-lg" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-broom"/></svg>
+            <h3>৬) লাইসোজোম</h3>
+            <p>প্রাণিকোষের সাইটোপ্লাজমে <b>দ্বিস্তরবিশিষ্ট লিপোপ্রোটিনের</b> মেমব্রেনে আবৃত থাকে। এটি <strong>হাইড্রোলাইটিক এনজাইম</strong> ধারণ করে।</p>
+            <span class="analogy">উপমা: পরিচ্ছন্নতা বিভাগ</span>
+          </article>
+          <article class="mini-dept" style="--c: var(--mint)">
+            <svg class="ic ic-lg" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-cell-animal"/></svg>
+            <h3>৭) সেন্ট্রিওল</h3>
+            <p>প্রাণিকোষের নিউক্লিয়াসের কাছে দুটি ফাঁপা নলাকার বা দণ্ডাকার অঙ্গাণু। স্বচ্ছ দানাবিহীন পদার্থে আবৃত অবস্থায় একে <b>সেন্ট্রোজোম</b> বলে। উদ্ভিদকোষে সাধারণত থাকে না (তবে নিম্নশ্রেণির উদ্ভিদ, যেমন ছত্রাকে থাকে)। প্রাণিকোষ বিভাজনের সময় <strong>অ্যাস্টার গঠন</strong> করা এর প্রধান কাজ।</p>
+          </article>
+          <article class="mini-dept" style="--c: var(--sky)">
+            <svg class="ic ic-lg" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-tank"/></svg>
+            <h3>৮) কোষগহ্বর</h3>
+            <p>সাইটোপ্লাজমে তরল পদার্থপূর্ণ ছোট-বড় গহ্বর। এতে নানা জৈব এসিড, লবণ, শর্করা, আমিষ দ্রবীভূত থাকে — একে বলে <strong>কোষরস</strong>। উদ্ভিদকোষে কোষগহ্বর বেশি ও বড়; প্রাণিকোষে সাধারণত থাকে না, থাকলেও খুব ছোট। <b>তাই উদ্ভিদকোষে নিউক্লিয়াস একপাশে আর প্রাণিকোষে মাঝে থাকে।</b></p>
+            <span class="analogy">উপমা: গুদাম ও পানির ট্যাংক</span>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="lesson-pager wrap" aria-label="এই অধ্যায়ের অংশগুলো">
+    <p class="lp-row"><a class="lp-prev" rel="prev" href="koser-shadharon-gothon">← আগের অংশ: পাঠ ১–২: কোষের সাধারণ গঠন</a><a class="lp-next" rel="next" href="nucleus">পরের অংশ: পাঠ ৩–৫ (নিউক্লিয়াস): নিউক্লিয়াস →</a></p>
+    <p class="lp-label">এই অধ্যায়ের সব অংশ</p>
+    <ol class="lp-list">
+      <li><a href="intro">ভূমিকা</a></li>
+      <li><a href="koser-shadharon-gothon">পাঠ ১–২: কোষের সাধারণ গঠন</a></li>
+      <li><span aria-current="page">পাঠ ৩–৫: সাইটোপ্লাজমীয় অঙ্গাণু</span></li>
+      <li><a href="nucleus">পাঠ ৩–৫ (নিউক্লিয়াস): নিউক্লিয়াস</a></li>
+      <li><a href="udbhid-tissue">পাঠ ৬–৭: উদ্ভিদটিস্যু</a></li>
+      <li><a href="prani-tissue">পাঠ ৮–১১: প্রাণিটিস্যু</a></li>
+      <li><a href="masha-kamrale-dehe-ki-ghote">ভিডিও-দৃশ্য: মশা কামড়ালে দেহে কী ঘটে</a></li>
+      <li><a href="nije-kore-dekho">নিজে করে দেখো</a></li>
+      <li><a href="mcq">অনুশীলন: যাচাই ও সারসংক্ষেপ</a></li>
+    </ol>
+  </nav>
+  <p class="credit wrap">তথ্যসূত্র: জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB), সপ্তম শ্রেণি বিজ্ঞান, দ্বিতীয় অধ্যায়।</p>
+
+  <script type="module" src="../assets/main.js"></script>
+  <script src="/shared/js/search.js" defer></script>
+  <script src="/shared/js/pwa.js" defer></script>
+  <script src="/account/report.js" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"36b93cb9ee4d4722b8a41215466a009f","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

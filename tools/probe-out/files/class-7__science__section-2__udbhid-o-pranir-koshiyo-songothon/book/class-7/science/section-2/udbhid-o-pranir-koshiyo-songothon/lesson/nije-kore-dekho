@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KQNZPCRB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>নিজে করে দেখো — উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন — সপ্তম শ্রেণি বিজ্ঞান, অধ্যায় ২</title>
+  <meta name="description" content="নিজে করে দেখো: আলুর পানির পরীক্ষা, চোখ-কান বন্ধ করে সাড়া, পা দোলানো আর কোন অঙ্গ ঐচ্ছিক পেশিতে চলে — ছোট্ট বিজ্ঞানীর কাজ।">
+  <meta property="og:title" content="নিজে করে দেখো — উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন — সপ্তম শ্রেণি বিজ্ঞান, অধ্যায় ২">
+  <meta property="og:description" content="নিজে করে দেখো: আলুর পানির পরীক্ষা, চোখ-কান বন্ধ করে সাড়া, পা দোলানো আর কোন অঙ্গ ঐচ্ছিক পেশিতে চলে — ছোট্ট বিজ্ঞানীর কাজ।">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="bn_BD">
+  <link rel="canonical" href="https://porashona.bd/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/lesson/nije-kore-dekho">
+  <meta property="og:site_name" content="পড়াশোনা">
+  <meta property="og:url" content="https://porashona.bd/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/lesson/nije-kore-dekho">
+  <meta property="og:image" content="https://porashona.bd/shared/og/class-7-science-2.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="নিজে করে দেখো — উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন — সপ্তম শ্রেণি বিজ্ঞান, অধ্যায় ২">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#fffaf0">
+  <link rel="prev" href="/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/lesson/masha-kamrale-dehe-ki-ghote">
+  <link rel="next" href="/book/class-7/science/section-2/udbhid-o-pranir-koshiyo-songothon/lesson/mcq">
+  <link rel="icon" type="image/svg+xml" href="../../../../../../shared/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="../../../../../../shared/css/base.css">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+  <meta name="pb-points" content="">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/shared/icons/pwa/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="পড়াশোনা">
+</head>
+<body data-lesson="nije-kore-dekho">
+  <a class="skip" href="#main">মূল পাঠে যাও</a>
+  <!-- ===== Top bar: city-tour passport ===== -->
+
+  <header class="topbar">
+    <nav class="crumbs" aria-label="অবস্থান">
+      <a href="../../../../../../#shelf">পড়াশোনা</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-7">শ্রেণি ৭</a><span aria-hidden="true">›</span>
+      <a href="../../../../../../#class-7/science">বিজ্ঞান</a><span aria-hidden="true">›</span>
+      <a href="intro">অধ্যায় ২</a><span aria-hidden="true">›</span><span aria-current="page">নিজে করে দেখো</span>
+    </nav>
+    <div class="passport" aria-label="নগর ভ্রমণ পাসপোর্ট — সংগ্রহ করা সিল">
+      <span class="passport-label">ভ্রমণ পাসপোর্ট</span>
+      <ol id="stamp-list">
+        <li data-stamp="cell" title="কোষের গঠন"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-cell-plant"/></svg></li>
+        <li data-stamp="organelle" title="অঙ্গাণু"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-bolt"/></svg></li>
+        <li data-stamp="nucleus" title="নিউক্লিয়াস"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-city-hall"/></svg></li>
+        <li data-stamp="plant" title="উদ্ভিদ টিস্যু"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-leaf"/></svg></li>
+        <li data-stamp="animal" title="প্রাণী টিস্যু"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-arm"/></svg></li>
+        <li data-stamp="nerve" title="স্নায়ু টিস্যু"><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-brain"/></svg></li>
+      </ol>
+    </div>
+  </header>
+
+  <div class="chapter-strip wrap">
+    <p class="cs-chapter"><a href="intro">সপ্তম শ্রেণি · বিজ্ঞান · দ্বিতীয় অধ্যায়: উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন</a></p>
+    <p class="cs-count">৯ অংশের ৮ নম্বর</p>
+  </div>
+  <main id="main">
+
+    <section id="activity" class="block lesson-part alt" aria-labelledby="activity-title">
+      <div class="wrap">
+        <p class="part-tag">নিজে করে দেখো</p>
+        <h2 id="activity-title">ছোট্ট বিজ্ঞানীর কাজ</h2>
+        <div class="acts">
+          <article class="act" data-reveal>
+            <svg class="ic ic-lg" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-potato"/></svg>
+            <h3>আলুর পানি</h3>
+            <p>একটি আলু কেটে সামান্য পানিতে কচলিয়ে সেই পানির দুই-তিন ফোঁটা অণুবীক্ষণ যন্ত্রে দেখো এবং চিত্রের সঙ্গে মেলাও। এগুলো কি কোষের অঙ্গাণু, নাকি অন্য বস্তু? ব্যাখ্যা করো।</p>
+            <details><summary>ভাবনার ইঙ্গিত</summary><p>আলু হলো মাটির নিচের অংশ, সেখানে আলো পৌঁছায় না। বইয়ে পড়েছি — প্লাস্টিড খাদ্য সঞ্চয়ে ভূমিকা রাখে, আর আলো না পৌঁছানো অংশে থাকে লিউকোপ্লাস্ট। যা দেখলে তা শিক্ষকের সঙ্গে মিলিয়ে সিদ্ধান্ত নাও।</p></details>
+          </article>
+          <article class="act" data-reveal>
+            <svg class="ic ic-lg" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-eye"/></svg>
+            <h3>চোখ বন্ধ, কান বন্ধ</h3>
+            <p>চোখ বন্ধ করো — কিছু দেখতে পাচ্ছ? কান হাত দিয়ে বন্ধ করো — কিছু শুনতে পাচ্ছ? পড়া মনে রাখো কীভাবে? এ কাজে দেহের কোন টিস্যু সাহায্য করে? তার একটি কোষের চিত্র আঁকো ও অংশগুলোর নাম লেখো।</p>
+            <details><summary>উত্তর মিলিয়ে নাও</summary><p><b>স্নায়ুটিস্যু।</b> চোখ-কান থেকে উদ্দীপনা মস্তিষ্কে যায়, আর স্নায়ুটিস্যু ঘটনাকে স্মৃতিতে ধরে রাখে। কোষটি হলো নিউরন — অংশ: কোষদেহ, ডেনড্রন, অ্যাক্সন।</p></details>
+          </article>
+          <article class="act" data-reveal>
+            <svg class="ic ic-lg" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-person"/></svg>
+            <h3>পা দোলাও</h3>
+            <p>একটি টেবিলের ওপর এমনভাবে বসো যাতে পা দুটো ঝুলে থাকে। হাঁটুর নিচ থেকে একটি পা সোজা করো, আবার একটু বাঁকাও। কোন পেশিগুলো এই নড়াচড়ায় অংশ নিচ্ছে? হাত দিয়ে ধরে বোঝার চেষ্টা করো এবং শ্রেণিতে উপস্থাপন করো।</p>
+          </article>
+        </div>
+
+        <div class="checklist card" data-reveal>
+          <h3><svg class="ic" aria-hidden="true"><use href="../../../../../../shared/icons/icons.svg#i-arm"/></svg> নিজে করো: কোন অঙ্গ ঐচ্ছিক পেশিতে চলে?</h3>
+          <p>বইয়ের কাজ: “তোমার দেহের যেসব অঙ্গ ঐচ্ছিক পেশি দ্বারা গঠিত তার তালিকা তৈরি করো।” প্রতিটি অঙ্গে চাপ দিয়ে যাচাই করো — তোমার তালিকা নিচে জমা হবে।</p>
+          <div class="organs" id="organs"></div>
+          <p class="organ-fb" id="organ-fb" aria-live="polite"></p>
+          <p><b>আমার তালিকা (ঐচ্ছিক পেশি):</b> <span id="my-list" class="muted">এখনো কিছু নেই</span></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="lesson-pager wrap" aria-label="এই অধ্যায়ের অংশগুলো">
+    <p class="lp-row"><a class="lp-prev" rel="prev" href="masha-kamrale-dehe-ki-ghote">← আগের অংশ: ভিডিও-দৃশ্য: মশা কামড়ালে দেহে কী ঘটে</a><a class="lp-next" rel="next" href="mcq">পরের অংশ: অনুশীলন: যাচাই ও সারসংক্ষেপ →</a></p>
+    <p class="lp-label">এই অধ্যায়ের সব অংশ</p>
+    <ol class="lp-list">
+      <li><a href="intro">ভূমিকা</a></li>
+      <li><a href="koser-shadharon-gothon">পাঠ ১–২: কোষের সাধারণ গঠন</a></li>
+      <li><a href="saitoplazmiyo-ongganu">পাঠ ৩–৫: সাইটোপ্লাজমীয় অঙ্গাণু</a></li>
+      <li><a href="nucleus">পাঠ ৩–৫ (নিউক্লিয়াস): নিউক্লিয়াস</a></li>
+      <li><a href="udbhid-tissue">পাঠ ৬–৭: উদ্ভিদটিস্যু</a></li>
+      <li><a href="prani-tissue">পাঠ ৮–১১: প্রাণিটিস্যু</a></li>
+      <li><a href="masha-kamrale-dehe-ki-ghote">ভিডিও-দৃশ্য: মশা কামড়ালে দেহে কী ঘটে</a></li>
+      <li><span aria-current="page">নিজে করে দেখো</span></li>
+      <li><a href="mcq">অনুশীলন: যাচাই ও সারসংক্ষেপ</a></li>
+    </ol>
+  </nav>
+  <p class="credit wrap">তথ্যসূত্র: জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB), সপ্তম শ্রেণি বিজ্ঞান, দ্বিতীয় অধ্যায়।</p>
+
+  <script type="module" src="../assets/main.js"></script>
+  <script src="/shared/js/search.js" defer></script>
+  <script src="/shared/js/pwa.js" defer></script>
+  <script src="/account/report.js" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"36b93cb9ee4d4722b8a41215466a009f","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
