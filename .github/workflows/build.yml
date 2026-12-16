@@ -156,16 +156,21 @@ jobs:
         run: |
           set -euo pipefail
           RUN_URL="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
-          ERRORS="$(grep -E '^(e: |w: |FAILURE|.*Execution failed|.*What went wrong|.*> Task .* FAILED|.*Could not|.*error:|.*Unresolved reference|.*> .*)' build.log 2>/dev/null | head -80 || true)"
-          if [ -z "$ERRORS" ]; then
-            ERRORS="$(tail -n 60 build.log 2>/dev/null || true)"
-          fi
+          ERRORS="$(grep -E '^(e: |FAILURE|\* What went wrong|.*Execution failed|.*> Task .* FAILED|.*error:|.*Unresolved reference|.*::error::|BT=|ANDROID_HOME=)' build.log 2>/dev/null | head -60 || true)"
+          TAIL="$(tail -n 35 build.log 2>/dev/null || true)"
           {
             echo "Build failed on \`${{ github.ref_name }}\` @ \`${GITHUB_SHA:0:7}\` — $RUN_URL"
             echo
             if [ -n "$ERRORS" ]; then
               echo '```'
-              echo "$ERRORS" | cut -c1-500 | head -c 12000
+              echo "$ERRORS" | cut -c1-500 | head -c 6000
+              echo '```'
+            fi
+            if [ -n "$TAIL" ]; then
+              echo
+              echo 'Last lines:'
+              echo '```'
+              echo "$TAIL" | cut -c1-500 | tail -c 6000
               echo '```'
             fi
           } > /tmp/comment.md
