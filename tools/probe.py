@@ -159,7 +159,7 @@ def crawl_chapter(catalog, parts, key, out_dir=None, max_files=6000, budget=240)
                 refs.add(mm.group(1))
             for mm in CSS_IMPORT.finditer(text):
                 refs.add(mm.group(1))
-        base = urllib.parse.urljoin("https://x" + path, ".")
+        base = path if path.endswith("/") else path.rsplit("/", 1)[0] + "/"
         for r in refs:
             r = r.strip()
             if not r or r.startswith(("data:", "mailto:", "javascript:", "#", "//", "blob:")):
@@ -223,7 +223,7 @@ def crawl_chapter(catalog, parts, key, out_dir=None, max_files=6000, budget=240)
                 if st != 200:
                     missing[path] += 1
                     continue
-                if out_dir:
+                if out_dir and len(data) <= 1_500_000:
                     kept[path] = data
                 if any(path.lower().endswith(x) for x in MEDIA_EXT):
                     continue
