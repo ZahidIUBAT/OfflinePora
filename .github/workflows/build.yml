@@ -116,9 +116,14 @@ jobs:
             echo "::error::Release APK is signed with the debug certificate"
             exit 1
           fi
-          "$BT/aapt2" dump badging "$APK" | tee badging.txt
-          grep -q "sdkVersion:'36'" badging.txt || { echo "::error::minSdk is not 36"; exit 1; }
-          grep -q "targetSdkVersion:'36'" badging.txt || { echo "::error::targetSdk is not 36"; exit 1; }
+          "$BT/aapt2" dump badging "$APK" > badging.txt
+          head -6 badging.txt
+          MIN_LINE="$(grep -E "^(minSdkVersion|sdkVersion):" badging.txt | head -1)"
+          TARGET_LINE="$(grep -E "^targetSdkVersion:" badging.txt | head -1)"
+          echo "min line: $MIN_LINE"
+          echo "target line: $TARGET_LINE"
+          echo "$MIN_LINE" | grep -q "'36'" || { echo "::error::minSdk is not 36 ($MIN_LINE)"; exit 1; }
+          echo "$TARGET_LINE" | grep -q "'36'" || { echo "::error::targetSdk is not 36 ($TARGET_LINE)"; exit 1; }
           grep -q "package: name='com.zahidiubat.offlinepora'" badging.txt || { echo "::error::unexpected package name"; exit 1; }
 
       - name: Upload release APK
@@ -156,7 +161,7 @@ jobs:
         run: |
           set -euo pipefail
           RUN_URL="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
-          ERRORS="$(grep -E '^(e: |FAILURE|\* What went wrong|.*Execution failed|.*> Task .* FAILED|.*error:|.*Unresolved reference|.*::error::|BT=|ANDROID_HOME=)' build.log 2>/dev/null | head -60 || true)"
+          ERRORS="$(grep -E '^(e: |FAILURE|\* What went wrong|.*Execution failed|.*> Task .* FAILED|.*error:|.*Unresolved reference|.*::error::|BT=|ANDROID_HOME=|package: |min line:|target line:|sdkVersion)' build.log 2>/dev/null | head -60 || true)"
           TAIL="$(tail -n 35 build.log 2>/dev/null || true)"
           {
             echo "Build failed on \`${{ github.ref_name }}\` @ \`${GITHUB_SHA:0:7}\` — $RUN_URL"
