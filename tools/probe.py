@@ -13,6 +13,7 @@ Usage:
   probe.py --covers          HEAD every cover in catalog.json
 """
 import collections
+import glob
 import concurrent.futures
 import json
 import os
@@ -269,6 +270,63 @@ def main():
     want_save_icons = "--save-icons" in raw_args
     want_gallery = "--gallery" in raw_args
     flags = {"--covers", "--save-covers", "--scan-scenes", "--scan-all", "--save-icons", "--gallery"}
+    if raw_args and raw_args[0] == "--page":
+        # fetch a single page + its same-origin scripts/css/images into out_dir/page
+        path = raw_args[1]
+        out_dir = os.environ.get("PROBE_OUT", "probe-out")
+        pdir = os.path.join(out_dir, "page")
+        os.makedirs(pdir, exist_ok=True)
+        st, data, final, headers, host = fetch_path(path)
+        print("page", path, st, len(data), headers.get("content-type"))
+        if st == 200:
+            open(os.path.join(pdir, "index.html"), "wb").write(data)
+            text = data.decode("utf-8", "replace")
+            refs = set(re.findall(r"""(?:src|href)=["']([^"']+)["']""", text))
+            refs |= set(re.findall(r"""(?:from\s*|import\s*\(\s*|import\s+)['"]([^'"]+)['"]""", text))
+            refs |= set(re.findall(r"""fetch\(\s*['"]([^'"]+)['"]""", text))
+            keep = []
+            for r in sorted(refs):
+                if r.startswith(("http", "//", "data:", "mailto:", "#")):
+                    if "/shared/" in r or "porashona" in r:
+                        keep.append(urllib.parse.urlparse(r).path)
+                    continue
+                if r.startswith("/") and not r.endswith("/"):
+                    keep.append(r.split("?")[0])
+                elif r.startswith(("./", "../")) and not r.endswith("/"):
+                    keep.append(urllib.parse.urlparse(urllib.parse.urljoin("https://x" + path.rsplit("/", 1)[0] + "/", r)).path)
+            queue = list(dict.fromkeys(keep))
+            seen = set()
+            while queue:
+                q = queue.pop(0)
+                if q in seen or ".." in q or len(seen) > 60:
+                    continue
+                seen.add(q)
+                st2, d2, f2, h2, ho2 = fetch_path(q)
+                print(" ", q, st2, len(d2))
+                if st2 != 200 or len(d2) > 4_000_000:
+                    continue
+                rel = q.lstrip("/")
+                dst = os.path.join(pdir, rel)
+                os.makedirs(os.path.dirname(dst), exist_ok=True)
+                open(dst, "wb").write(d2)
+                ct = h2.get("content-type", "")
+                if q.endswith((".js", ".mjs")) or "javascript" in ct:
+                    t2 = d2.decode("utf-8", "replace")
+                    for mm in re.finditer(r"""(?:from\s*|import\s*\(\s*|import\s+)['"]([^'"]+)['"]""", t2):
+                        v = mm.group(1)
+                        if v.startswith(("http", "data:", "blob:")) or v.startswith("#"):
+                            continue
+                        if v.startswith("/"):
+                            queue.append(v.split("?")[0])
+                        elif v.startswith("."):
+                            base = q.rsplit("/", 1)[0] + "/"
+                            queue.append(urllib.parse.urlparse(urllib.parse.urljoin("https://x" + base, v)).path)
+                    for mm in re.finditer(r"""fetch\(\s*['"`]([^'"`]+)['"`]""", t2):
+                        v = mm.group(1)
+                        if v.startswith("/") and "${" not in v:
+                            queue.append(v.split("?")[0])
+        print("page files:", len(glob.glob(pdir + "/**/*", recursive=True)))
+        return
     args = [a for a in raw_args if a not in flags]
     out_dir = os.environ.get("PROBE_OUT", "probe-out")
     os.makedirs(out_dir, exist_ok=True)

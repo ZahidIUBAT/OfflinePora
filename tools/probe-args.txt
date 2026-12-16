@@ -1,3 +1,2 @@
---covers
---save-covers
---save-icons
+--page
+/offline
