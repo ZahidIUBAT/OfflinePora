@@ -1,5 +1,3 @@
-tools/probe-out/
-
 # local build outputs
 .gradle/
 build/
