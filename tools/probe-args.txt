@@ -1,2 +1,9 @@
---page
-/offline
+--mainjs
+class-3/science/section-3/sushasthyer-jonno-khaddo
+class-3/science/section-7/pani
+class-1/math/section-3/shongkhya-1-theke-10
+class-7/math/section-10/sorboshomota-o-shodrishota
+class-8/science/section-12/mohakash-o-upogroho
+class-11/physics-2/section-4/choumbok-kriya
+class-11/physics-1/section-1/bhoutojogot-o-porimap
+class-3/bgs/section-5/mohadesh-o-mohashagor

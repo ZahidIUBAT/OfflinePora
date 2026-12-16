@@ -1,12 +1,12 @@
 /* Local @font-face set for offline lesson pages, generated from @fontsource 5.x (SIL OFL 1.1).
-   The app serves these from https://porashona.localhost/fonts/<file>. */
+   The app serves these from https://pora.local/fonts/<file>. */
 
 @font-face {
   font-family: 'Andika';
   font-style: normal;
   font-display: swap;
   font-weight: 400;
-  src: url(https://porashona.localhost/fonts/andika-latin-400-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/andika-latin-400-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -15,7 +15,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 700;
-  src: url(https://porashona.localhost/fonts/andika-latin-700-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/andika-latin-700-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -24,7 +24,7 @@
   font-style: italic;
   font-display: swap;
   font-weight: 400;
-  src: url(https://porashona.localhost/fonts/andika-latin-400-italic.woff2) format('woff2');
+  src: url(https://pora.local/fonts/andika-latin-400-italic.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -33,7 +33,7 @@
   font-style: italic;
   font-display: swap;
   font-weight: 700;
-  src: url(https://porashona.localhost/fonts/andika-latin-700-italic.woff2) format('woff2');
+  src: url(https://pora.local/fonts/andika-latin-700-italic.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -42,7 +42,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 500;
-  src: url(https://porashona.localhost/fonts/fredoka-latin-500-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/fredoka-latin-500-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -51,7 +51,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 600;
-  src: url(https://porashona.localhost/fonts/fredoka-latin-600-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/fredoka-latin-600-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -60,7 +60,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 700;
-  src: url(https://porashona.localhost/fonts/fredoka-latin-700-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/fredoka-latin-700-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -69,7 +69,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 400;
-  src: url(https://porashona.localhost/fonts/noto-sans-latin-400-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/noto-sans-latin-400-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -78,7 +78,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 600;
-  src: url(https://porashona.localhost/fonts/noto-sans-latin-600-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/noto-sans-latin-600-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -87,7 +87,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 700;
-  src: url(https://porashona.localhost/fonts/noto-sans-latin-700-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/noto-sans-latin-700-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -96,7 +96,7 @@
   font-style: italic;
   font-display: swap;
   font-weight: 400;
-  src: url(https://porashona.localhost/fonts/noto-sans-latin-400-italic.woff2) format('woff2');
+  src: url(https://pora.local/fonts/noto-sans-latin-400-italic.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -105,7 +105,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 600;
-  src: url(https://porashona.localhost/fonts/noto-serif-latin-600-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/noto-serif-latin-600-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -114,7 +114,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 700;
-  src: url(https://porashona.localhost/fonts/noto-serif-latin-700-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/noto-serif-latin-700-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -123,7 +123,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 500;
-  src: url(https://porashona.localhost/fonts/poppins-latin-500-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/poppins-latin-500-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -132,7 +132,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 600;
-  src: url(https://porashona.localhost/fonts/poppins-latin-600-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/poppins-latin-600-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -141,7 +141,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 700;
-  src: url(https://porashona.localhost/fonts/poppins-latin-700-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/poppins-latin-700-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -150,7 +150,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 400;
-  src: url(https://porashona.localhost/fonts/source-serif-4-latin-400-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/source-serif-4-latin-400-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -159,7 +159,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 600;
-  src: url(https://porashona.localhost/fonts/source-serif-4-latin-600-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/source-serif-4-latin-600-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -168,7 +168,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 700;
-  src: url(https://porashona.localhost/fonts/source-serif-4-latin-700-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/source-serif-4-latin-700-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -177,7 +177,7 @@
   font-style: italic;
   font-display: swap;
   font-weight: 400;
-  src: url(https://porashona.localhost/fonts/source-serif-4-latin-400-italic.woff2) format('woff2');
+  src: url(https://pora.local/fonts/source-serif-4-latin-400-italic.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -186,7 +186,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 400;
-  src: url(https://porashona.localhost/fonts/lora-latin-400-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/lora-latin-400-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -195,7 +195,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 600;
-  src: url(https://porashona.localhost/fonts/lora-latin-600-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/lora-latin-600-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -204,7 +204,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 700;
-  src: url(https://porashona.localhost/fonts/lora-latin-700-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/lora-latin-700-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -213,7 +213,7 @@
   font-style: italic;
   font-display: swap;
   font-weight: 400;
-  src: url(https://porashona.localhost/fonts/lora-latin-400-italic.woff2) format('woff2');
+  src: url(https://pora.local/fonts/lora-latin-400-italic.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -222,7 +222,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 500;
-  src: url(https://porashona.localhost/fonts/quicksand-latin-500-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/quicksand-latin-500-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -231,7 +231,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 600;
-  src: url(https://porashona.localhost/fonts/quicksand-latin-600-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/quicksand-latin-600-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -240,7 +240,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 700;
-  src: url(https://porashona.localhost/fonts/quicksand-latin-700-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/quicksand-latin-700-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -249,7 +249,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 600;
-  src: url(https://porashona.localhost/fonts/libre-franklin-latin-600-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/libre-franklin-latin-600-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -258,7 +258,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 700;
-  src: url(https://porashona.localhost/fonts/libre-franklin-latin-700-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/libre-franklin-latin-700-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -267,7 +267,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 800;
-  src: url(https://porashona.localhost/fonts/libre-franklin-latin-800-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/libre-franklin-latin-800-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -276,7 +276,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 400;
-  src: url(https://porashona.localhost/fonts/merriweather-latin-400-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/merriweather-latin-400-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -285,7 +285,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 700;
-  src: url(https://porashona.localhost/fonts/merriweather-latin-700-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/merriweather-latin-700-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -294,7 +294,7 @@
   font-style: italic;
   font-display: swap;
   font-weight: 400;
-  src: url(https://porashona.localhost/fonts/merriweather-latin-400-italic.woff2) format('woff2');
+  src: url(https://pora.local/fonts/merriweather-latin-400-italic.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -303,7 +303,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 400;
-  src: url(https://porashona.localhost/fonts/source-sans-3-latin-400-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/source-sans-3-latin-400-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -312,7 +312,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 600;
-  src: url(https://porashona.localhost/fonts/source-sans-3-latin-600-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/source-sans-3-latin-600-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -321,7 +321,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 700;
-  src: url(https://porashona.localhost/fonts/source-sans-3-latin-700-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/source-sans-3-latin-700-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -330,7 +330,7 @@
   font-style: italic;
   font-display: swap;
   font-weight: 400;
-  src: url(https://porashona.localhost/fonts/source-sans-3-latin-400-italic.woff2) format('woff2');
+  src: url(https://pora.local/fonts/source-sans-3-latin-400-italic.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -339,7 +339,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 500;
-  src: url(https://porashona.localhost/fonts/space-grotesk-latin-500-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/space-grotesk-latin-500-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -348,7 +348,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 600;
-  src: url(https://porashona.localhost/fonts/space-grotesk-latin-600-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/space-grotesk-latin-600-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -357,7 +357,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 700;
-  src: url(https://porashona.localhost/fonts/space-grotesk-latin-700-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/space-grotesk-latin-700-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -366,7 +366,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 400;
-  src: url(https://porashona.localhost/fonts/inter-latin-400-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/inter-latin-400-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -375,7 +375,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 500;
-  src: url(https://porashona.localhost/fonts/inter-latin-500-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/inter-latin-500-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -384,7 +384,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 600;
-  src: url(https://porashona.localhost/fonts/inter-latin-600-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/inter-latin-600-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -393,7 +393,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 700;
-  src: url(https://porashona.localhost/fonts/inter-latin-700-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/inter-latin-700-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -402,7 +402,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 600;
-  src: url(https://porashona.localhost/fonts/outfit-latin-600-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/outfit-latin-600-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -411,7 +411,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 700;
-  src: url(https://porashona.localhost/fonts/outfit-latin-700-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/outfit-latin-700-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -420,7 +420,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 800;
-  src: url(https://porashona.localhost/fonts/outfit-latin-800-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/outfit-latin-800-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -429,7 +429,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 500;
-  src: url(https://porashona.localhost/fonts/atma-bengali-500-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/atma-bengali-500-normal.woff2) format('woff2');
   unicode-range: U+0951-0952,U+0964-0965,U+0980-09FE,U+1CD0,U+1CD2,U+1CD5-1CD6,U+1CD8,U+1CE1,U+1CEA,U+1CED,U+1CF2,U+1CF5-1CF7,U+200C-200D,U+20B9,U+25CC,U+A8F1;
 }
 
@@ -438,7 +438,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 500;
-  src: url(https://porashona.localhost/fonts/atma-latin-500-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/atma-latin-500-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -447,7 +447,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 500;
-  src: url(https://porashona.localhost/fonts/baloo-da-2-bengali-500-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/baloo-da-2-bengali-500-normal.woff2) format('woff2');
   unicode-range: U+0951-0952,U+0964-0965,U+0980-09FE,U+1CD0,U+1CD2,U+1CD5-1CD6,U+1CD8,U+1CE1,U+1CEA,U+1CED,U+1CF2,U+1CF5-1CF7,U+200C-200D,U+20B9,U+25CC,U+A8F1;
 }
 
@@ -456,7 +456,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 500;
-  src: url(https://porashona.localhost/fonts/baloo-da-2-latin-500-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/baloo-da-2-latin-500-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -465,7 +465,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 400;
-  src: url(https://porashona.localhost/fonts/galada-bengali-400-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/galada-bengali-400-normal.woff2) format('woff2');
   unicode-range: U+0951-0952,U+0964-0965,U+0980-09FE,U+1CD0,U+1CD2,U+1CD5-1CD6,U+1CD8,U+1CE1,U+1CEA,U+1CED,U+1CF2,U+1CF5-1CF7,U+200C-200D,U+20B9,U+25CC,U+A8F1;
 }
 
@@ -474,7 +474,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 400;
-  src: url(https://porashona.localhost/fonts/galada-latin-400-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/galada-latin-400-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -483,7 +483,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 400;
-  src: url(https://porashona.localhost/fonts/hind-siliguri-bengali-400-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/hind-siliguri-bengali-400-normal.woff2) format('woff2');
   unicode-range: U+0951-0952,U+0964-0965,U+0980-09FE,U+1CD0,U+1CD2,U+1CD5-1CD6,U+1CD8,U+1CE1,U+1CEA,U+1CED,U+1CF2,U+1CF5-1CF7,U+200C-200D,U+20B9,U+25CC,U+A8F1;
 }
 
@@ -492,7 +492,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 400;
-  src: url(https://porashona.localhost/fonts/hind-siliguri-latin-400-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/hind-siliguri-latin-400-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -501,7 +501,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 700;
-  src: url(https://porashona.localhost/fonts/hind-siliguri-bengali-700-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/hind-siliguri-bengali-700-normal.woff2) format('woff2');
   unicode-range: U+0951-0952,U+0964-0965,U+0980-09FE,U+1CD0,U+1CD2,U+1CD5-1CD6,U+1CD8,U+1CE1,U+1CEA,U+1CED,U+1CF2,U+1CF5-1CF7,U+200C-200D,U+20B9,U+25CC,U+A8F1;
 }
 
@@ -510,7 +510,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 700;
-  src: url(https://porashona.localhost/fonts/hind-siliguri-latin-700-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/hind-siliguri-latin-700-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -519,7 +519,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 400;
-  src: url(https://porashona.localhost/fonts/tiro-bangla-bengali-400-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/tiro-bangla-bengali-400-normal.woff2) format('woff2');
   unicode-range: U+0951-0952,U+0964-0965,U+0980-09FE,U+1CD0,U+1CD2,U+1CD5-1CD6,U+1CD8,U+1CE1,U+1CEA,U+1CED,U+1CF2,U+1CF5-1CF7,U+200C-200D,U+20B9,U+25CC,U+A8F1;
 }
 
@@ -528,7 +528,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 400;
-  src: url(https://porashona.localhost/fonts/tiro-bangla-latin-400-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/tiro-bangla-latin-400-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
@@ -537,7 +537,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 400;
-  src: url(https://porashona.localhost/fonts/noto-serif-bengali-bengali-400-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/noto-serif-bengali-bengali-400-normal.woff2) format('woff2');
   unicode-range: U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0, U+1CD2, U+1CD5-1CD6, U+1CD8, U+1CE1, U+1CEA, U+1CED, U+1CF2, U+1CF5-1CF7, U+200C-200D, U+20B9, U+25CC, U+A8F1;
 }
 
@@ -546,7 +546,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 400;
-  src: url(https://porashona.localhost/fonts/noto-serif-bengali-latin-400-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/noto-serif-bengali-latin-400-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
@@ -555,7 +555,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 500;
-  src: url(https://porashona.localhost/fonts/noto-serif-bengali-bengali-500-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/noto-serif-bengali-bengali-500-normal.woff2) format('woff2');
   unicode-range: U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0, U+1CD2, U+1CD5-1CD6, U+1CD8, U+1CE1, U+1CEA, U+1CED, U+1CF2, U+1CF5-1CF7, U+200C-200D, U+20B9, U+25CC, U+A8F1;
 }
 
@@ -564,7 +564,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 500;
-  src: url(https://porashona.localhost/fonts/noto-serif-bengali-latin-500-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/noto-serif-bengali-latin-500-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
@@ -573,7 +573,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 600;
-  src: url(https://porashona.localhost/fonts/noto-serif-bengali-bengali-600-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/noto-serif-bengali-bengali-600-normal.woff2) format('woff2');
   unicode-range: U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0, U+1CD2, U+1CD5-1CD6, U+1CD8, U+1CE1, U+1CEA, U+1CED, U+1CF2, U+1CF5-1CF7, U+200C-200D, U+20B9, U+25CC, U+A8F1;
 }
 
@@ -582,7 +582,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 600;
-  src: url(https://porashona.localhost/fonts/noto-serif-bengali-latin-600-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/noto-serif-bengali-latin-600-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
@@ -591,7 +591,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 700;
-  src: url(https://porashona.localhost/fonts/noto-serif-bengali-bengali-700-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/noto-serif-bengali-bengali-700-normal.woff2) format('woff2');
   unicode-range: U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0, U+1CD2, U+1CD5-1CD6, U+1CD8, U+1CE1, U+1CEA, U+1CED, U+1CF2, U+1CF5-1CF7, U+200C-200D, U+20B9, U+25CC, U+A8F1;
 }
 
@@ -600,7 +600,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 700;
-  src: url(https://porashona.localhost/fonts/noto-serif-bengali-latin-700-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/noto-serif-bengali-latin-700-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
@@ -609,7 +609,7 @@
   font-style: normal;
   font-display: swap;
   font-weight: 800;
-  src: url(https://porashona.localhost/fonts/noto-serif-bengali-bengali-800-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/noto-serif-bengali-bengali-800-normal.woff2) format('woff2');
   unicode-range: U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0, U+1CD2, U+1CD5-1CD6, U+1CD8, U+1CE1, U+1CEA, U+1CED, U+1CF2, U+1CF5-1CF7, U+200C-200D, U+20B9, U+25CC, U+A8F1;
 }
 
@@ -618,6 +618,6 @@
   font-style: normal;
   font-display: swap;
   font-weight: 800;
-  src: url(https://porashona.localhost/fonts/noto-serif-bengali-latin-800-normal.woff2) format('woff2');
+  src: url(https://pora.local/fonts/noto-serif-bengali-latin-800-normal.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }

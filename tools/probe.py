@@ -270,6 +270,43 @@ def main():
     want_save_icons = "--save-icons" in raw_args
     want_gallery = "--gallery" in raw_args
     flags = {"--covers", "--save-covers", "--scan-scenes", "--scan-all", "--save-icons", "--gallery"}
+    if raw_args and raw_args[0] == "--mainjs":
+        # fetch only assets/main.js (+ sibling assets referenced by static imports) for listed chapter keys
+        keys = raw_args[1:]
+        out_dir = os.environ.get("PROBE_OUT", "probe-out")
+        mdir = os.path.join(out_dir, "mainjs")
+        os.makedirs(mdir, exist_ok=True)
+        def one(k):
+            m = re.match(r"class-(\d+)/([^/]+)/section-(\d+)/([^/]+)$", k)
+            cls, book = int(m.group(1)), m.group(2)
+            voc = is_vocational(catalog, cls, book)
+            h = CDN if voc else SITE
+            res = {}
+            st, data, final, headers, host = fetch_path(f"/book/{k}/assets/main.js", h)
+            res["main"] = (st, len(data))
+            if st == 200:
+                txt = data.decode("utf-8", "replace")
+                head = txt[:1500]
+                res["head"] = head
+                opens = []
+                for mm in re.finditer(r"whenVisible\(\s*\$\(['"]#([a-z0-9_-]+)['"]\)", txt):
+                    opens.append(mm.group(1))
+                res["whenVisible"] = opens
+                res["dynamic"] = re.findall(r"import\((['"])([^'"]+)\1\)", txt)
+                res["static"] = re.findall(r"^import\s+(?:[^'\"]+from\s+)?(['\"])([^'\"]+)\1", txt, re.M)
+                res["timeout_callbacks"] = len(re.findall(r"import\(['"]\./", txt))
+                for name in ("art.js", "draw.js", "geo.js", "scene3d.js", "cell3d.js", "pics.js", "data.js", "voice.js", "scene.js"):
+                    if name in txt:
+                        idx = txt.find(name)
+                        res.setdefault("ctx_" + name, txt[max(0, idx - 120):idx + 60].replace("\n", " "))
+            return k, res
+        out = {}
+        with concurrent.futures.ThreadPoolExecutor(8) as ex:
+            for k, r in ex.map(one, keys):
+                out[k] = r
+        json.dump(out, open(os.path.join(mdir, "main.json"), "w"), ensure_ascii=False, indent=1)
+        print("fetched", len(out))
+        return
     if raw_args and raw_args[0] == "--page":
         # fetch a single page + its same-origin scripts/css/images into out_dir/page
         path = raw_args[1]

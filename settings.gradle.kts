@@ -16,7 +16,8 @@ dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
         google()
-        // Google's mirror of Maven Central first: shared CI runner IPs get 429s from repo.maven.apache.org.
+        // Google's mirror of Maven Central, first on purpose: shared CI runner IPs
+        // are rate-limited by repo.maven.apache.org with a 429.
         maven("https://maven-central.storage-download.googleapis.com/maven2/") {
             name = "MavenCentralMirror"
         }
