@@ -39,9 +39,7 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateMapOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -55,7 +53,7 @@ import androidx.compose.ui.unit.dp
 import com.zahidiubat.offlinepora.AppController
 import com.zahidiubat.offlinepora.core.BookInfo
 import com.zahidiubat.offlinepora.core.ChapterInfo
-import com.zahidiubat.offlinepora.data.DownloadMode
+import com.zahidiubat.offlinepora.core.tr
 import kotlinx.coroutines.launch
 
 /** A book's page: cover header, whole-book download, and the chapter list. */
@@ -96,12 +94,13 @@ fun BookScreen(
                 verticalAlignment = Alignment.CenterVertically,
             ) {
                 IconButton(onClick = onBack) {
-                    Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "ফিরে যাও", tint = PoraColors.Ink)
+                    Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = tr("ফিরে যাও", "Go back"), tint = PoraColors.Ink)
                 }
                 Column(modifier = Modifier.weight(1f)) {
-                    Text(book.title, style = MaterialTheme.typography.titleLarge, color = PoraColors.Ink, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                    Text(bookTitle(controller, book), style = MaterialTheme.typography.titleLarge, color = PoraColors.Ink, maxLines = 1, overflow = TextOverflow.Ellipsis)
                     Text(
-                        "${toBn(chapters.size)} অধ্যায়" + if (installedCount > 0) " · ${toBn(installedCount)} নামানো" else "",
+                        tr("${toBn(chapters.size)} অধ্যায়", "${toBn(chapters.size)} chapters") +
+                            if (installedCount > 0) tr(" · ${toBn(installedCount)} নামানো", " · ${toBn(installedCount)} downloaded") else "",
                         style = MaterialTheme.typography.bodySmall,
                         color = PoraColors.Ink2,
                     )
@@ -120,21 +119,21 @@ fun BookScreen(
                         BookCover(controller, book, width = 96.dp)
                         Spacer(Modifier.width(14.dp))
                         Column(modifier = Modifier.weight(1f)) {
-                            Text(book.title, style = MaterialTheme.typography.headlineSmall, color = PoraColors.Ink)
+                            Text(bookTitle(controller, book), style = MaterialTheme.typography.headlineSmall, color = PoraColors.Ink)
                             Spacer(Modifier.height(4.dp))
                             Text(
                                 text = when {
-                                    allInstalled -> "পুরো বই অফলাইনে আছে"
-                                    installedCount > 0 -> "${toBn(installedCount)}/${toBn(chapters.size)} অধ্যায় নামানো"
-                                    else -> "পুরো বই নামাতে পারো — ভিডিও সহ বা ছাড়া"
+                                    allInstalled -> tr("পুরো বই অফলাইনে আছে", "The whole book is available offline")
+                                    installedCount > 0 -> tr("${toBn(installedCount)}/${toBn(chapters.size)} অধ্যায় নামানো", "${toBn(installedCount)}/${toBn(chapters.size)} chapters downloaded")
+                                    else -> tr("পুরো বই নামাতে পারো — অ্যানিমেটেড বা শুধু টেক্সট", "Download the whole book — animated or text only")
                                 },
                                 style = MaterialTheme.typography.bodyMedium,
                                 color = if (allInstalled) PoraColors.Leaf else PoraColors.Ink2,
                             )
                             Spacer(Modifier.height(8.dp))
                             Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                                StatPill("ভিডিও ছাড়া ≈ ${formatMb(totalPlain)}", PoraColors.Ink2, PoraColors.Paper)
-                                StatPill("ভিডিও সহ ≈ ${formatMb(totalVideo)}", PoraColors.AccentDeep, PoraColors.GoldSoft)
+                                StatPill(tr("শুধু টেক্সট ≈ ${formatMb(totalPlain)}", "Text only ≈ ${formatMb(totalPlain)}"), PoraColors.Ink2, PoraColors.Paper)
+                                StatPill(tr("অ্যানিমেটেড ≈ ${formatMb(totalVideo)}", "Animated ≈ ${formatMb(totalVideo)}"), PoraColors.AccentDeep, PoraColors.GoldSoft)
                             }
                         }
                     }
@@ -149,7 +148,7 @@ fun BookScreen(
                                 ) {
                                     Icon(Icons.Filled.PlayCircle, null, modifier = Modifier.size(18.dp))
                                     Spacer(Modifier.width(6.dp))
-                                    Text("পড়া শুরু করো")
+                                    Text(tr("পড়া শুরু করো", "Start reading"))
                                 }
                                 Button(
                                     onClick = { confirmDeleteAll = true },
@@ -157,7 +156,7 @@ fun BookScreen(
                                 ) {
                                     Icon(Icons.Filled.DeleteOutline, null, modifier = Modifier.size(18.dp))
                                     Spacer(Modifier.width(4.dp))
-                                    Text("মুছো")
+                                    Text(tr("মুছো", "Delete"))
                                 }
                             }
                         } else {
@@ -170,7 +169,7 @@ fun BookScreen(
                             ) {
                                 Icon(Icons.Filled.Download, null, modifier = Modifier.size(18.dp))
                                 Spacer(Modifier.width(6.dp))
-                                Text("পুরো বই নামাও (${toBn(chapters.size)} অধ্যায়)")
+                                Text(tr("পুরো বই নামাও (${toBn(chapters.size)} অধ্যায়)", "Download the whole book (${toBn(chapters.size)} chapters)"))
                             }
                             Spacer(Modifier.height(8.dp))
                             ModeChooser(selected = mode, onSelect = { mode = it })
@@ -251,7 +250,7 @@ fun BookScreen(
                         ) {
                             if (meta != null) {
                                 Text(
-                                    "ভিডিও ছাড়া ≈ ${formatMb(meta.plainMb)} · ভিডিও সহ ≈ ${formatMb(meta.videoMb)}",
+                                    tr("শুধু টেক্সট ≈ ${formatMb(meta.plainMb)} · অ্যানিমেটেড ≈ ${formatMb(meta.videoMb)}", "Text only ≈ ${formatMb(meta.plainMb)} · Animated ≈ ${formatMb(meta.videoMb)}"),
                                     style = MaterialTheme.typography.labelSmall,
                                     color = PoraColors.Ink3,
                                 )
@@ -271,7 +270,7 @@ fun BookScreen(
                                         ) {
                                             Icon(Icons.Filled.PlayCircle, null, modifier = Modifier.size(16.dp))
                                             Spacer(Modifier.width(5.dp))
-                                            Text("পড়ো")
+                                            Text(tr("পড়ো", "Read"))
                                         }
                                         Button(
                                             onClick = { sheetChapter = ch },
@@ -284,7 +283,7 @@ fun BookScreen(
                                         ) {
                                             Icon(Icons.Filled.DownloadDone, null, modifier = Modifier.size(16.dp))
                                             Spacer(Modifier.width(5.dp))
-                                            Text("নামানো আছে")
+                                            Text(tr("নামানো আছে", "Downloaded"))
                                         }
                                     } else {
                                         // Reading is offline-only: a chapter has to be downloaded before it can open.
@@ -299,7 +298,7 @@ fun BookScreen(
                                         ) {
                                             Icon(Icons.Filled.Download, null, modifier = Modifier.size(16.dp))
                                             Spacer(Modifier.width(5.dp))
-                                            Text(if (progress != null) "নামছে…" else "নামাও")
+                                            Text(if (progress != null) tr("নামছে…", "Downloading…") else tr("নামাও", "Download"))
                                         }
                                     }
                                 }
@@ -307,7 +306,7 @@ fun BookScreen(
                             if (progress != null) {
                                 Spacer(Modifier.height(6.dp))
                                 Text(
-                                    "নামছে… ${toBn((progress.fraction * 100).toInt())}%  ${formatBytes(progress.bytes)}",
+                                    tr("নামছে… ${toBn((progress.fraction * 100).toInt())}%  ${formatBytes(progress.bytes)}", "Downloading… ${toBn((progress.fraction * 100).toInt())}%  ${formatBytes(progress.bytes)}"),
                                     style = MaterialTheme.typography.labelSmall,
                                     color = PoraColors.AccentDeep,
                                 )
@@ -331,13 +330,16 @@ fun BookScreen(
                     .navigationBarsPadding()
                     .padding(horizontal = 18.dp, vertical = 4.dp),
             ) {
-                Text("অধ্যায় ${toBn(target.n)}", style = MaterialTheme.typography.labelLarge, color = PoraColors.Ink3)
+                Text(tr("অধ্যায় ${toBn(target.n)}", "Chapter ${toBn(target.n)}"), style = MaterialTheme.typography.labelLarge, color = PoraColors.Ink3)
                 Spacer(Modifier.height(2.dp))
                 Text(target.title, style = MaterialTheme.typography.titleLarge, color = PoraColors.Ink)
                 Spacer(Modifier.height(14.dp))
                 if (installed != null) {
                     Text(
-                        "নামানো আছে · ${formatBytes(installed.bytes)} · ${if (installed.mode == DownloadMode.VIDEO) "ভিডিও সহ" else "ভিডিও ছাড়া"}",
+                        tr(
+                            "নামানো আছে · ${formatBytes(installed.bytes)} · ${modeLabel(installed.mode)}",
+                            "Downloaded · ${formatBytes(installed.bytes)} · ${modeLabel(installed.mode)}",
+                        ),
                         style = MaterialTheme.typography.bodyMedium,
                         color = PoraColors.Leaf,
                     )
@@ -350,7 +352,7 @@ fun BookScreen(
                             },
                             colors = ButtonDefaults.buttonColors(containerColor = PoraColors.Ink, contentColor = Color.White),
                             modifier = Modifier.weight(1f),
-                        ) { Text("পড়া শুরু করো") }
+                        ) { Text(tr("পড়া শুরু করো", "Start reading")) }
                         Button(
                             onClick = {
                                 controller.deleteChapter(target.key)
@@ -358,7 +360,7 @@ fun BookScreen(
                             },
                             colors = ButtonDefaults.buttonColors(containerColor = PoraColors.RedSoft, contentColor = PoraColors.Red),
                             modifier = Modifier.weight(1f),
-                        ) { Text("মুছে ফেলো") }
+                        ) { Text(tr("মুছে ফেলো", "Delete")) }
                     }
                     Spacer(Modifier.height(8.dp))
                     TextButton(
@@ -367,15 +369,15 @@ fun BookScreen(
                             scope.launch { sheetState.hide() }
                         },
                         modifier = Modifier.fillMaxWidth(),
-                    ) { Text("বন্ধ করো") }
+                    ) { Text(tr("বন্ধ করো", "Close")) }
                 } else {
-                    Text("কীভাবে নামাবে?", style = MaterialTheme.typography.titleMedium, color = PoraColors.Ink)
+                    Text(tr("কীভাবে নামাবে?", "How should it download?"), style = MaterialTheme.typography.titleMedium, color = PoraColors.Ink)
                     Spacer(Modifier.height(8.dp))
                     ModeChooser(selected = mode, onSelect = { mode = it })
                     if (meta != null) {
                         Spacer(Modifier.height(10.dp))
                         Text(
-                            "আকার: ভিডিও ছাড়া ≈ ${formatMb(meta.plainMb)} · ভিডিও সহ ≈ ${formatMb(meta.videoMb)}",
+                            tr("আকার: শুধু টেক্সট ≈ ${formatMb(meta.plainMb)} · অ্যানিমেটেড ≈ ${formatMb(meta.videoMb)}", "Size: text only ≈ ${formatMb(meta.plainMb)} · animated ≈ ${formatMb(meta.videoMb)}"),
                             style = MaterialTheme.typography.bodySmall,
                             color = PoraColors.Ink2,
                         )
@@ -392,13 +394,13 @@ fun BookScreen(
                     ) {
                         Icon(Icons.Filled.Download, null, modifier = Modifier.size(18.dp))
                         Spacer(Modifier.width(6.dp))
-                        Text("নামাও")
+                        Text(tr("নামাও", "Download"))
                     }
                     Spacer(Modifier.height(6.dp))
                     TextButton(
                         onClick = { sheetChapter = null },
                         modifier = Modifier.fillMaxWidth(),
-                    ) { Text("বাতিল") }
+                    ) { Text(tr("বাতিল", "Cancel")) }
                 }
                 Spacer(Modifier.height(10.dp))
             }
@@ -408,16 +410,23 @@ fun BookScreen(
     if (confirmDeleteAll) {
         AlertDialog(
             onDismissRequest = { confirmDeleteAll = false },
-            title = { Text("পুরো বই মুছে ফেলবে?") },
-            text = { Text("${toBn(chapters.size)}টি অধ্যায়ের নামানো ফাইল মুছে যাবে। পরে আবার নামাতে পারবে।") },
+            title = { Text(tr("পুরো বই মুছে ফেলবে?", "Delete the whole book?")) },
+            text = {
+                Text(
+                    tr(
+                        "${toBn(chapters.size)}টি অধ্যায়ের নামানো ফাইল মুছে যাবে। পরে আবার নামাতে পারবে।",
+                        "The downloaded files of ${toBn(chapters.size)} chapters will be removed. You can download them again later.",
+                    )
+                )
+            },
             confirmButton = {
                 TextButton(onClick = {
                     chapters.forEach { controller.deleteChapter(it.key) }
                     confirmDeleteAll = false
-                }) { Text("মুছো", color = PoraColors.Red) }
+                }) { Text(tr("মুছো", "Delete"), color = PoraColors.Red) }
             },
             dismissButton = {
-                TextButton(onClick = { confirmDeleteAll = false }) { Text("থাক") }
+                TextButton(onClick = { confirmDeleteAll = false }) { Text(tr("থাক", "Keep")) }
             },
         )
     }

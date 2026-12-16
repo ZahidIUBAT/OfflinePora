@@ -1,0 +1,205 @@
+C	1	Class 1
+C	2	Class 2
+C	3	Class 3
+C	4	Class 4
+C	5	Class 5
+C	6	Class 6
+C	7	Class 7
+C	8	Class 8
+C	9	Class 9–10
+C	11	Class 11–12
+B	0	Primary Mathematics
+B	1	English For Today
+B	2	Primary Mathematics
+B	3	English For Today
+B	4	Primary Mathematics
+B	5	Primary Science
+B	6	Bangladesh and World Studies
+B	7	English For Today
+B	8	Primary Mathematics
+B	9	Primary Science
+B	10	Bangladesh and World Studies
+B	11	English For Today
+B	12	Primary Mathematics
+B	13	Primary Science
+B	14	Bangladesh and World Studies
+B	15	English For Today
+B	16	Mathematics
+B	17	Science
+B	18	Information and Communication Technology
+B	19	Agriculture Studies
+B	20	English For Today
+B	21	Vocational Engineering Education-1
+B	22	Mathematics
+B	23	Information And Communication Technology
+B	24	Science
+B	25	Agriculture Studies
+B	26	Mathematics
+B	27	Science
+B	28	Information and Communication Technology
+B	29	Agriculture Studies
+B	30	English For Today
+B	31	Vocational Engineering Education-2
+B	32	Mathematics
+B	33	Information And Communication Technology
+B	34	Science
+B	35	Agriculture Studies
+B	36	Mathematics
+B	37	Science
+B	38	Information and Communication Technology
+B	39	Agriculture Studies
+B	40	English For Today
+B	41	Mathematics
+B	42	Information And Communication Technology
+B	43	Science
+B	44	Agriculture Studies
+B	45	Mathematics
+B	46	Higher Mathematics
+B	47	Science
+B	48	Physics
+B	49	Chemistry
+B	50	Biology
+B	51	Information and Communication Technology
+B	52	Agriculture Studies
+B	53	Accounting
+B	54	Finance and Banking
+B	55	Economics
+B	56	Geography and Environment
+B	57	English For Today
+B	58	Agro-based Food-1
+B	59	Agro-based Food-2
+B	60	Building Maintenance-1
+B	61	Building Maintenance-2
+B	62	General Electronics-1
+B	63	General Electronics-2
+B	64	Wood Working-1
+B	65	Wood Working-2
+B	66	Automobile and Electric Basics-1
+B	67	Automobile and Electric Basics-2
+B	68	IT Support and IoT Basics-1
+B	69	IT Support and IoT Basics-2
+B	70	Civil Construction and Safety-1
+B	71	Civil Construction and Safety-2
+B	72	Mechanical Drafting with CAD-1
+B	73	Mechanical Drafting with CAD-2
+B	74	Civil Drafting with CAD-1
+B	75	Civil Drafting with CAD-2
+B	76	Apparel Manufacturing Basics-1
+B	77	Apparel Manufacturing Basics-2
+B	78	Dyeing, Printing and Finishing-1
+B	79	Dyeing, Printing and Finishing-2
+B	80	Electrical Maintenance Works-1
+B	81	Electrical Maintenance Works-2
+B	82	Farm Machinery-1
+B	83	Farm Machinery-2
+B	84	Fish Culture and Breeding-1
+B	85	Fish Culture and Breeding-2
+B	86	Food Processing and Preservation-1
+B	87	Food Processing and Preservation-2
+B	88	General Mechanics-1
+B	89	General Mechanics-2
+B	90	Livestock Rearing and Farming-1
+B	91	Livestock Rearing and Farming-2
+B	92	Machine Operation Basics-1
+B	93	Machine Operation Basics-2
+B	94	Poultry Rearing and Farming-1
+B	95	Poultry Rearing and Farming-2
+B	96	Patient Care Technique-1
+B	97	Patient Care Technique-2
+B	98	General Electrical Works-1
+B	99	General Electrical Works-2
+B	100	Plumbing and Pipe Fittings-1
+B	101	Plumbing and Pipe Fittings-2
+B	102	Refrigeration and Air Conditioning-1
+B	103	Refrigeration and Air Conditioning-2
+B	104	Fruit and Vegetable Cultivation-1
+B	105	Fruit and Vegetable Cultivation-2
+B	106	Weaving-1
+B	107	Weaving-2
+B	108	Welding and Fabrication-1
+B	109	Welding and Fabrication-2
+B	110	Architectural Drafting with CAD-1
+B	111	Architectural Drafting with CAD-2
+B	112	Knitting-1
+B	113	Knitting-2
+B	114	Shrimp Culture and Breeding-1
+B	115	Shrimp Culture and Breeding-2
+B	116	Engineering Drawing
+B	117	Computer Application-1
+B	118	Agro-based Food-3
+B	119	Agro-based Food-4
+B	120	Building Maintenance-3
+B	121	Building Maintenance-4
+B	122	General Electronics-3
+B	123	General Electronics-4
+B	124	Wood Working-3
+B	125	Wood Working-4
+B	126	Automobile and Electric Basics-3
+B	127	Automobile and Electric Basics-4
+B	128	IT Support and IoT Basics-3
+B	129	IT Support and IoT Basics-4
+B	130	Civil Construction and Safety-3
+B	131	Civil Construction and Safety-4
+B	132	Mechanical Drafting with CAD-3
+B	133	Mechanical Drafting with CAD-4
+B	134	Civil Drafting with CAD-3
+B	135	Civil Drafting with CAD-4
+B	136	Apparel Manufacturing Basics-3
+B	137	Apparel Manufacturing Basics-4
+B	138	Dyeing, Printing and Finishing-3
+B	139	Dyeing, Printing and Finishing-4
+B	140	Electrical Maintenance Works-3
+B	141	Electrical Maintenance Works-4
+B	142	Farm Machinery-3
+B	143	Farm Machinery-4
+B	144	Fish Culture and Breeding-3
+B	145	Fish Culture and Breeding-4
+B	146	Food Processing and Preservation-3
+B	147	Food Processing and Preservation-4
+B	148	General Mechanics-3
+B	149	General Mechanics-4
+B	150	Livestock Rearing and Farming-3
+B	151	Livestock Rearing and Farming-4
+B	152	Machine Operation Basics-3
+B	153	Machine Operation Basics-4
+B	154	Poultry Rearing and Farming-3
+B	155	Poultry Rearing and Farming-4
+B	156	Patient Care Technique-3
+B	157	Patient Care Technique-4
+B	158	General Electrical Works-3
+B	159	General Electrical Works-4
+B	160	Plumbing and Pipe Fittings-3
+B	161	Plumbing and Pipe Fittings-4
+B	162	Refrigeration and Air Conditioning-3
+B	163	Refrigeration and Air Conditioning-4
+B	164	Fruit and Vegetable Cultivation-3
+B	165	Fruit and Vegetable Cultivation-4
+B	166	Weaving-3
+B	167	Weaving-4
+B	168	Welding and Fabrication-3
+B	169	Welding and Fabrication-4
+B	170	Architectural Drafting with CAD-3
+B	171	Architectural Drafting with CAD-4
+B	172	Knitting-3
+B	173	Knitting-4
+B	174	Shrimp Culture and Breeding-3
+B	175	Self-employment and Entrepreneurship
+B	176	Computer Application-2
+B	177	Shrimp Culture and Breeding-4
+B	178	Mathematics
+B	179	Information And Communication Technology
+B	180	Science
+B	181	Physics
+B	182	Chemistry
+B	183	Biology
+B	184	Higher Mathematics
+B	185	Geography and Environment
+B	186	Economics
+B	187	Agriculture Studies
+B	188	Accounting
+B	189	Finance and Banking
+B	190	Physics 1st Paper
+B	191	Chemistry 1st Paper
+B	192	Chemistry 2nd Paper
+B	193	Physics 2nd Paper
+B	194	Information and Communication Technology

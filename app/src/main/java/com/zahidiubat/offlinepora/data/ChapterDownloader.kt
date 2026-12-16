@@ -3,10 +3,12 @@ package com.zahidiubat.offlinepora.data
 import com.zahidiubat.offlinepora.core.Catalog
 import com.zahidiubat.offlinepora.core.RefExtractor
 import com.zahidiubat.offlinepora.core.SitePaths
+import com.zahidiubat.offlinepora.core.tr
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.coroutineScope
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
 import java.security.MessageDigest
 
@@ -35,8 +37,12 @@ sealed interface ChapterResult {
  * Shared site files (/shared/js/lesson-kit.js, /shared/css/base.css, icons …) are not copied
  * per chapter: the APK bundles them under assets/web and the reader serves them from there.
  *
- * "With video" downloads the optional scene module and the narration clips in assets/audio/;
- * "without video" skips scene.js, *.mp4, *.webm and assets/audio/.
+ * "Animated" (VIDEO) downloads the optional scene module and the narration clips in assets/audio/;
+ * "text only" (PLAIN) skips scene.js, *.mp4, *.webm and assets/audio/.
+ *
+ * A chapter only counts as downloaded when **every** lesson page (and main.js + style.css)
+ * landed on disk: transient network failures are retried, and if something still could not be
+ * fetched the chapter is reported as failed instead of leaving gaps the reader cannot open.
  */
 class ChapterDownloader(
     private val store: ChapterStore,
@@ -54,14 +60,14 @@ class ChapterDownloader(
         onProgress: (DownloadProgress) -> Unit = {},
     ): ChapterResult = withContext(Dispatchers.IO) {
         val chapter = catalog.chapterByKey[key]
-            ?: return@withContext ChapterResult.Failed(key, "অধ্যায়টি ক্যাটালগে নেই")
-        if (!chapter.ready) return@withContext ChapterResult.Failed(key, "অধ্যায়টি এখনো প্রস্তুত নয়")
+            ?: return@withContext ChapterResult.Failed(key, tr("অধ্যায়টি ক্যাটালগে নেই", "This chapter is not in the catalog"))
+        if (!chapter.ready) return@withContext ChapterResult.Failed(key, tr("অধ্যায়টি এখনো প্রস্তুত নয়", "This chapter is not ready yet"))
 
         val book = catalog.bookByIndex[chapter.bookIndex]
         val vocational = book?.vocational == true
         val chapterDir = chapter.chapterPath // /book/<key>
         val parts = partsProvider(key)
-        if (parts.isEmpty()) return@withContext ChapterResult.Failed(key, "অধ্যায়ের অংশের তালিকা নেই")
+        if (parts.isEmpty()) return@withContext ChapterResult.Failed(key, tr("অধ্যায়ের অংশের তালিকা নেই", "This chapter has no part list"))
 
         val chapterFiles = LinkedHashMap<String, ChapterFile>()
         val queued = HashSet<String>()
@@ -82,6 +88,10 @@ class ChapterDownloader(
             totalExpected++
         }
 
+        // The pages and the two files every lesson page loads are mandatory: they must be
+        // present afterwards or the chapter is not usable offline.
+        val partPaths = parts.map { "$chapterDir/lesson/$it" }
+        val mandatory = (partPaths + "$chapterDir/assets/main.js" + "$chapterDir/assets/style.css").toSet()
         parts.forEach { enqueue("$chapterDir/lesson/$it") }
         enqueue("$chapterDir/assets/main.js")
         enqueue("$chapterDir/assets/style.css")
@@ -91,15 +101,26 @@ class ChapterDownloader(
         store.delete(key)
         store.dir(key).mkdirs()
 
+        suspend fun fetchWithRetry(path: String): FetchResult {
+            val preferCdn = Site.preferCdn(path, vocational)
+            val attempts = if (path in mandatory) 3 else 2
+            var res = Net.fetchSitePath(path, preferCdn)
+            var attempt = 1
+            while (res.status != 200 && attempt < attempts) {
+                // One short pause before retrying: usually a flaky mobile connection.
+                delay(350L * attempt)
+                res = Net.fetchSitePath(path, preferCdn)
+                attempt++
+            }
+            return res
+        }
+
         while (queue.isNotEmpty()) {
             val batch = ArrayList<String>(BATCH)
             while (queue.isNotEmpty() && batch.size < BATCH) batch.add(queue.removeFirst())
             val results = coroutineScope {
                 batch.map { path ->
-                    async(Dispatchers.IO) {
-                        val preferCdn = Site.preferCdn(path, vocational)
-                        path to Net.fetchSitePath(path, preferCdn)
-                    }
+                    async(Dispatchers.IO) { path to fetchWithRetry(path) }
                 }.awaitAll()
             }
             for ((path, res) in results) {
@@ -119,19 +140,30 @@ class ChapterDownloader(
                         for (ref in RefExtractor.sitePaths(kind, path, text)) enqueue(ref)
                     }
                 } else if (res.status == 0) {
-                    lastError = "ইন্টারনেট সংযোগ নেই"
+                    lastError = tr("ইন্টারনেট সংযোগ নেই", "No internet connection")
                 }
                 onProgress(DownloadProgress(key, done, maxOf(totalExpected, done + queue.size), bytes, path))
             }
         }
 
+        // Did every mandatory file make it? A chapter with a hole would show the reader's
+        // "this part was not downloaded" page — report the failure instead of hiding it.
+        val missingMandatory = mandatory.count { p ->
+            val rel = p.substring(chapterDir.length + 1)
+            !chapterFiles.containsKey(rel)
+        }
         val lessonsOk = chapterFiles.keys.count { it.startsWith("lesson/") }
-        if (lessonsOk == 0) {
+        if (lessonsOk == 0 || missingMandatory > 0) {
             store.delete(key)
-            return@withContext ChapterResult.Failed(
-                key,
-                if (lastError.isNotEmpty()) lastError else "পাঠের পাতা নামানো যায়নি — ইন্টারনেট সংযোগ দেখুন",
-            )
+            val message = if (lessonsOk == 0 && lastError.isNotEmpty()) {
+                lastError
+            } else {
+                tr(
+                    "কিছু অংশ নামানো যায়নি — ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করো",
+                    "Some parts could not be downloaded — check your internet connection and try again",
+                )
+            }
+            return@withContext ChapterResult.Failed(key, message)
         }
 
         val manifest = ChapterManifest(

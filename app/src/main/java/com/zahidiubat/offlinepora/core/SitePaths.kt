@@ -125,6 +125,20 @@ object SitePaths {
         return if (i >= 0) name.substring(i + 1).lowercase() else ""
     }
 
+    /**
+     * True when [path] is one of the site's lesson pages. Lesson pages live at
+     * `/book/<chapter>/lesson/<part>` and — unlike every other file on the site — have **no
+     * file extension**. (The server sends them as `text/html`; our offline server has to
+     * do the same or WebView refuses to render them and the reader's loading spinner
+     * never stops.)
+     */
+    fun isLessonPage(path: String): Boolean =
+        path.contains("/lesson/") && extension(path).isEmpty() && !path.endsWith("/")
+
+    /** MIME type for a site path, including the extensionless lesson pages. */
+    fun mimeOfSitePath(path: String): String =
+        if (isLessonPage(path)) "text/html" else mimeOf(path)
+
     fun mimeOf(path: String): String = when (extension(path)) {
         "html", "htm" -> "text/html"
         "js", "mjs" -> "text/javascript"

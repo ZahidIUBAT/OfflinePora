@@ -47,7 +47,9 @@ class ReaderServer(
             val rel = store.relPath(key, clean)
             if (rel != null) {
                 val f = store.file(key, rel)
-                if (f.exists() && f.isFile) return fileResponse(SitePaths.mimeOf(clean), f)
+                // Lesson pages are extensionless: they MUST be served as text/html or WebView
+                // treats the response as a download and never finishes loading the page.
+                if (f.exists() && f.isFile) return fileResponse(SitePaths.mimeOfSitePath(clean), f)
                 if (rel.startsWith("lesson/")) return lessonMissing()
             }
             return notFound()

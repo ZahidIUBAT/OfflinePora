@@ -2,8 +2,6 @@ package com.zahidiubat.offlinepora.ui
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -21,7 +19,6 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.DeleteOutline
-import androidx.compose.material.icons.filled.DownloadDone
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -38,11 +35,10 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.zahidiubat.offlinepora.AppController
-import com.zahidiubat.offlinepora.data.DownloadMode
+import com.zahidiubat.offlinepora.core.tr
 
 /** Downloaded chapters: what is on the device, what is downloading now. */
 @Composable
@@ -70,19 +66,19 @@ fun DownloadsScreen(
                 verticalAlignment = Alignment.CenterVertically,
             ) {
                 IconButton(onClick = onBack) {
-                    Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "ফিরে যাও", tint = PoraColors.Ink)
+                    Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = tr("ফিরে যাও", "Go back"), tint = PoraColors.Ink)
                 }
                 Column(modifier = Modifier.weight(1f)) {
-                    Text("নামানো অধ্যায়", style = MaterialTheme.typography.titleLarge, color = PoraColors.Ink)
+                    Text(tr("নামানো অধ্যায়", "Downloaded chapters"), style = MaterialTheme.typography.titleLarge, color = PoraColors.Ink)
                     Text(
-                        "${toBn(installed.size)}টি অধ্যায় · ${formatBytes(totalBytes)}",
+                        tr("${toBn(installed.size)}টি অধ্যায় · ${formatBytes(totalBytes)}", "${toBn(installed.size)} chapters · ${formatBytes(totalBytes)}"),
                         style = MaterialTheme.typography.bodySmall,
                         color = PoraColors.Ink2,
                     )
                 }
                 if (installed.isNotEmpty()) {
                     IconButton(onClick = { confirmWipe = true }) {
-                        Icon(Icons.Filled.DeleteOutline, contentDescription = "সব মুছো", tint = PoraColors.Red)
+                        Icon(Icons.Filled.DeleteOutline, contentDescription = tr("সব মুছো", "Delete all"), tint = PoraColors.Red)
                     }
                 }
             }
@@ -90,8 +86,11 @@ fun DownloadsScreen(
 
         if (installed.isEmpty() && progress.isEmpty()) {
             EmptyState(
-                title = "এখনো কিছু নামানো হয়নি",
-                subtitle = "তাক থেকে কোনো বই বা অধ্যায় খুলে \"নামাও\" চাপলে সেটি এখানে জমা থাকবে এবং ইন্টারনেট ছাড়াই পড়া যাবে।",
+                title = tr("এখনো কিছু নামানো হয়নি", "Nothing downloaded yet"),
+                subtitle = tr(
+                    "তাক থেকে কোনো বই বা অধ্যায় খুলে \"নামাও\" চাপলে সেটি এখানে জমা থাকবে এবং ইন্টারনেট ছাড়াই পড়া যাবে।",
+                    "Open a book or chapter from the shelf and tap \"Download\": it will be stored here and can be read without internet.",
+                ),
             )
         } else {
             LazyColumn(
@@ -99,7 +98,7 @@ fun DownloadsScreen(
                 contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
             ) {
                 if (progress.isNotEmpty()) {
-                    item { SectionTitle("এখন নামছে", Modifier.padding(horizontal = 6.dp, vertical = 6.dp)) }
+                    item { SectionTitle(tr("এখন নামছে", "Downloading"), Modifier.padding(horizontal = 6.dp, vertical = 6.dp)) }
                     items(progress.keys.toList(), key = { "p-$it" }) { key ->
                         val p = progress[key] ?: return@items
                         val ch = controller.catalog?.chapterByKey?.get(key)
@@ -120,7 +119,7 @@ fun DownloadsScreen(
                                 Column(Modifier.weight(1f)) {
                                     Text(ch?.title ?: key, style = MaterialTheme.typography.titleSmall, color = PoraColors.Ink, maxLines = 1, overflow = TextOverflow.Ellipsis)
                                     Text(
-                                        "${toBn(p.done)}/${toBn(p.total)} ফাইল · ${formatBytes(p.bytes)}",
+                                        tr("${toBn(p.done)}/${toBn(p.total)} ফাইল · ${formatBytes(p.bytes)}", "${toBn(p.done)}/${toBn(p.total)} files · ${formatBytes(p.bytes)}"),
                                         style = MaterialTheme.typography.bodySmall,
                                         color = PoraColors.Ink2,
                                     )
@@ -144,9 +143,9 @@ fun DownloadsScreen(
                 if (installed.isNotEmpty()) {
                     item {
                         Row(Modifier.padding(horizontal = 6.dp, vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
-                            SectionTitle("অফলাইনে আছে", modifier = Modifier.weight(1f))
+                            SectionTitle(tr("অফলাইনে আছে", "Available offline"), modifier = Modifier.weight(1f))
                             if (progress.isNotEmpty()) {
-                                TextButton(onClick = { controller.cancelQueue() }) { Text("লাইন বাতিল") }
+                                TextButton(onClick = { controller.cancelQueue() }) { Text(tr("লাইন বাতিল", "Cancel queue")) }
                             }
                         }
                     }
@@ -170,9 +169,12 @@ fun DownloadsScreen(
                             }
                             Column(modifier = Modifier.weight(1f)) {
                                 Text(ch?.title ?: m.key, style = MaterialTheme.typography.titleSmall, color = PoraColors.Ink, maxLines = 1, overflow = TextOverflow.Ellipsis)
-                                val bookTitle = book?.title ?: ""
+                                val bookName = book?.let { bookTitle(controller, it) } ?: ""
                                 Text(
-                                    "$bookTitle · ${toBn(m.lessonCount)} অংশ · ${formatBytes(m.bytes)}",
+                                    tr(
+                                        "$bookName · ${toBn(m.lessonCount)} অংশ · ${formatBytes(m.bytes)}",
+                                        "$bookName · ${toBn(m.lessonCount)} parts · ${formatBytes(m.bytes)}",
+                                    ),
                                     style = MaterialTheme.typography.bodySmall,
                                     color = PoraColors.Ink2,
                                     maxLines = 1,
@@ -180,17 +182,17 @@ fun DownloadsScreen(
                                 )
                             }
                             Text(
-                                text = if (m.mode == DownloadMode.VIDEO) "ভিডিও সহ" else "ভিডিও ছাড়া",
+                                text = modeLabel(m.mode),
                                 style = MaterialTheme.typography.labelSmall,
-                                color = if (m.mode == DownloadMode.VIDEO) PoraColors.AccentDeep else PoraColors.Ink2,
+                                color = if (m.mode == com.zahidiubat.offlinepora.data.DownloadMode.VIDEO) PoraColors.AccentDeep else PoraColors.Ink2,
                                 modifier = Modifier
                                     .clip(RoundedCornerShape(999.dp))
-                                    .background(if (m.mode == DownloadMode.VIDEO) PoraColors.GoldSoft else PoraColors.PaperDeep)
+                                    .background(if (m.mode == com.zahidiubat.offlinepora.data.DownloadMode.VIDEO) PoraColors.GoldSoft else PoraColors.PaperDeep)
                                     .padding(horizontal = 8.dp, vertical = 4.dp),
                             )
                             Spacer(Modifier.width(6.dp))
                             IconButton(onClick = { controller.deleteChapter(m.key) }, modifier = Modifier.size(34.dp)) {
-                                Icon(Icons.Filled.DeleteOutline, contentDescription = "মুছো", tint = PoraColors.Ink3, modifier = Modifier.size(19.dp))
+                                Icon(Icons.Filled.DeleteOutline, contentDescription = tr("মুছো", "Delete"), tint = PoraColors.Ink3, modifier = Modifier.size(19.dp))
                             }
                         }
                     }
@@ -202,15 +204,22 @@ fun DownloadsScreen(
     if (confirmWipe) {
         AlertDialog(
             onDismissRequest = { confirmWipe = false },
-            title = { Text("সব নামানো অধ্যায় মুছবে?") },
-            text = { Text("${toBn(installed.size)}টি অধ্যায় · ${formatBytes(totalBytes)} — সব মুছে যাবে।") },
+            title = { Text(tr("সব নামানো অধ্যায় মুছবে?", "Delete all downloaded chapters?")) },
+            text = {
+                Text(
+                    tr(
+                        "${toBn(installed.size)}টি অধ্যায় · ${formatBytes(totalBytes)} — সব মুছে যাবে।",
+                        "${toBn(installed.size)} chapters · ${formatBytes(totalBytes)} — everything will be removed.",
+                    )
+                )
+            },
             confirmButton = {
                 TextButton(onClick = {
                     controller.deleteAll()
                     confirmWipe = false
-                }) { Text("সব মুছো", color = PoraColors.Red) }
+                }) { Text(tr("সব মুছো", "Delete all"), color = PoraColors.Red) }
             },
-            dismissButton = { TextButton(onClick = { confirmWipe = false }) { Text("থাক") } },
+            dismissButton = { TextButton(onClick = { confirmWipe = false }) { Text(tr("থাক", "Keep")) } },
         )
     }
 }

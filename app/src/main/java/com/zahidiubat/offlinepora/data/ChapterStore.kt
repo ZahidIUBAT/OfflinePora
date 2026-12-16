@@ -6,10 +6,10 @@ import org.json.JSONObject
 import java.io.File
 import java.io.InputStream
 
-/** The two save modes the user asked for. */
-enum class DownloadMode(val id: String, val labelBn: String) {
-    PLAIN("plain", "ভিডিও ছাড়া"),
-    VIDEO("video", "ভিডিও সহ");
+/** The two save modes: animated lessons (scenes + narration + voice) or text only. */
+enum class DownloadMode(val id: String) {
+    PLAIN("plain"),
+    VIDEO("video");
 
     companion object {
         fun fromId(id: String?): DownloadMode = if (id == "video") VIDEO else PLAIN
@@ -193,7 +193,11 @@ object Site {
 
     fun preferCdn(path: String, vocational: Boolean): Boolean = vocational || SitePaths.isMedia(path)
 
-    /** Files the "without video" mode leaves out of the download. */
+    /**
+     * Files the "text only" (PLAIN) mode leaves out of the download: the animated scene
+     * module, narration audio and video clips. Everything else the lesson page needs —
+     * text, diagrams, quiz, interactions, English voice clips — stays.
+     */
     fun isVideoOnly(path: String): Boolean {
         val low = path.lowercase()
         if (low.endsWith("/assets/scene.js")) return true

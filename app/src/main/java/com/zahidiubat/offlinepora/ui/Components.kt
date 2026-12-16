@@ -2,7 +2,6 @@ package com.zahidiubat.offlinepora.ui
 
 import androidx.compose.animation.animateContentSize
 import androidx.compose.animation.core.animateFloatAsState
-import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -24,7 +23,6 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.CloudDownload
 import androidx.compose.material.icons.filled.DownloadDone
-import androidx.compose.material.icons.filled.Star
 import androidx.compose.material3.Icon
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
@@ -42,9 +40,7 @@ import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.ImageBitmap
-import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
@@ -53,6 +49,7 @@ import androidx.compose.material3.Surface
 import com.zahidiubat.offlinepora.AppController
 import com.zahidiubat.offlinepora.R
 import com.zahidiubat.offlinepora.core.BookInfo
+import com.zahidiubat.offlinepora.core.tr
 import com.zahidiubat.offlinepora.data.DownloadMode
 import kotlinx.coroutines.delay
 
@@ -184,7 +181,7 @@ fun ChapterStateBadge(
                 Icon(Icons.Filled.DownloadDone, null, tint = PoraColors.Leaf, modifier = Modifier.size(15.dp))
                 Spacer(Modifier.width(4.dp))
                 Text(
-                    text = if (installed.mode == DownloadMode.VIDEO) "ভিডিও সহ" else "ভিডিও ছাড়া",
+                    text = modeLabel(installed.mode),
                     style = MaterialTheme.typography.labelSmall,
                     color = PoraColors.Leaf,
                 )
@@ -206,7 +203,7 @@ fun ChapterStateBadge(
                 )
                 Spacer(Modifier.width(4.dp))
                 Text(
-                    text = if (error != null) "আবার চেষ্টা" else "নামাও",
+                    text = if (error != null) tr("আবার চেষ্টা", "Retry") else tr("নামাও", "Download"),
                     style = MaterialTheme.typography.labelSmall,
                     color = if (error != null) PoraColors.Red else PoraColors.Ink2,
                 )
@@ -256,7 +253,7 @@ fun StatPill(text: String, tint: Color = PoraColors.Ink2, bg: Color = PoraColors
     )
 }
 
-/** Mode chooser: two options — with video / without video. */
+/** Mode chooser: two options — "অ্যানিমেটেড" (animated lessons) / "শুধু টেক্সট" (text only). */
 @Composable
 fun ModeChooser(
     selected: DownloadMode,
@@ -272,16 +269,16 @@ fun ModeChooser(
         horizontalArrangement = Arrangement.spacedBy(4.dp),
     ) {
         ModeChip(
-            title = "ভিডিও সহ",
-            subtitle = "অ্যানিমেশন ও গল্পের অডিওসহ",
+            title = modeTitle(DownloadMode.VIDEO),
+            subtitle = modeSubtitle(DownloadMode.VIDEO),
             icon = R.drawable.ic_bk_math,
             active = selected == DownloadMode.VIDEO,
             onClick = { onSelect(DownloadMode.VIDEO) },
             modifier = Modifier.weight(1f),
         )
         ModeChip(
-            title = "ভিডিও ছাড়া",
-            subtitle = "ছোট ফাইল, দ্রুত নামে",
+            title = modeTitle(DownloadMode.PLAIN),
+            subtitle = modeSubtitle(DownloadMode.PLAIN),
             icon = R.drawable.ic_bk_chart,
             active = selected == DownloadMode.PLAIN,
             onClick = { onSelect(DownloadMode.PLAIN) },

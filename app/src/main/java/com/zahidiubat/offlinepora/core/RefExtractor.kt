@@ -20,7 +20,8 @@ object RefExtractor {
         "html", "htm" -> Kind.HTML
         "js", "mjs" -> Kind.JS
         "css" -> Kind.CSS
-        else -> null
+        // Lesson pages (/book/<chapter>/lesson/<part>) have no file extension.
+        else -> if (SitePaths.isLessonPage(path)) Kind.HTML else null
     }
 
     /** Raw reference strings found inside [text]; resolution is the caller's job. */

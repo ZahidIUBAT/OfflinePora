@@ -3,19 +3,19 @@ package com.zahidiubat.offlinepora.ui
 import androidx.annotation.DrawableRes
 import androidx.compose.ui.graphics.Color
 import com.zahidiubat.offlinepora.R
+import com.zahidiubat.offlinepora.core.digits
+import com.zahidiubat.offlinepora.core.toBanglaDigits
+import com.zahidiubat.offlinepora.core.tr
+import com.zahidiubat.offlinepora.data.DownloadMode
 import java.util.Locale
 import kotlin.math.roundToInt
 
-private val BN_DIGITS = charArrayOf('০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯')
+/** Display digits in the current UI language (Bangla numerals in Bangla, ASCII in English). */
+fun toBn(s: String): String = digits(s)
 
-/** Convert ASCII digits in [s] to Bangla numerals. */
-fun toBn(s: String): String = buildString(s.length) {
-    for (c in s) append(if (c in '0'..'9') BN_DIGITS[c - '0'] else c)
-}
+fun toBn(n: Int): String = digits(n)
 
-fun toBn(n: Int): String = toBn(n.toString())
-
-fun toBn(n: Long): String = toBn(n.toString())
+fun toBn(n: Long): String = digits(n)
 
 /** Human-readable size, e.g. "1.4 MB" / "480 KB". */
 fun formatBytes(bytes: Long): String {
@@ -33,6 +33,20 @@ fun formatMb(mb: Double): String = when {
     mb < 1024 -> "${toBn(String.format(Locale.US, "%.1f", mb))} MB"
     else -> "${toBn(String.format(Locale.US, "%.2f", mb / 1024))} GB"
 }
+
+/** The two download mode names: "অ্যানিমেটেড" (animated) and "শুধু টেক্সট" (text only). */
+fun modeLabel(mode: DownloadMode): String =
+    if (mode == DownloadMode.VIDEO) tr("অ্যানিমেটেড", "Animated") else tr("শুধু টেক্সট", "Text only")
+
+fun modeTitle(mode: DownloadMode): String =
+    if (mode == DownloadMode.VIDEO) tr("অ্যানিমেটেড", "Animated") else tr("শুধু টেক্সট", "Text only")
+
+fun modeSubtitle(mode: DownloadMode): String =
+    if (mode == DownloadMode.VIDEO) {
+        tr("অ্যানিমেশন ও গল্পের অডিওসহ", "With animations and audio")
+    } else {
+        tr("ছোট ফাইল, দ্রুত নামে", "Smaller file, downloads faster")
+    }
 
 /** Parse "#rrggbb" into a Compose Color, falling back to the accent colour. */
 fun parseColor(hex: String): Color {
@@ -67,3 +81,7 @@ fun bookIconRes(name: String): Int = when (name) {
 
 /** Bangla class ordinal label used in shelf headers, e.g. "ষষ্ঠ শ্রেণি". */
 fun classShortLabel(label: String): String = label.replace("শ্রেণি", "শ্রেণি")
+
+/** Kept for callers that need plain Bangla digits regardless of UI language. */
+@Suppress("unused")
+fun banglaDigits(s: String): String = toBanglaDigits(s)

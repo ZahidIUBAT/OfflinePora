@@ -45,6 +45,9 @@ class Catalog(
         meta = m
     }
 
+    /** The size estimates in force (carried over when the catalog is merged with the site's). */
+    fun metaMap(): Map<String, SizeMeta> = meta
+
     fun metaFor(key: String): SizeMeta = meta[key] ?: SizeMeta(0.4, 0.4, emptySet())
 
     /** Chapter keys for a set of book indexes (only ready chapters). */

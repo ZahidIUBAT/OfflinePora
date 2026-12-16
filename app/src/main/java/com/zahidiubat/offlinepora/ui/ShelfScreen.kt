@@ -50,6 +50,7 @@ import com.zahidiubat.offlinepora.AppController
 import com.zahidiubat.offlinepora.R
 import com.zahidiubat.offlinepora.core.BookInfo
 import com.zahidiubat.offlinepora.core.ClassInfo
+import com.zahidiubat.offlinepora.core.tr
 
 /**
  * The bookshelf: every class is a shelf — a horizontal row of book covers standing on a
@@ -91,26 +92,26 @@ fun ShelfScreen(
                 Spacer(Modifier.width(12.dp))
                 Column(modifier = Modifier.weight(1f)) {
                     Text(
-                        text = "পড়াশোনা",
+                        text = tr("পড়াশোনা", "Porashona"),
                         style = MaterialTheme.typography.headlineMedium,
                         color = PoraColors.Ink,
                     )
                     Text(
-                        text = "অ্যানিমেশনে বাংলায় পাঠ্যবই · অফলাইনে",
+                        text = tr("অ্যানিমেশনে বাংলায় পাঠ্যবই · অফলাইনে", "Animated Bengali textbooks · offline"),
                         style = MaterialTheme.typography.bodySmall,
                         color = PoraColors.Ink2,
                     )
                 }
                 IconButton(onClick = onOpenSearch) {
-                    Icon(Icons.Filled.Search, contentDescription = "খুঁজুন", tint = PoraColors.Ink)
+                    Icon(Icons.Filled.Search, contentDescription = tr("খুঁজুন", "Search"), tint = PoraColors.Ink)
                 }
                 IconButton(onClick = onOpenDownloads) {
                     Box {
-                        Icon(Icons.Filled.DownloadDone, contentDescription = "নামানো অধ্যায়", tint = PoraColors.Ink)
+                        Icon(Icons.Filled.DownloadDone, contentDescription = tr("নামানো অধ্যায়", "Downloaded chapters"), tint = PoraColors.Ink)
                         val count = controller.installed.size
                         if (count > 0) {
                             Text(
-                                text = if (count > 99) "৯৯+" else toBn(count),
+                                text = if (count > 99) tr("৯৯+", "99+") else toBn(count),
                                 style = MaterialTheme.typography.labelSmall,
                                 color = Color.White,
                                 modifier = Modifier
@@ -123,7 +124,7 @@ fun ShelfScreen(
                     }
                 }
                 IconButton(onClick = onOpenSettings) {
-                    Icon(Icons.Filled.Settings, contentDescription = "সেটিংস", tint = PoraColors.Ink)
+                    Icon(Icons.Filled.Settings, contentDescription = tr("সেটিংস", "Settings"), tint = PoraColors.Ink)
                 }
             }
 
@@ -131,11 +132,11 @@ fun ShelfScreen(
             Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
                 val cat = catalog
                 if (cat != null) {
-                    StatPill("${toBn(cat.books.size)} বই", PoraColors.Ink, PoraColors.Paper)
-                    StatPill("${toBn(cat.chapters.count { it.ready })} অধ্যায়", PoraColors.Ink, PoraColors.Paper)
+                    StatPill(tr("${toBn(cat.books.size)} বই", "${toBn(cat.books.size)} books"), PoraColors.Ink, PoraColors.Paper)
+                    StatPill(tr("${toBn(cat.chapters.count { it.ready })} অধ্যায়", "${toBn(cat.chapters.count { it.ready })} chapters"), PoraColors.Ink, PoraColors.Paper)
                 }
                 val active = controller.progress.size
-                if (active > 0) StatPill("${toBn(active)} নামছে…", PoraColors.AccentDeep, PoraColors.GoldSoft)
+                if (active > 0) StatPill(tr("${toBn(active)} নামছে…", "${toBn(active)} downloading…"), PoraColors.AccentDeep, PoraColors.GoldSoft)
             }
             Spacer(Modifier.height(10.dp))
 
@@ -147,9 +148,9 @@ fun ShelfScreen(
                         .horizontalScroll(rememberScrollState()),
                     horizontalArrangement = Arrangement.spacedBy(8.dp),
                 ) {
-                    ClassChip("সব শ্রেণি", selectedClass == null) { selectedClass = null }
+                    ClassChip(tr("সব শ্রেণি", "All classes"), selectedClass == null) { selectedClass = null }
                     cat.classes.forEach { cl ->
-                        ClassChip(classChipLabel(cl), selectedClass == cl.n) {
+                        ClassChip(classChipLabel(controller, cl), selectedClass == cl.n) {
                             selectedClass = if (selectedClass == cl.n) null else cl.n
                         }
                     }
@@ -164,7 +165,7 @@ fun ShelfScreen(
                     androidx.compose.material3.CircularProgressIndicator(color = PoraColors.Accent)
                     Spacer(Modifier.height(10.dp))
                     Text(
-                        text = controller.loadError ?: "তাক সাজানো হচ্ছে…",
+                        text = controller.loadError ?: tr("তাক সাজানো হচ্ছে…", "Arranging the shelves…"),
                         style = MaterialTheme.typography.bodyMedium,
                         color = PoraColors.Ink2,
                     )
@@ -182,12 +183,6 @@ fun ShelfScreen(
             }
         }
     }
-}
-
-private fun classChipLabel(cl: ClassInfo): String = when (cl.n) {
-    9 -> "৯ম–১০ম"
-    11 -> "১১শ–১২শ"
-    else -> toBn(cl.n) + "য়"
 }
 
 @Composable
@@ -216,15 +211,15 @@ private fun ClassShelf(controller: AppController, cl: ClassInfo, onOpenBook: (Bo
                 .padding(start = 18.dp, end = 18.dp, top = 18.dp, bottom = 2.dp),
             verticalAlignment = Alignment.Bottom,
         ) {
-            Text(cl.label, style = MaterialTheme.typography.titleLarge, color = PoraColors.Ink)
+            Text(classLabel(controller, cl), style = MaterialTheme.typography.titleLarge, color = PoraColors.Ink)
             if (cl.age.isNotEmpty()) {
                 Spacer(Modifier.width(8.dp))
-                Text("বয়স ${cl.age}", style = MaterialTheme.typography.bodySmall, color = PoraColors.Ink3)
+                Text(tr("বয়স ${cl.age}", "Age ${toAsciiAge(cl.age)}"), style = MaterialTheme.typography.bodySmall, color = PoraColors.Ink3)
             }
         }
         if (cl.books.isEmpty()) {
             Text(
-                "এই শ্রেণির বই এখনো যুক্ত হয়নি",
+                tr("এই শ্রেণির বই এখনো যুক্ত হয়নি", "No books have been added to this class yet"),
                 style = MaterialTheme.typography.bodySmall,
                 color = PoraColors.Ink3,
                 modifier = Modifier.padding(horizontal = 18.dp, vertical = 8.dp),
@@ -298,7 +293,7 @@ private fun ShelfBook(
                 ) {
                     Icon(
                         Icons.Filled.DownloadDone,
-                        contentDescription = "নামানো আছে",
+                        contentDescription = tr("নামানো আছে", "Downloaded"),
                         tint = Color.White,
                         modifier = Modifier.size(13.dp),
                     )
@@ -307,16 +302,24 @@ private fun ShelfBook(
         }
         Spacer(Modifier.height(6.dp))
         Text(
-            text = book.title,
+            text = bookTitle(controller, book),
             style = MaterialTheme.typography.labelMedium,
             color = PoraColors.Ink,
             maxLines = 2,
             overflow = TextOverflow.Ellipsis,
         )
         Text(
-            text = if (downloaded > 0) "${toBn(downloaded)}/${toBn(ready)} নামানো" else "${toBn(ready)} অধ্যায়",
+            text = if (downloaded > 0) {
+                tr("${toBn(downloaded)}/${toBn(ready)} নামানো", "${toBn(downloaded)}/${toBn(ready)} downloaded")
+            } else {
+                tr("${toBn(ready)} অধ্যায়", "${toBn(ready)} chapters")
+            },
             style = MaterialTheme.typography.labelSmall,
             color = if (downloaded > 0) PoraColors.Leaf else PoraColors.Ink3,
         )
     }
 }
+
+/** "৬–৭" → "6–7" for the English UI. */
+private fun toAsciiAge(age: String): String =
+    com.zahidiubat.offlinepora.core.toAsciiDigits(age)
