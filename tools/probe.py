@@ -297,7 +297,7 @@ def main():
             keys = [key]
         for k in keys:
             print("== crawling", k, flush=True)
-            r = crawl_chapter(catalog, parts, k)
+            r = crawl_chapter(catalog, parts, k, out_dir=out_dir)
             kept = r.pop("kept")
             report.append(r)
             print(
