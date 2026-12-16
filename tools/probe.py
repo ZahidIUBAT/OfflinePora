@@ -227,7 +227,7 @@ def crawl_chapter(catalog, parts, key, out_dir=None, max_files=6000, budget=240)
                 if st != 200:
                     missing[path] += 1
                     continue
-                if out_dir and len(data) <= 1_500_000:
+                if out_dir and (len(data) <= 1_500_000 or path.endswith("search.json")):
                     kept[path] = data
                 if any(path.lower().endswith(x) for x in MEDIA_EXT):
                     continue
