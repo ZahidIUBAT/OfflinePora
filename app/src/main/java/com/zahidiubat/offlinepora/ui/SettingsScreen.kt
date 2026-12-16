@@ -562,7 +562,7 @@ private fun SiteCheckPanel(controller: AppController) {
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         if (diff.changedKeys.isNotEmpty()) {
                             Button(
-                                onClick = { controller.enqueue(diff.changedKeys, controller.defaultMode) },
+                                onClick = { controller.enqueue(diff.changedKeys, controller.defaultMode, force = true) },
                                 colors = ButtonDefaults.buttonColors(containerColor = PoraColors.AccentDeep, contentColor = Color.White),
                             ) {
                                 Icon(Icons.Filled.Download, null, modifier = Modifier.size(17.dp))

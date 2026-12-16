@@ -228,12 +228,17 @@ class AppController(private val app: Application) {
 
     // ---------------- downloads ----------------
 
-    fun enqueue(keys: List<String>, mode: DownloadMode) {
+    /**
+     * Queue chapters for download. A chapter that is already on the phone in the same mode is
+     * skipped unless [force] is set — that is how "download again" (to fetch missing or
+     * changed parts) and the site-update refresh ask for a fresh copy.
+     */
+    fun enqueue(keys: List<String>, mode: DownloadMode, force: Boolean = false) {
         val todo = keys.filter { it.isNotEmpty() && com.zahidiubat.offlinepora.core.SitePaths.isValidChapterKey(it) }
         if (todo.isEmpty()) return
         for (k in todo) {
             errors.remove(k)
-            if (!queue.any { it.first == k } && installed[k]?.mode != mode) {
+            if (!queue.any { it.first == k } && (force || installed[k]?.mode != mode)) {
                 queue.addLast(k to mode)
             }
         }
@@ -279,7 +284,12 @@ class AppController(private val app: Application) {
                     installed[key] = result.manifest
                     errors.remove(key)
                 }
-                is ChapterResult.Failed -> errors[key] = result.message
+                is ChapterResult.Failed -> {
+                    // A failed download wipes the chapter folder (see ChapterDownloader), so the
+                    // old manifest is gone too: keep the UI state in step with the disk.
+                    installed.remove(key)
+                    errors[key] = result.message
+                }
             }
         }
         workerRunning = false

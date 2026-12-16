@@ -142,6 +142,11 @@ fun ReaderScreen(
             )
         }
     }
+    // If the requested part is no longer in the chapter's part list (e.g. the site renamed it),
+    // fall back to the first part so the pager and chips still work.
+    LaunchedEffect(parts) {
+        if (parts.isNotEmpty() && part !in parts) part = parts.first()
+    }
     // Keep the chip row scrolled to the active part.
     LaunchedEffect(part, parts) {
         val idx = parts.indexOf(part)
@@ -274,8 +279,10 @@ fun ReaderScreen(
                     progressFraction = progress?.fraction,
                     error = controller.errors[chapter.key],
                     onDownload = {
+                        // Re-downloading an installed chapter must really fetch everything again:
+                        // that is how a missing part gets filled in.
                         val mode = installed?.mode ?: controller.defaultMode
-                        controller.enqueue(listOf(chapter.key), mode)
+                        controller.enqueue(listOf(chapter.key), mode, force = installed != null)
                     },
                 )
             } else {
