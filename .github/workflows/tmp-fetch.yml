@@ -35,4 +35,4 @@ jobs:
           grep -o "^import[^;]*\|import(['\"][^'\"]*['\"])" /tmp/m.js | head -20 >> "$OUT" || true
           echo '```' >> "$OUT"
           head -c 14000 "$OUT" > /tmp/out2.md
-          gh issue comment 1 --body-file /tmp/out2.md || echo "comment failed"
+          gh issue comment 1 -R ZahidIUBAT/OfflinePora --body-file /tmp/out2.md || echo "comment failed"
