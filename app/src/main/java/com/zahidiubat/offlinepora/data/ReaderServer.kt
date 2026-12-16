@@ -52,6 +52,10 @@ class ReaderServer(
             }
             return notFound()
         }
+        // bundled webfonts referenced by fonts.css as https://porashona.bd/fonts/<file>.woff2
+        if (clean.startsWith("/fonts/")) {
+            return serveAsset("fonts/" + clean.removePrefix("/fonts/"), SitePaths.mimeOf(clean))
+        }
         // shared site files: filesDir/shared first (freshly downloaded), then the APK bundle
         val shared = store.sharedFileIfExists(clean)
         if (shared != null) return fileResponse(SitePaths.mimeOf(clean), shared)
