@@ -119,6 +119,10 @@ def crawl_chapter(catalog, parts, key, out_dir=None, max_files=6000, budget=240)
         "/shared/js/lesson-kit.js",
         "/shared/icons/icons.svg",
         "/shared/icons/favicon.svg",
+        "/shared/js/pwa.js",
+        "/shared/js/search.js",
+        "/shared/js/site-header.js",
+        "/sw.js",
     ]
     missing = collections.Counter()
     external = collections.Counter()
