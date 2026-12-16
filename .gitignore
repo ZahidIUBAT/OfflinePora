@@ -1,0 +1,7 @@
+# local build outputs
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
