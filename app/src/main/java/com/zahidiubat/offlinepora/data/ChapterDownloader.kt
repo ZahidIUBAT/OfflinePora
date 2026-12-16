@@ -86,6 +86,9 @@ class ChapterDownloader(
         enqueue("$chapterDir/assets/main.js")
         enqueue("$chapterDir/assets/style.css")
 
+        // Re-downloading in a different mode: start from a clean folder so files skipped
+        // in the new mode (scene.js, assets/audio, voice clips) don't linger from the old one.
+        store.delete(key)
         store.dir(key).mkdirs()
 
         while (queue.isNotEmpty()) {
