@@ -20,7 +20,7 @@
   ],
   "fetched": 26,
   "remaining_queue": 0,
-  "elapsed": 4.3,
+  "elapsed": 9.7,
   "total_bytes": 425515,
   "bytes_by_ext": {
    "text/html": 216887,
@@ -40,15 +40,15 @@
   },
   "missing": {
    "/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/assets/scene.js": 1,
-   "/shared/js/${url}5e.json": 1,
-   "/shared/js/${videoStoreBase()}index.json": 1
+   "/shared/js/${videoStoreBase()}index.json": 1,
+   "/shared/js/${url}5e.json": 1
   },
   "external": {
    "cdn.jsdelivr.net": 17,
    "fonts.googleapis.com": 16,
    "static.cloudflareinsights.com": 14,
-   "fonts.gstatic.com": 14,
-   "www.googletagmanager.com": 14
+   "www.googletagmanager.com": 14,
+   "fonts.gstatic.com": 14
   },
   "files": {
    "/book/class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho/assets/main.js": {
@@ -276,7 +276,7 @@
   ],
   "fetched": 20,
   "remaining_queue": 0,
-  "elapsed": 1.7,
+  "elapsed": 1.4,
   "total_bytes": 282924,
   "bytes_by_ext": {
    ".js": 90328,
@@ -296,15 +296,15 @@
   },
   "missing": {
    "/book/class-1/math/section-1/tulona-kori/assets/scene.js": 1,
-   "/shared/js/${url}5e.json": 1,
-   "/shared/js/${videoStoreBase()}index.json": 1
+   "/shared/js/${videoStoreBase()}index.json": 1,
+   "/shared/js/${url}5e.json": 1
   },
   "external": {
-   "cdn.jsdelivr.net": 9,
    "fonts.googleapis.com": 9,
+   "cdn.jsdelivr.net": 9,
    "static.cloudflareinsights.com": 7,
-   "fonts.gstatic.com": 7,
-   "www.googletagmanager.com": 7
+   "www.googletagmanager.com": 7,
+   "fonts.gstatic.com": 7
   },
   "files": {
    "/book/class-1/math/section-1/tulona-kori/assets/main.js": {
@@ -487,7 +487,7 @@
   ],
   "fetched": 146,
   "remaining_queue": 0,
-  "elapsed": 8.1,
+  "elapsed": 9.0,
   "total_bytes": 3891637,
   "bytes_by_ext": {
    ".m4a": 3588657,
@@ -508,14 +508,14 @@
    ".webmanifest": 1
   },
   "missing": {
-   "/shared/js/${url}5e.json": 1,
-   "/shared/js/${videoStoreBase()}index.json": 1
+   "/shared/js/${videoStoreBase()}index.json": 1,
+   "/shared/js/${url}5e.json": 1
   },
   "external": {
    "fonts.googleapis.com": 14,
    "static.cloudflareinsights.com": 10,
-   "fonts.gstatic.com": 10,
    "www.googletagmanager.com": 10,
+   "fonts.gstatic.com": 10,
    "cdn.jsdelivr.net": 1
   },
   "files": {
@@ -1712,7 +1712,7 @@
   ],
   "fetched": 25,
   "remaining_queue": 0,
-  "elapsed": 3.4,
+  "elapsed": 2.4,
   "total_bytes": 415104,
   "bytes_by_ext": {
    "text/html": 236242,
@@ -1729,14 +1729,14 @@
    ".png": 1
   },
   "missing": {
-   "/shared/js/${url}5e.json": 1,
-   "/shared/js/${videoStoreBase()}index.json": 1
+   "/shared/js/${videoStoreBase()}index.json": 1,
+   "/shared/js/${url}5e.json": 1
   },
   "external": {
-   "cdn.jsdelivr.net": 17,
    "fonts.googleapis.com": 17,
-   "fonts.gstatic.com": 15,
-   "www.googletagmanager.com": 15
+   "cdn.jsdelivr.net": 17,
+   "www.googletagmanager.com": 15,
+   "fonts.gstatic.com": 15
   },
   "files": {
    "/book/class-6/vocational/section-1/hand-tools-er-joto-kotha/assets/main.js": {
@@ -1938,6 +1938,233 @@
     "host": "https://cdn.porashona.bd",
     "etag": "\"23fe47514d30dc4c6491679ea132b533\"",
     "lm": "Sun, 13 Dec 2026 13:40:33 GMT"
+   }
+  },
+  "queue_sample": []
+ },
+ {
+  "chapter": "class-9/physics/section-1/bhoutik-rashi-ebong-tader-porimap",
+  "vocational": false,
+  "parts": [
+   "intro",
+   "podarthobigyan-o-tar-porisor",
+   "podarthobigyaner-kromobikash",
+   "podarthobigyaner-uddeshyo",
+   "bhoutik-rashi-ebong-tader-porimap",
+   "porimaper-jontropati",
+   "porimaper-truti-o-nirbhulota",
+   "moulik-bonam-lobdho-rashi",
+   "mcq"
+  ],
+  "fetched": 22,
+  "remaining_queue": 0,
+  "elapsed": 2.3,
+  "total_bytes": 348195,
+  "bytes_by_ext": {
+   "text/html": 142375,
+   ".js": 106744,
+   ".svg": 67232,
+   ".css": 28490,
+   ".webmanifest": 2084,
+   ".png": 1270
+  },
+  "exts": {
+   "text/html": 9,
+   ".js": 3,
+   ".css": 2,
+   ".svg": 2,
+   ".png": 1,
+   ".webmanifest": 1
+  },
+  "missing": {
+   "/book/class-9/physics/section-1/bhoutik-rashi-ebong-tader-porimap/assets/scene.js": 1,
+   "/book/class-9/physics/section-1/bhoutik-rashi-ebong-tader-porimap/assets/), to = $(": 1,
+   "/shared/js/${videoStoreBase()}index.json": 1,
+   "/shared/js/${url}5e.json": 1
+  },
+  "external": {
+   "cdn.jsdelivr.net": 12,
+   "fonts.googleapis.com": 11,
+   "static.cloudflareinsights.com": 9,
+   "www.googletagmanager.com": 9,
+   "fonts.gstatic.com": 9
+  },
+  "files": {
+   "/book/class-9/physics/section-1/bhoutik-rashi-ebong-tader-porimap/assets/), to = $(": {
+    "status": 0,
+    "size": 0,
+    "ctype": "",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-9/physics/section-1/bhoutik-rashi-ebong-tader-porimap/assets/main.js": {
+    "status": 200,
+    "size": 68378,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"e9f3dc7301edc22ac65a6910fd0fa95e\"",
+    "lm": ""
+   },
+   "/book/class-9/physics/section-1/bhoutik-rashi-ebong-tader-porimap/assets/scene.js": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-9/physics/section-1/bhoutik-rashi-ebong-tader-porimap/assets/style.css": {
+    "status": 200,
+    "size": 21051,
+    "ctype": "text/css",
+    "host": "https://porashona.bd",
+    "etag": "\"499e7ec5a5460cb96a56f64a73a74b66\"",
+    "lm": ""
+   },
+   "/book/class-9/physics/section-1/bhoutik-rashi-ebong-tader-porimap/lesson/bhoutik-rashi-ebong-tader-porimap": {
+    "status": 200,
+    "size": 18738,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-9/physics/section-1/bhoutik-rashi-ebong-tader-porimap/lesson/intro": {
+    "status": 200,
+    "size": 13998,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-9/physics/section-1/bhoutik-rashi-ebong-tader-porimap/lesson/mcq": {
+    "status": 200,
+    "size": 26004,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-9/physics/section-1/bhoutik-rashi-ebong-tader-porimap/lesson/moulik-bonam-lobdho-rashi": {
+    "status": 200,
+    "size": 10910,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-9/physics/section-1/bhoutik-rashi-ebong-tader-porimap/lesson/podarthobigyan-o-tar-porisor": {
+    "status": 200,
+    "size": 13166,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-9/physics/section-1/bhoutik-rashi-ebong-tader-porimap/lesson/podarthobigyaner-kromobikash": {
+    "status": 200,
+    "size": 14055,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-9/physics/section-1/bhoutik-rashi-ebong-tader-porimap/lesson/podarthobigyaner-uddeshyo": {
+    "status": 200,
+    "size": 14329,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-9/physics/section-1/bhoutik-rashi-ebong-tader-porimap/lesson/porimaper-jontropati": {
+    "status": 200,
+    "size": 16779,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/book/class-9/physics/section-1/bhoutik-rashi-ebong-tader-porimap/lesson/porimaper-truti-o-nirbhulota": {
+    "status": 200,
+    "size": 14396,
+    "ctype": "text/html",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/manifest.webmanifest": {
+    "status": 200,
+    "size": 2084,
+    "ctype": "application/manifest+json",
+    "host": "https://porashona.bd",
+    "etag": "\"f14069fde2390de725749e6db8a573de\"",
+    "lm": ""
+   },
+   "/shared/css/base.css": {
+    "status": 200,
+    "size": 7439,
+    "ctype": "text/css",
+    "host": "https://porashona.bd",
+    "etag": "\"07c4c974d042e4f28116c77c23f01d1f\"",
+    "lm": ""
+   },
+   "/shared/icons/favicon.svg": {
+    "status": 200,
+    "size": 658,
+    "ctype": "image/svg+xml",
+    "host": "https://porashona.bd",
+    "etag": "\"16ff497bd3e53703d595e64d594778e3\"",
+    "lm": ""
+   },
+   "/shared/icons/icons.svg": {
+    "status": 200,
+    "size": 66574,
+    "ctype": "image/svg+xml",
+    "host": "https://porashona.bd",
+    "etag": "\"04b891e78cc62c8284c1c1871a76a793\"",
+    "lm": ""
+   },
+   "/shared/icons/pwa/apple-touch-icon.png": {
+    "status": 200,
+    "size": 1270,
+    "ctype": "image/png",
+    "host": "https://porashona.bd",
+    "etag": "\"012e3015f00f16cb95ee7ecef0fe50eb\"",
+    "lm": ""
+   },
+   "/shared/js/${url}5e.json": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/shared/js/${videoStoreBase()}index.json": {
+    "status": 403,
+    "size": 0,
+    "ctype": "application/xml",
+    "host": "https://porashona.bd",
+    "etag": "",
+    "lm": ""
+   },
+   "/shared/js/lesson-kit.js": {
+    "status": 200,
+    "size": 36738,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"71277fb30f3446462c83776cfddcba64\"",
+    "lm": ""
+   },
+   "/shared/js/math.js": {
+    "status": 200,
+    "size": 1628,
+    "ctype": "text/javascript",
+    "host": "https://porashona.bd",
+    "etag": "\"b418c9d7f46b039975fd349be03dfdb9\"",
+    "lm": ""
    }
   },
   "queue_sample": []
