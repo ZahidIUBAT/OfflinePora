@@ -153,13 +153,16 @@ jobs:
         run: |
           set -euo pipefail
           RUN_URL="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
-          TAIL="$(tail -c 5500 build.log 2>/dev/null || true)"
+          ERRORS="$(grep -E '^(e: |w: |FAILURE|.*Execution failed|.*What went wrong|.*> Task .* FAILED|.*Could not|.*error:|.*Unresolved reference|.*> .*)' build.log 2>/dev/null | head -80 || true)"
+          if [ -z "$ERRORS" ]; then
+            ERRORS="$(tail -n 60 build.log 2>/dev/null || true)"
+          fi
           {
             echo "Build failed on \`${{ github.ref_name }}\` @ \`${GITHUB_SHA:0:7}\` — $RUN_URL"
             echo
-            if [ -n "$TAIL" ]; then
+            if [ -n "$ERRORS" ]; then
               echo '```'
-              echo "$TAIL"
+              echo "$ERRORS" | cut -c1-500 | head -c 12000
               echo '```'
             fi
           } > /tmp/comment.md
