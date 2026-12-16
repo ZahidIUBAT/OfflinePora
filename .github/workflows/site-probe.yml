@@ -1,4 +1,4 @@
-name: Site probe (temporary)
+name: Site probe
 
 # Development-only workflow: runs tools/probe.py against porashona.bd from a
 # runner that can reach it, and commits the report + downloaded chapter files
