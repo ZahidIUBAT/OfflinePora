@@ -261,12 +261,38 @@ def crawl_chapter(catalog, parts, key, out_dir=None, max_files=6000, budget=240)
 
 
 def main():
-    args = [a for a in sys.argv[1:] if a != "--covers"]
-    want_covers = "--covers" in sys.argv[1:]
+    raw_args = sys.argv[1:]
+    want_covers = "--covers" in raw_args
+    want_save_covers = "--save-covers" in raw_args
+    want_scan_scenes = "--scan-scenes" in raw_args
+    flags = {"--covers", "--save-covers", "--scan-scenes"}
+    args = [a for a in raw_args if a not in flags]
     out_dir = os.environ.get("PROBE_OUT", "probe-out")
     os.makedirs(out_dir, exist_ok=True)
     catalog = fetch_json(SITE + "/shared/data/catalog.json")
     parts = fetch_json(SITE + "/shared/data/parts.json")
+    if want_scan_scenes:
+        # which chapters actually ship a built-in animated scene (assets/scene.js)?
+        keys = list(parts.keys())
+        def probe_one(k):
+            m = re.match(r"class-(\d+)/([^/]+)/section-(\d+)/([^/]+)$", k)
+            cls, book = int(m.group(1)), m.group(2)
+            chapdir = f"/book/{k}"
+            voc = is_vocational(catalog, cls, book)
+            st, data, final, headers, host = fetch_path(chapdir + "/assets/scene.js", CDN if voc else SITE)
+            return k, st, len(data), headers.get("etag", "")
+        scenes = {}
+        with concurrent.futures.ThreadPoolExecutor(24) as ex:
+            for k, st, n, etag in ex.map(probe_one, keys):
+                scenes[k] = {"status": st, "size": n, "etag": etag}
+        json.dump(scenes, open(out_dir + "/scenes.json", "w"), indent=0)
+        ok = {k: v for k, v in scenes.items() if v["status"] == 200 and v["size"] > 0}
+        print("scenes found:", len(ok), "of", len(keys))
+        print("by class:", collections.Counter(k.split("/")[0] for k in ok))
+        print("size buckets:", collections.Counter(("lt10k" if v["size"] < 10000 else "10-50k" if v["size"] < 50000 else "gt50k") for v in ok.values()))
+        print("sample:", list(ok.items())[:3])
+        if not args and not want_covers and not want_save_covers:
+            return
     if want_covers or args == []:
         # save the catalog + parts index themselves for local tooling
         json.dump(catalog, open(out_dir + "/catalog.json", "w"), ensure_ascii=False)
@@ -288,6 +314,21 @@ def main():
             for b in c["books"]:
                 if b.get("cover"):
                     covers.append(b["cover"])
+        if want_save_covers:
+            cdir = out_dir + "/covers"
+            os.makedirs(cdir, exist_ok=True)
+            def save(rel):
+                st, data, final, headers, host = fetch_path("/" + rel.lstrip("/"))
+                if st == 200 and data:
+                    open(os.path.join(cdir, os.path.basename(rel)), "wb").write(data)
+                return rel, st, len(data)
+            done = 0
+            with concurrent.futures.ThreadPoolExecutor(16) as ex:
+                for rel, st, n in ex.map(save, covers):
+                    done += (st == 200)
+            print("saved covers:", done, "of", len(covers))
+            if not args:
+                return
         res = {}
 
         def head(rel):
