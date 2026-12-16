@@ -1,0 +1,38 @@
+name: tmp-fetch
+on:
+  push:
+    paths:
+      - '.github/workflows/tmp-fetch.yml'
+  workflow_dispatch:
+permissions:
+  issues: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: fetch and report
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -u
+          OUT=/tmp/out.md
+          echo "## probe audio.js" > "$OUT"
+          for u in \
+            "https://porashona.bd/book/class-9/physics/section-7/toronggo-o-shobdo/assets/audio.js" \
+            "https://porashona.bd/book/class-7/science/section-8/shobder-kotha/assets/audio.js" ; do
+            echo "### $u" >> "$OUT"
+            echo '```' >> "$OUT"
+            curl -sS -m 30 -w "\nHTTP %{http_code} SIZE %{size_download}\n" "$u" | head -c 7000 >> "$OUT" || true
+            echo '```' >> "$OUT"
+          done
+          echo "### grep audio/ in toronggo main.js" >> "$OUT"
+          echo '```' >> "$OUT"
+          curl -sS -m 30 "https://porashona.bd/book/class-9/physics/section-7/toronggo-o-shobdo/assets/main.js" -o /tmp/m.js || true
+          grep -o "audio[^\"'\` )]*\|\.m4a\|\.mp3\|new Audio([^)]*)" /tmp/m.js | sort -u | head -30 >> "$OUT" || true
+          echo '```' >> "$OUT"
+          echo "### main.js import lines" >> "$OUT"
+          echo '```' >> "$OUT"
+          grep -o "^import[^;]*\|import(['\"][^'\"]*['\"])" /tmp/m.js | head -20 >> "$OUT" || true
+          echo '```' >> "$OUT"
+          head -c 14000 "$OUT" > /tmp/out2.md
+          gh issue comment 1 --body-file /tmp/out2.md || echo "comment failed"
