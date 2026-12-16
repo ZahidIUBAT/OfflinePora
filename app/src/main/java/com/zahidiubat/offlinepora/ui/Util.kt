@@ -15,6 +15,8 @@ fun toBn(s: String): String = buildString(s.length) {
 
 fun toBn(n: Int): String = toBn(n.toString())
 
+fun toBn(n: Long): String = toBn(n.toString())
+
 /** Human-readable size, e.g. "1.4 MB" / "480 KB". */
 fun formatBytes(bytes: Long): String {
     if (bytes <= 0) return "0 KB"

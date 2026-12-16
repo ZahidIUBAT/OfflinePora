@@ -51,6 +51,7 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.material3.Surface
 import com.zahidiubat.offlinepora.AppController
+import com.zahidiubat.offlinepora.R
 import com.zahidiubat.offlinepora.core.BookInfo
 import com.zahidiubat.offlinepora.data.DownloadMode
 import kotlinx.coroutines.delay

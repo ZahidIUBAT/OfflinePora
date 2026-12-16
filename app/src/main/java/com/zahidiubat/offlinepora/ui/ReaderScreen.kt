@@ -8,13 +8,6 @@ import android.webkit.WebResourceRequest
 import android.webkit.WebResourceResponse
 import android.webkit.WebView
 import android.webkit.WebViewClient
-import androidx.compose.animation.AnimatedVisibility
-import androidx.compose.animation.core.animateFloatAsState
-import androidx.compose.animation.core.tween
-import androidx.compose.animation.fadeIn
-import androidx.compose.animation.fadeOut
-import androidx.compose.animation.slideInVertically
-import androidx.compose.animation.slideOutVertically
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -308,12 +301,7 @@ fun ReaderScreen(
                 },
                 update = { wv -> webView = wv },
             )
-            AnimatedVisibility(
-                visible = pageLoading,
-                enter = fadeIn(tween(150)),
-                exit = fadeOut(tween(250)),
-                modifier = Modifier.fillMaxSize(),
-            ) {
+            if (pageLoading) {
                 Box(
                     modifier = Modifier
                         .fillMaxSize()

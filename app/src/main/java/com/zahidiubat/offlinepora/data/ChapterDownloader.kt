@@ -106,7 +106,7 @@ class ChapterDownloader(
                     store.writeFile(key, rel, res.bytes)
                     chapterFiles[rel] = ChapterFile(
                         res.bytes.size.toLong(),
-                        res.etag.ifEmpty { bytes.contentHashCode().toString() },
+                        res.etag.ifEmpty { path.hashCode().toString() },
                         sha256(res.bytes),
                     )
                     bytes += res.bytes.size

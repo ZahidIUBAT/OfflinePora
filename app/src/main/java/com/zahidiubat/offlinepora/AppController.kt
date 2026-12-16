@@ -92,7 +92,7 @@ class AppController(private val app: Application) {
     // ---------------- downloads ----------------
 
     fun enqueue(keys: List<String>, mode: DownloadMode) {
-        val todo = keys.filter { it.isNotEmpty() && ChapterDownloader.isValidKey(it) }
+        val todo = keys.filter { it.isNotEmpty() && com.zahidiubat.offlinepora.core.SitePaths.isValidChapterKey(it) }
         if (todo.isEmpty()) return
         for (k in todo) {
             errors.remove(k)
