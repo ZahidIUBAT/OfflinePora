@@ -10,8 +10,15 @@ and GSAP animations keep working offline.
   (Settings → অ্যাপের আপডেট) and installs the new APK through Android's package installer.
 - **195 books · 1,390 ready chapters** in the bundled catalog, searchable natively (Bangla-aware
   folding, so ভুল বানান like ি/ী or শ/ষ/স still finds the lesson).
-- Two download modes per chapter or whole book: **ভিডিও সহ** (with animated scenes + narration
-  clips) and **ভিডিও ছাড়া** (smaller, faster).
+- Two download modes per chapter or whole book: **অ্যানিমেটেড / Animated** (animated scenes +
+  narration audio) and **শুধু টেক্সট / Text only** (smaller, faster).
+- **Language switch** in Settings: the whole UI in **বাংলা** or **English** (class and book names
+  come from the site's own translation table, `assets/site/en.tsv`).
+- **New-lessons check** in Settings: compares the bundled catalog with porashona.bd's live
+  `catalog.json` / `parts.json`, lists new or changed chapters and merges them into the shelf and
+  search index so they can be downloaded right away.
+- Search results for chapters not on the phone yet show a **নামাও / Download** chip with live
+  progress — no need to open the chapter first.
 
 ## Install
 
@@ -33,11 +40,16 @@ download inside the app and open the system installer.
   Three.js, KaTeX, MathJax).
 - **Downloader** (`data/ChapterDownloader.kt`) walks each chapter's reference graph from the
   catalog's part list: lesson HTML → chapter `main.js`/`style.css` → imported modules, images,
-  audio and voice clips. Files are stored under `filesDir/chapters/<chapter>/…` with a manifest.
+  audio and voice clips. Lesson pages and `main.js`/`style.css` are mandatory: they are retried
+  and a chapter with a missing lesson is reported as failed (and its folder removed) instead of
+  being marked as downloaded. Files are stored under `filesDir/chapters/<chapter>/…` with a
+  manifest.
 - **Offline server** (`data/ReaderServer.kt`) intercepts every WebView request (`shouldInterceptRequest`)
-  and answers it from those files, the bundled shared files or the bundled libs. Any request that
-  would leave the device (analytics, Google Fonts, video gallery) is blocked, so reading never
-  touches the network.
+  and answers it from those files, the bundled shared files or the bundled libs. Extensionless
+  lesson pages are served as `text/html` (`SitePaths.mimeOfSitePath`) — the fix for the endless
+  loading spinner of v0.1.0. Any request that would leave the device (analytics, Google Fonts,
+  video gallery) is blocked, so reading never touches the network. Every page load in the reader
+  either finishes or ends in an error panel with retry (15 s watchdog, renderer-crash recovery).
 - **UI** is native Jetpack Compose (shelf by class, book page with chapter list and size estimates,
   reader with native part chips, search, downloads, settings). The lesson body itself is the site's
   original HTML.
@@ -51,7 +63,8 @@ download inside the app and open the system installer.
 
 CI (`.github/workflows/build.yml`) runs on every push:
 
-- JVM unit tests (`core/Fold`, `SitePaths`, `RefExtractor`, `Version`, `Search`, `Site`)
+- JVM unit tests (`core/Fold`, `SitePaths`, `RefExtractor`, `Version`, `Search`, `Site`, plus
+  `Loc` digits, lesson-page MIME, `ReleaseParsing`, `SiteContent` diff/merge)
 - debug APK uploaded as an artifact
 - on a `vX.Y.Z` tag (or a manual dispatch with "release"): builds the release APK, verifies with
   `apksigner` that it is signed with the project key (not the debug cert) and with `aapt2` that
@@ -65,8 +78,10 @@ git tag v0.2.0 <commit> && git push origin v0.2.0
 ```
 
 The workflow resolves `versionName = 0.2.0` and `versionCode = 200`, names the APK
-`OfflinePora-0.2.0-release.apk`, and creates the release. The in-app updater reads
-`/repos/ZahidIUBAT/OfflinePora/releases/latest` and compares the tag with the installed version.
+`OfflinePora-0.2.0-release.apk`, and creates the release. The in-app updater tries three sources
+in order — the GitHub REST API (`/releases/latest`), plain github.com (`/releases/latest` redirect
++ `/releases/expanded_assets/<tag>`), then the `releases.atom` feed — so a rate-limited API never
+leaves the user without an answer.
 
 ### Signing key
 
