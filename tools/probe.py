@@ -257,12 +257,13 @@ def crawl_chapter(catalog, parts, key, out_dir=None, max_files=6000, budget=240)
 
 
 def main():
-    args = sys.argv[1:]
+    args = [a for a in sys.argv[1:] if a != "--covers"]
+    want_covers = "--covers" in sys.argv[1:]
     out_dir = os.environ.get("PROBE_OUT", "probe-out")
     os.makedirs(out_dir, exist_ok=True)
     catalog = fetch_json(SITE + "/shared/data/catalog.json")
     parts = fetch_json(SITE + "/shared/data/parts.json")
-    if args == ["--covers"] or args == []:
+    if want_covers or args == []:
         # save the catalog + parts index themselves for local tooling
         json.dump(catalog, open(out_dir + "/catalog.json", "w"), ensure_ascii=False)
         json.dump(parts, open(out_dir + "/parts.json", "w"), ensure_ascii=False)
@@ -276,7 +277,7 @@ def main():
         json.dump({"icons": dict(icons), "no_cover": nocover}, open(out_dir + "/catalog-summary.json", "w"), ensure_ascii=False, indent=1)
         print("icons:", dict(icons))
         print("no cover:", nocover)
-        if args == []:
+        if not want_covers:
             return
         covers = []
         for c in catalog["classes"]:
