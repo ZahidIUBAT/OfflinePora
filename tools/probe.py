@@ -262,7 +262,22 @@ def main():
     os.makedirs(out_dir, exist_ok=True)
     catalog = fetch_json(SITE + "/shared/data/catalog.json")
     parts = fetch_json(SITE + "/shared/data/parts.json")
-    if args == ["--covers"]:
+    if args == ["--covers"] or args == []:
+        # save the catalog + parts index themselves for local tooling
+        json.dump(catalog, open(out_dir + "/catalog.json", "w"), ensure_ascii=False)
+        json.dump(parts, open(out_dir + "/parts.json", "w"), ensure_ascii=False)
+        icons = collections.Counter()
+        nocover = []
+        for c in catalog["classes"]:
+            for b in c["books"]:
+                icons[b.get("icon", "")] += 1
+                if not b.get("cover"):
+                    nocover.append(f"class-{c['n']}/{b['slug']}")
+        json.dump({"icons": dict(icons), "no_cover": nocover}, open(out_dir + "/catalog-summary.json", "w"), ensure_ascii=False, indent=1)
+        print("icons:", dict(icons))
+        print("no cover:", nocover)
+        if args == []:
+            return
         covers = []
         for c in catalog["classes"]:
             for b in c["books"]:

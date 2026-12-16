@@ -1,5 +1,3 @@
-class-6/math/section-1/swabhabik-shongkhya-o-bhognangsho
-class-1/math/section-1/tulona-kori
-class-6/english/section-1/going-to-a-new-school
-class-6/vocational/section-1/hand-tools-er-joto-kotha
-class-9/physics/section-1/bhoutik-rashi-ebong-tader-porimap
+class-6/science/section-1/boigganik-prokriya-o-porimap
+class-11/physics-1/section-1/bhoutojogot-o-porimap
+--covers
