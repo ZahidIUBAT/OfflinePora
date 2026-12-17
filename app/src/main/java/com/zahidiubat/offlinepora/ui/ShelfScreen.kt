@@ -59,8 +59,8 @@ import com.zahidiubat.offlinepora.AppController
 import com.zahidiubat.offlinepora.R
 import com.zahidiubat.offlinepora.core.BookInfo
 import com.zahidiubat.offlinepora.core.Catalog
+import com.zahidiubat.offlinepora.data.DownloadMode
 import com.zahidiubat.offlinepora.core.ClassInfo
-import com.zahidiubat.offlinepora.core.DownloadMode
 import com.zahidiubat.offlinepora.core.tr
 
 /**
@@ -300,7 +300,6 @@ private fun ClassChip(label: String, selected: Boolean, onClick: () -> Unit) {
 }
 
 /** One class: a header and a horizontal row of covers, closed by a plain rule. */
-@Composable
 @OptIn(ExperimentalFoundationApi::class)
 @Composable
 private fun ClassShelf(
@@ -382,7 +381,6 @@ private fun downloadedBooks(
  * The first shelf: every book that has something downloaded. Each cover carries its class
  * name underneath, so a book from class 9–10 is never mistaken for one from class 1.
  */
-@Composable
 @OptIn(ExperimentalFoundationApi::class)
 @Composable
 private fun DownloadedShelf(
@@ -453,7 +451,6 @@ private fun DownloadedShelf(
     }
 }
 
-@Composable
 @OptIn(ExperimentalFoundationApi::class)
 @Composable
 private fun ShelfBook(
