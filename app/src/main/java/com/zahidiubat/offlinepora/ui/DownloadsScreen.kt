@@ -15,7 +15,6 @@ import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.DeleteOutline
@@ -107,7 +106,7 @@ fun DownloadsScreen(
                             modifier = Modifier
                                 .fillMaxWidth()
                                 .padding(vertical = 4.dp)
-                                .clip(RoundedCornerShape(14.dp))
+                                .clip(SquircleShape(14.dp))
                                 .background(PoraColors.Paper)
                                 .padding(horizontal = 12.dp, vertical = 10.dp),
                         ) {
@@ -132,7 +131,7 @@ fun DownloadsScreen(
                                 modifier = Modifier
                                     .fillMaxWidth()
                                     .height(6.dp)
-                                    .clip(RoundedCornerShape(999.dp)),
+                                    .clip(SquircleShape(999.dp)),
                                 color = PoraColors.Accent,
                                 trackColor = PoraColors.PaperDeep,
                             )
@@ -157,7 +156,7 @@ fun DownloadsScreen(
                             modifier = Modifier
                                 .fillMaxWidth()
                                 .padding(vertical = 4.dp)
-                                .clip(RoundedCornerShape(14.dp))
+                                .clip(SquircleShape(14.dp))
                                 .background(PoraColors.Paper)
                                 .clickable { onOpen(m.key, "intro") }
                                 .padding(horizontal = 12.dp, vertical = 10.dp),
@@ -186,7 +185,7 @@ fun DownloadsScreen(
                                 style = MaterialTheme.typography.labelSmall,
                                 color = if (m.mode == com.zahidiubat.offlinepora.data.DownloadMode.VIDEO) PoraColors.AccentDeep else PoraColors.Ink2,
                                 modifier = Modifier
-                                    .clip(RoundedCornerShape(999.dp))
+                                    .clip(SquircleShape(999.dp))
                                     .background(if (m.mode == com.zahidiubat.offlinepora.data.DownloadMode.VIDEO) PoraColors.GoldSoft else PoraColors.PaperDeep)
                                     .padding(horizontal = 8.dp, vertical = 4.dp),
                             )

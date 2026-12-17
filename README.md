@@ -20,6 +20,8 @@ and GSAP animations keep working offline.
 - **New-lessons check** in Settings: compares the bundled catalog with porashona.bd's live
   `catalog.json` / `parts.json`, lists new or changed chapters and merges them into the shelf and
   search index so they can be downloaded right away.
+- Long-press any book on the shelf to download all its ready chapters in one step (choose the mode in the sheet).
+- Monochrome design: neutral greys and black ink; book covers are shown in greyscale; corners are squircles.
 - Search results for chapters not on the phone yet show a **নামাও / Download** chip with live
   progress — no need to open the chapter first.
 

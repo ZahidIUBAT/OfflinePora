@@ -4,7 +4,9 @@ import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -23,14 +25,19 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Download
 import androidx.compose.material.icons.filled.DownloadDone
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.Settings
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -40,6 +47,8 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.hapticfeedback.HapticFeedbackType
+import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
@@ -49,7 +58,9 @@ import androidx.compose.ui.unit.dp
 import com.zahidiubat.offlinepora.AppController
 import com.zahidiubat.offlinepora.R
 import com.zahidiubat.offlinepora.core.BookInfo
+import com.zahidiubat.offlinepora.core.Catalog
 import com.zahidiubat.offlinepora.core.ClassInfo
+import com.zahidiubat.offlinepora.core.DownloadMode
 import com.zahidiubat.offlinepora.core.tr
 
 /**
@@ -67,6 +78,13 @@ fun ShelfScreen(
 ) {
     val catalog = controller.catalog
     var selectedClass by remember { mutableStateOf<Int?>(null) }
+    // The book being long-pressed: opens the "download all chapters" sheet.
+    var downloadTarget by remember { mutableStateOf<Pair<ClassInfo, BookInfo>?>(null) }
+    val haptic = LocalHapticFeedback.current
+    val onLongPressBook: (ClassInfo, BookInfo) -> Unit = { cl, book ->
+        haptic.performHapticFeedback(HapticFeedbackType.LongPress)
+        downloadTarget = cl to book
+    }
 
     Column(
         modifier = Modifier
@@ -77,7 +95,7 @@ fun ShelfScreen(
         Column(
             modifier = Modifier
                 .fillMaxWidth()
-                .background(Brush.verticalGradient(listOf(Color(0xFFF6E8CC), PoraColors.Cream)))
+                .background(Brush.verticalGradient(listOf(Color(0xFFFFFFFF), PoraColors.Cream)))
                 .statusBarsPadding()
                 .padding(start = 18.dp, end = 6.dp, top = 12.dp, bottom = 8.dp),
         ) {
@@ -87,7 +105,7 @@ fun ShelfScreen(
                     contentDescription = null,
                     modifier = Modifier
                         .size(46.dp)
-                        .clip(RoundedCornerShape(13.dp)),
+                        .clip(SquircleShape(13.dp)),
                 )
                 Spacer(Modifier.width(12.dp))
                 Column(modifier = Modifier.weight(1f)) {
@@ -111,7 +129,7 @@ fun ShelfScreen(
                                 color = Color.White,
                                 modifier = Modifier
                                     .align(Alignment.TopEnd)
-                                    .clip(RoundedCornerShape(999.dp))
+                                    .clip(SquircleShape(999.dp))
                                     .background(PoraColors.AccentDeep)
                                     .padding(horizontal = 4.dp),
                             )
@@ -175,11 +193,91 @@ fun ShelfScreen(
                         controller = controller,
                         items = downloadedBooks(controller, catalog, selectedClass),
                         onOpenBook = onOpenBook,
+                        onLongPressBook = onLongPressBook,
                     )
                 }
                 classes.forEach { cl ->
-                    item(key = "cl-${cl.n}") { ClassShelf(controller, cl, onOpenBook) }
+                    item(key = "cl-${cl.n}") { ClassShelf(controller, cl, onOpenBook, onLongPressBook) }
                 }
+            }
+        }
+    }
+
+    downloadTarget?.let { (cl, book) ->
+        BookDownloadSheet(controller, cl, book) { downloadTarget = null }
+    }
+}
+
+/**
+ * Long-press on a book: download every ready chapter of it in one go. Chapters already on the
+ * phone in the chosen mode are skipped by the queue, so this is safe to repeat.
+ */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+private fun BookDownloadSheet(
+    controller: AppController,
+    cl: ClassInfo,
+    book: BookInfo,
+    onDismiss: () -> Unit,
+) {
+    var mode by remember { mutableStateOf(controller.defaultMode) }
+    val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
+    val cat: Catalog? = controller.catalog
+    val keys = cat?.keysForBooks(listOf(book.index)) ?: emptyList()
+    val alreadyHave = keys.count { controller.installed[it]?.mode == mode }
+    val toFetch = keys.filter { controller.installed[it]?.mode != mode }
+    val sizeMb = toFetch.sumOf { k ->
+        val m = cat?.metaFor(k)
+        if (mode == DownloadMode.VIDEO) m?.videoMb ?: 0.4 else m?.plainMb ?: 0.4
+    }
+
+    ModalBottomSheet(onDismissRequest = onDismiss, sheetState = sheetState) {
+        Column(modifier = Modifier.fillMaxWidth().padding(horizontal = 20.dp).padding(bottom = 28.dp)) {
+            Text(
+                text = bookTitle(controller, book),
+                style = MaterialTheme.typography.titleLarge,
+                color = PoraColors.Ink,
+            )
+            Text(
+                text = classLabel(controller, cl),
+                style = MaterialTheme.typography.bodySmall,
+                color = PoraColors.Ink3,
+            )
+            Spacer(Modifier.height(14.dp))
+            Text(
+                text = tr("${toBn(keys.size)} টি অধ্যায়ের সবগুলো নামানো হবে", "Download all ${keys.size} chapters"),
+                style = MaterialTheme.typography.bodyMedium,
+                color = PoraColors.Ink,
+            )
+            if (alreadyHave > 0) {
+                Text(
+                    text = tr("${toBn(alreadyHave)} টি আগে থেকেই ফোনে আছে", "${toBn(alreadyHave)} already on the phone"),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = PoraColors.Ink3,
+                )
+            }
+            Spacer(Modifier.height(12.dp))
+            ModeChooser(selected = mode, onSelect = { mode = it })
+            Spacer(Modifier.height(10.dp))
+            Text(
+                text = tr("আনুমানিক আকার: ≈ ${formatMb(sizeMb)}", "Estimated size: ≈ ${formatMb(sizeMb)}"),
+                style = MaterialTheme.typography.bodySmall,
+                color = PoraColors.Ink2,
+            )
+            Spacer(Modifier.height(16.dp))
+            Button(
+                onClick = {
+                    controller.defaultMode = mode
+                    controller.enqueue(keys, mode)
+                    onDismiss()
+                },
+                enabled = toFetch.isNotEmpty(),
+                colors = ButtonDefaults.buttonColors(containerColor = PoraColors.Ink, contentColor = Color.White),
+                modifier = Modifier.fillMaxWidth(),
+            ) {
+                Icon(Icons.Filled.Download, null, modifier = Modifier.size(18.dp))
+                Spacer(Modifier.width(6.dp))
+                Text(tr("সব অধ্যায় নামাও", "Download all chapters"))
             }
         }
     }
@@ -194,7 +292,7 @@ private fun ClassChip(label: String, selected: Boolean, onClick: () -> Unit) {
         style = MaterialTheme.typography.labelLarge,
         color = fg,
         modifier = Modifier
-            .clip(RoundedCornerShape(999.dp))
+            .clip(SquircleShape(999.dp))
             .background(bg)
             .clickable(onClick = onClick)
             .padding(horizontal = 14.dp, vertical = 8.dp),
@@ -203,7 +301,14 @@ private fun ClassChip(label: String, selected: Boolean, onClick: () -> Unit) {
 
 /** One class: a header and a horizontal row of covers, closed by a plain rule. */
 @Composable
-private fun ClassShelf(controller: AppController, cl: ClassInfo, onOpenBook: (BookInfo) -> Unit) {
+@OptIn(ExperimentalFoundationApi::class)
+@Composable
+private fun ClassShelf(
+    controller: AppController,
+    cl: ClassInfo,
+    onOpenBook: (BookInfo) -> Unit,
+    onLongPressBook: (ClassInfo, BookInfo) -> Unit,
+) {
     Column(modifier = Modifier.fillMaxWidth()) {
         Row(
             modifier = Modifier
@@ -240,6 +345,7 @@ private fun ClassShelf(controller: AppController, cl: ClassInfo, onOpenBook: (Bo
                         translationY = offset
                     },
                     onClick = { onOpenBook(book) },
+                    onLongClick = { onLongPressBook(cl, book) },
                 )
             }
         }
@@ -277,10 +383,13 @@ private fun downloadedBooks(
  * name underneath, so a book from class 9–10 is never mistaken for one from class 1.
  */
 @Composable
+@OptIn(ExperimentalFoundationApi::class)
+@Composable
 private fun DownloadedShelf(
     controller: AppController,
     items: List<Pair<ClassInfo, BookInfo>>,
     onOpenBook: (BookInfo) -> Unit,
+    onLongPressBook: (ClassInfo, BookInfo) -> Unit,
 ) {
     Column(modifier = Modifier.fillMaxWidth()) {
         Text(
@@ -310,8 +419,8 @@ private fun DownloadedShelf(
                                 this.alpha = alpha
                                 translationY = offset
                             }
-                            .clip(RoundedCornerShape(16.dp))
-                            .clickable { onOpenBook(book) },
+                            .clip(SquircleShape(16.dp))
+                            .combinedClickable(onClick = { onOpenBook(book) }, onLongClick = { onLongPressBook(cl, book) }),
                         horizontalAlignment = Alignment.CenterHorizontally,
                     ) {
                         BookCover(controller, book, width = 104.dp)
@@ -345,19 +454,22 @@ private fun DownloadedShelf(
 }
 
 @Composable
+@OptIn(ExperimentalFoundationApi::class)
+@Composable
 private fun ShelfBook(
     controller: AppController,
     book: BookInfo,
     modifier: Modifier = Modifier,
     onClick: () -> Unit,
+    onLongClick: () -> Unit,
 ) {
     val ready = remember(book) { book.chapters.count { it.ready } }
     val downloaded = book.chapters.count { it.ready && controller.installed.containsKey(it.key) }
     Column(
         modifier = modifier
             .width(104.dp)
-            .clip(RoundedCornerShape(16.dp))
-            .clickable(onClick = onClick)
+            .clip(SquircleShape(16.dp))
+            .combinedClickable(onClick = onClick, onLongClick = onLongClick)
             .padding(bottom = 2.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
@@ -369,7 +481,7 @@ private fun ShelfBook(
                         .align(Alignment.TopEnd)
                         .padding(5.dp)
                         .size(22.dp)
-                        .clip(RoundedCornerShape(999.dp))
+                        .clip(SquircleShape(999.dp))
                         .background(PoraColors.Leaf),
                     contentAlignment = Alignment.Center,
                 ) {

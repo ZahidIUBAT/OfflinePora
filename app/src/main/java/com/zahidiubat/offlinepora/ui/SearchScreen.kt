@@ -17,7 +17,6 @@ import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
@@ -111,7 +110,7 @@ fun SearchScreen(
                     )
                 },
                 singleLine = true,
-                shape = RoundedCornerShape(16.dp),
+                shape = SquircleShape(16.dp),
                 leadingIcon = { Icon(Icons.Filled.Search, null, tint = PoraColors.Ink2) },
                 trailingIcon = {
                     if (query.isNotEmpty()) {
@@ -212,7 +211,7 @@ private fun FilterChipPora(label: String, selected: Boolean, onClick: () -> Unit
         style = MaterialTheme.typography.labelMedium,
         color = fg,
         modifier = Modifier
-            .clip(RoundedCornerShape(999.dp))
+            .clip(SquircleShape(999.dp))
             .background(bg)
             .clickable(onClick = onClick)
             .padding(horizontal = 12.dp, vertical = 6.dp),
@@ -234,7 +233,7 @@ private fun SearchResultRow(
         modifier = Modifier
             .fillMaxWidth()
             .padding(vertical = 4.dp)
-            .clip(RoundedCornerShape(14.dp))
+            .clip(SquircleShape(14.dp))
             .background(PoraColors.Paper)
             .clickable(onClick = onClick)
             .padding(horizontal = 12.dp, vertical = 10.dp),
@@ -243,7 +242,7 @@ private fun SearchResultRow(
             Box(
                 modifier = Modifier
                     .size(30.dp)
-                    .clip(RoundedCornerShape(9.dp))
+                    .clip(SquircleShape(9.dp))
                     .background(
                         when (r.kind) {
                             0 -> PoraColors.GoldSoft
@@ -298,7 +297,7 @@ private fun SearchResultRow(
                             modifier = Modifier
                                 .width(42.dp)
                                 .height(4.dp)
-                                .clip(RoundedCornerShape(999.dp)),
+                                .clip(SquircleShape(999.dp)),
                             color = PoraColors.Accent,
                             trackColor = PoraColors.PaperDeep,
                         )
@@ -315,7 +314,7 @@ private fun SearchResultRow(
                 ch.key.isNotEmpty() -> {
                     Row(
                         modifier = Modifier
-                            .clip(RoundedCornerShape(999.dp))
+                            .clip(SquircleShape(999.dp))
                             .background(PoraColors.PaperDeep)
                             .clickable(onClick = onDownload)
                             .padding(horizontal = 10.dp, vertical = 6.dp),

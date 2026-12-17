@@ -51,7 +51,7 @@ fun modeSubtitle(mode: DownloadMode): String =
 /** Parse "#rrggbb" into a Compose Color, falling back to the accent colour. */
 fun parseColor(hex: String): Color {
     val h = hex.trim().removePrefix("#")
-    return try {
+    val c = try {
         when (h.length) {
             6 -> Color(0xFF000000 or h.toLong(16))
             8 -> Color(h.toLong(16))
@@ -60,6 +60,14 @@ fun parseColor(hex: String): Color {
     } catch (e: Exception) {
         PoraColors.Accent
     }
+    // Monochrome app: every book tint is reduced to its grey value.
+    return greyOf(c)
+}
+
+/** Perceptual luminance as a neutral grey (same alpha). */
+fun greyOf(c: Color): Color {
+    val l = 0.299f * c.red + 0.587f * c.green + 0.114f * c.blue
+    return Color(l, l, l, c.alpha)
 }
 
 @DrawableRes

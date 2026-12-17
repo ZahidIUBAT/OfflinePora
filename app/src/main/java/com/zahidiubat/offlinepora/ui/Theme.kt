@@ -14,24 +14,26 @@ import androidx.compose.ui.unit.sp
 import com.zahidiubat.offlinepora.R
 
 object PoraColors {
-    val Cream = Color(0xFFFBF4E6)
-    val Paper = Color(0xFFFFFCF2)
-    val PaperDeep = Color(0xFFF4EAD4)
-    val Ink = Color(0xFF1F2A44)
-    val Ink2 = Color(0xFF5B6478)
-    val Ink3 = Color(0xFF8A8FA0)
-    val Accent = Color(0xFFFF8A3D)
-    val AccentDeep = Color(0xFFE8702A)
-    val Gold = Color(0xFFE8A317)
-    val GoldSoft = Color(0xFFFBE7B5)
-    val Leaf = Color(0xFF2F8F5B)
-    val LeafSoft = Color(0xFFD5ECDC)
-    val Red = Color(0xFFC4402F)
-    val RedSoft = Color(0xFFF8DDD7)
-    val Sky = Color(0xFF3A6FB0)
-    val SkySoft = Color(0xFFDBE7F6)
-    val Plum = Color(0xFF7A3E8E)
-    val Edge = Color(0xFFE7DCC4)
+    // Monochrome: neutral greys, black ink. Names are kept from the old palette so every
+    // screen picks the new look up without per-screen edits.
+    val Cream = Color(0xFFF2F2F2)
+    val Paper = Color(0xFFFFFFFF)
+    val PaperDeep = Color(0xFFE9E9E9)
+    val Ink = Color(0xFF111111)
+    val Ink2 = Color(0xFF4A4A4A)
+    val Ink3 = Color(0xFF8A8A8A)
+    val Accent = Color(0xFF111111)
+    val AccentDeep = Color(0xFF111111)
+    val Gold = Color(0xFF555555)
+    val GoldSoft = Color(0xFFE2E2E2)
+    val Leaf = Color(0xFF111111)
+    val LeafSoft = Color(0xFFE2E2E2)
+    val Red = Color(0xFF3A3A3A)
+    val RedSoft = Color(0xFFE4E4E4)
+    val Sky = Color(0xFF444444)
+    val SkySoft = Color(0xFFE6E6E6)
+    val Plum = Color(0xFF555555)
+    val Edge = Color(0xFFD9D9D9)
 }
 
 val PoraFontFamily = FontFamily(

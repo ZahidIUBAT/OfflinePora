@@ -5,7 +5,6 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
@@ -25,7 +24,7 @@ fun BookIcon(iconName: String, colorHex: String, size: Dp = 52.dp, modifier: Mod
     Box(
         modifier = modifier
             .size(size)
-            .clip(RoundedCornerShape(size * 0.28f))
+            .clip(SquircleShape(size * 0.28f))
             .background(tint.copy(alpha = 0.14f)),
         contentAlignment = Alignment.Center,
     ) {
@@ -48,7 +47,7 @@ fun IconBadge(
     Box(
         modifier = modifier
             .size(size)
-            .clip(RoundedCornerShape(size * 0.3f))
+            .clip(SquircleShape(size * 0.3f))
             .background(tint.copy(alpha = 0.13f)),
         contentAlignment = Alignment.Center,
     ) {

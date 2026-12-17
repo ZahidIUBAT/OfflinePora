@@ -15,7 +15,6 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.CheckCircle
@@ -117,7 +116,7 @@ fun SettingsScreen(controller: AppController, onBack: () -> Unit) {
                         Row(
                             modifier = Modifier
                                 .fillMaxWidth()
-                                .clip(RoundedCornerShape(16.dp))
+                                .clip(SquircleShape(16.dp))
                                 .background(PoraColors.PaperDeep)
                                 .padding(4.dp),
                             horizontalArrangement = Arrangement.spacedBy(4.dp),
@@ -301,7 +300,7 @@ private fun LanguageChip(
     val bg = if (active) PoraColors.Paper else Color.Transparent
     Column(
         modifier = modifier
-            .clip(RoundedCornerShape(13.dp))
+            .clip(SquircleShape(13.dp))
             .background(bg)
             .clickable(onClick = onClick)
             .padding(horizontal = 10.dp, vertical = 10.dp),
@@ -380,7 +379,7 @@ private fun UpdatePanel(controller: AppController) {
                         color = PoraColors.Ink2,
                         modifier = Modifier
                             .fillMaxWidth()
-                            .clip(RoundedCornerShape(10.dp))
+                            .clip(SquircleShape(10.dp))
                             .background(PoraColors.PaperDeep)
                             .padding(10.dp),
                     )
@@ -413,7 +412,7 @@ private fun UpdatePanel(controller: AppController) {
                     modifier = Modifier
                         .fillMaxWidth()
                         .height(6.dp)
-                        .clip(RoundedCornerShape(999.dp)),
+                        .clip(SquircleShape(999.dp)),
                     color = PoraColors.Accent,
                     trackColor = PoraColors.PaperDeep,
                 )
@@ -589,7 +588,7 @@ private fun SiteDiffList(controller: AppController, diff: ContentDiff) {
     Column(
         modifier = Modifier
             .fillMaxWidth()
-            .clip(RoundedCornerShape(10.dp))
+            .clip(SquircleShape(10.dp))
             .background(PoraColors.PaperDeep)
             .padding(10.dp),
         verticalArrangement = Arrangement.spacedBy(4.dp),

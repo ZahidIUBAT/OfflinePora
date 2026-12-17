@@ -18,7 +18,6 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.CloudDownload
@@ -66,6 +65,12 @@ fun appear(index: Int): Pair<Float, Float> {
     return alpha to offset
 }
 
+/** Greyscale filter: the app is monochrome, so artwork is shown without colour. */
+val GreyScale: androidx.compose.ui.graphics.ColorFilter =
+    androidx.compose.ui.graphics.ColorFilter.colorMatrix(
+        androidx.compose.ui.graphics.ColorMatrix().apply { setToSaturation(0f) },
+    )
+
 /** The book cover card used on the shelf grid and the book header. */
 @Composable
 fun BookCover(
@@ -80,10 +85,10 @@ fun BookCover(
         if (book.cover.isNotEmpty()) bitmap = controller.loadCover(book.cover)
     }
     val tint = parseColor(book.color)
-    val shape = RoundedCornerShape(14.dp)
+    val shape = SquircleShape(14.dp)
     val base = modifier
         .width(width)
-        .shadow(10.dp, shape, ambientColor = Color(0x331F2A44), spotColor = Color(0x441F2A44))
+        .shadow(6.dp, shape, ambientColor = Color(0x33000000), spotColor = Color(0x44000000))
         .clip(shape)
         .background(Brush.verticalGradient(listOf(tint.copy(alpha = 0.92f), tint.copy(alpha = 0.72f))))
         .then(if (onClick != null) Modifier.clickable(onClick = onClick) else Modifier)
@@ -95,6 +100,7 @@ fun BookCover(
                 bitmap = bmp,
                 contentDescription = book.title,
                 contentScale = ContentScale.Crop,
+                colorFilter = GreyScale,
                 modifier = Modifier.matchParentSize(),
             )
         } else {
@@ -103,6 +109,7 @@ fun BookCover(
                 Image(
                     painter = androidx.compose.ui.res.painterResource(bookIconRes(book.icon)),
                     contentDescription = null,
+                    colorFilter = GreyScale,
                     modifier = Modifier.size(width * 0.5f),
                 )
             }
@@ -125,7 +132,7 @@ fun BookCover(
             modifier = Modifier
                 .align(Alignment.BottomCenter)
                 .fillMaxWidth()
-                .background(Brush.verticalGradient(listOf(Color(0x00000000), Color(0xAA1F2A44))))
+                .background(Brush.verticalGradient(listOf(Color(0x00000000), Color(0xCC111111))))
                 .padding(horizontal = 8.dp, vertical = 6.dp),
         ) {
             Text(
@@ -172,7 +179,7 @@ fun ChapterStateBadge(
         installed != null -> {
             Row(
                 modifier = Modifier
-                    .clip(RoundedCornerShape(999.dp))
+                    .clip(SquircleShape(999.dp))
                     .background(PoraColors.LeafSoft)
                     .clickable(onClick = onClick)
                     .padding(horizontal = 10.dp, vertical = 6.dp),
@@ -190,7 +197,7 @@ fun ChapterStateBadge(
         else -> {
             Row(
                 modifier = Modifier
-                    .clip(RoundedCornerShape(999.dp))
+                    .clip(SquircleShape(999.dp))
                     .background(if (error != null) PoraColors.RedSoft else PoraColors.PaperDeep)
                     .clickable(onClick = onClick)
                     .padding(horizontal = 10.dp, vertical = 6.dp),
@@ -231,7 +238,7 @@ fun SectionTitle(text: String, modifier: Modifier = Modifier, action: String? = 
                 style = MaterialTheme.typography.labelLarge,
                 color = PoraColors.AccentDeep,
                 modifier = Modifier
-                    .clip(RoundedCornerShape(999.dp))
+                    .clip(SquircleShape(999.dp))
                     .clickable(onClick = onAction)
                     .padding(horizontal = 8.dp, vertical = 4.dp),
             )
@@ -247,7 +254,7 @@ fun StatPill(text: String, tint: Color = PoraColors.Ink2, bg: Color = PoraColors
         style = MaterialTheme.typography.labelMedium,
         color = tint,
         modifier = Modifier
-            .clip(RoundedCornerShape(999.dp))
+            .clip(SquircleShape(999.dp))
             .background(bg)
             .padding(horizontal = 10.dp, vertical = 5.dp),
     )
@@ -263,7 +270,7 @@ fun ModeChooser(
     Row(
         modifier = modifier
             .fillMaxWidth()
-            .clip(RoundedCornerShape(16.dp))
+            .clip(SquircleShape(16.dp))
             .background(PoraColors.PaperDeep)
             .padding(4.dp),
         horizontalArrangement = Arrangement.spacedBy(4.dp),
@@ -300,8 +307,8 @@ private fun ModeChip(
     val elevation = if (active) 6.dp else 0.dp
     Column(
         modifier = modifier
-            .shadow(elevation, RoundedCornerShape(13.dp))
-            .clip(RoundedCornerShape(13.dp))
+            .shadow(elevation, SquircleShape(13.dp))
+            .clip(SquircleShape(13.dp))
             .background(bg)
             .clickable(onClick = onClick)
             .padding(horizontal = 10.dp, vertical = 10.dp)
@@ -354,7 +361,7 @@ fun EmptyState(title: String, subtitle: String, modifier: Modifier = Modifier) {
 fun PoraCard(modifier: Modifier = Modifier, content: @Composable () -> Unit) {
     Surface(
         modifier = modifier,
-        shape = RoundedCornerShape(18.dp),
+        shape = SquircleShape(18.dp),
         color = PoraColors.Paper,
         shadowElevation = 1.dp,
         tonalElevation = 0.dp,

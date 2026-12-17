@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="cream">#FBF4E6</color>
-    <color name="paper">#FFFCF2</color>
-    <color name="ink">#1F2A44</color>
-    <color name="accent">#FF8A3D</color>
-    <color name="ic_launcher_background">#FBF4E6</color>
+    <color name="cream">#F2F2F2</color>
+    <color name="paper">#FFFFFF</color>
+    <color name="ink">#111111</color>
+    <color name="accent">#111111</color>
+    <color name="ic_launcher_background">#F2F2F2</color>
 </resources>

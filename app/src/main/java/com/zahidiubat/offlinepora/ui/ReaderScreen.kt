@@ -27,7 +27,6 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.lazy.rememberLazyListState
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
@@ -191,7 +190,7 @@ fun ReaderScreen(
                     if (installed != null) {
                         Row(
                             modifier = Modifier
-                                .clip(RoundedCornerShape(999.dp))
+                                .clip(SquircleShape(999.dp))
                                 .background(PoraColors.LeafSoft)
                                 .padding(horizontal = 10.dp, vertical = 5.dp),
                             verticalAlignment = Alignment.CenterVertically,
@@ -243,7 +242,7 @@ fun ReaderScreen(
                     Row(
                         modifier = Modifier
                             .padding(end = 8.dp)
-                            .clip(RoundedCornerShape(999.dp))
+                            .clip(SquircleShape(999.dp))
                             .background(bg)
                             .clickable { if (p != part) part = p }
                             .padding(horizontal = 13.dp, vertical = 8.dp),
@@ -253,7 +252,7 @@ fun ReaderScreen(
                             Icon(
                                 Icons.Filled.CheckCircle,
                                 contentDescription = null,
-                                tint = if (selected) Color(0xFF8FE3B0) else PoraColors.Leaf,
+                                tint = if (selected) Color.White else PoraColors.Leaf,
                                 modifier = Modifier.size(14.dp),
                             )
                             Spacer(Modifier.width(5.dp))
@@ -291,7 +290,7 @@ fun ReaderScreen(
                         modifier = Modifier.fillMaxSize(),
                         factory = { context ->
                             WebView(context).apply {
-                                setBackgroundColor(AndroidColor.parseColor("#FBF4E6"))
+                                setBackgroundColor(AndroidColor.parseColor("#F2F2F2"))
                                 settings.javaScriptEnabled = true
                                 settings.domStorageEnabled = true
                                 settings.databaseEnabled = true
@@ -556,7 +555,7 @@ private fun NotDownloadedPanel(
                     modifier = Modifier
                         .fillMaxWidth(0.7f)
                         .height(6.dp)
-                        .clip(RoundedCornerShape(999.dp)),
+                        .clip(SquircleShape(999.dp)),
                     color = PoraColors.Accent,
                     trackColor = PoraColors.PaperDeep,
                 )

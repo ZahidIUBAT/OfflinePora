@@ -19,7 +19,6 @@ import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.DeleteOutline
@@ -189,7 +188,7 @@ fun BookScreen(
                     modifier = Modifier
                         .fillMaxWidth()
                         .padding(horizontal = 12.dp, vertical = 4.dp)
-                        .clip(RoundedCornerShape(16.dp))
+                        .clip(SquircleShape(16.dp))
                         .background(PoraColors.Paper)
                         .clickable(enabled = ch.key.isNotEmpty()) {
                             expanded = if (isOpen) null else ch.key
@@ -203,7 +202,7 @@ fun BookScreen(
                         Box(
                             modifier = Modifier
                                 .size(38.dp)
-                                .clip(RoundedCornerShape(12.dp))
+                                .clip(SquircleShape(12.dp))
                                 .background(if (installed != null) PoraColors.LeafSoft else PoraColors.PaperDeep),
                             contentAlignment = Alignment.Center,
                         ) {
