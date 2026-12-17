@@ -1,4 +1,4 @@
-# OfflinePora — পড়াশোনা অফলাইন
+# Porashona — পড়াশোনা অফলাইন
 
 An Android app that downloads chapters of [porashona.bd](https://porashona.bd) — the animated Bengali
 school-textbook lessons — so they can be studied **without internet**. The original lesson pages are
@@ -6,6 +6,9 @@ rendered in a WebView straight from files on the phone; the site's own CSS, Math
 and GSAP animations keep working offline.
 
 - **Android 16+** (minSdk 36)
+- Package name `com.zahid.porashona` (app name "Porashona"). Builds from before v0.3.0 used
+  `com.zahidiubat.offlinepora`; Android treats the two as different apps, so they must be
+  uninstalled manually — there is no in-place update between them.
 - Distributed as a signed APK on [GitHub Releases](../../releases); the app checks for updates itself
   (Settings → অ্যাপের আপডেট) and installs the new APK through Android's package installer.
 - **195 books · 1,390 ready chapters** in the bundled catalog, searchable natively (Bangla-aware
@@ -22,7 +25,7 @@ and GSAP animations keep working offline.
 
 ## Install
 
-1. Open the [latest release](../../releases/latest) and download `OfflinePora-<version>-release.apk`.
+1. Open the [latest release](../../releases/latest) and download `OfflinePora-<version>-release.apk` (versions from v0.3.0 on).
 2. On the phone, allow "install unknown apps" for the browser/files app when Android asks.
 3. Open the app → pick a class → open a book → **নামাও** (a chapter, or the whole book).
 4. Downloaded chapters appear under **নামানো অধ্যায়** and open fully offline.
@@ -57,7 +60,7 @@ download inside the app and open the system installer.
 ## Build
 
 ```
-./gradlew testDebugUnitTest assembleDebug     # debug build, applicationId …offlinepora.debug
+./gradlew testDebugUnitTest assembleDebug     # debug build, applicationId com.zahid.porashona.debug
 ./gradlew assembleRelease                     # signed with signing/offlinepora.p12
 ```
 
@@ -74,11 +77,11 @@ CI (`.github/workflows/build.yml`) runs on every push:
 ### Publishing a release
 
 ```
-git tag v0.2.0 <commit> && git push origin v0.2.0
+git tag v0.3.0 <commit> && git push origin v0.3.0
 ```
 
-The workflow resolves `versionName = 0.2.0` and `versionCode = 200`, names the APK
-`OfflinePora-0.2.0-release.apk`, and creates the release. The in-app updater tries three sources
+The workflow resolves `versionName = 0.3.0` and `versionCode = 300`, names the APK
+`OfflinePora-0.3.0-release.apk`, and creates the release. The in-app updater tries three sources
 in order — the GitHub REST API (`/releases/latest`), plain github.com (`/releases/latest` redirect
 + `/releases/expanded_assets/<tag>`), then the `releases.atom` feed — so a rate-limited API never
 leaves the user without an answer.

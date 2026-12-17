@@ -96,11 +96,6 @@ fun ShelfScreen(
                         style = MaterialTheme.typography.headlineMedium,
                         color = PoraColors.Ink,
                     )
-                    Text(
-                        text = tr("অ্যানিমেশনে বাংলায় পাঠ্যবই · অফলাইনে", "Animated Bengali textbooks · offline"),
-                        style = MaterialTheme.typography.bodySmall,
-                        color = PoraColors.Ink2,
-                    )
                 }
                 IconButton(onClick = onOpenSearch) {
                     Icon(Icons.Filled.Search, contentDescription = tr("খুঁজুন", "Search"), tint = PoraColors.Ink)
@@ -128,15 +123,12 @@ fun ShelfScreen(
                 }
             }
 
-            Spacer(Modifier.height(10.dp))
-            Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
-                val cat = catalog
-                if (cat != null) {
-                    StatPill(tr("${toBn(cat.books.size)} বই", "${toBn(cat.books.size)} books"), PoraColors.Ink, PoraColors.Paper)
-                    StatPill(tr("${toBn(cat.chapters.count { it.ready })} অধ্যায়", "${toBn(cat.chapters.count { it.ready })} chapters"), PoraColors.Ink, PoraColors.Paper)
+            val active = controller.progress.size
+            if (active > 0) {
+                Spacer(Modifier.height(10.dp))
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    StatPill(tr("${toBn(active)} নামছে…", "${toBn(active)} downloading…"), PoraColors.AccentDeep, PoraColors.GoldSoft)
                 }
-                val active = controller.progress.size
-                if (active > 0) StatPill(tr("${toBn(active)} নামছে…", "${toBn(active)} downloading…"), PoraColors.AccentDeep, PoraColors.GoldSoft)
             }
             Spacer(Modifier.height(10.dp))
 
@@ -149,7 +141,7 @@ fun ShelfScreen(
                     horizontalArrangement = Arrangement.spacedBy(8.dp),
                 ) {
                     ClassChip(tr("সব শ্রেণি", "All classes"), selectedClass == null) { selectedClass = null }
-                    cat.classes.forEach { cl ->
+                    cat.classes.sortedByDescending { it.n }.forEach { cl ->
                         ClassChip(classChipLabel(controller, cl), selectedClass == cl.n) {
                             selectedClass = if (selectedClass == cl.n) null else cl.n
                         }
@@ -172,11 +164,19 @@ fun ShelfScreen(
                 }
             }
         } else {
-            val classes = if (selectedClass == null) catalog.classes else catalog.classes.filter { it.n == selectedClass }
+            val classes = catalog.classes.sortedByDescending { it.n }
+                .filter { selectedClass == null || it.n == selectedClass }
             LazyColumn(
                 modifier = Modifier.fillMaxSize(),
                 contentPadding = PaddingValues(top = 4.dp, bottom = 28.dp),
             ) {
+                item(key = "downloaded") {
+                    DownloadedShelf(
+                        controller = controller,
+                        items = downloadedBooks(controller, catalog, selectedClass),
+                        onOpenBook = onOpenBook,
+                    )
+                }
                 classes.forEach { cl ->
                     item(key = "cl-${cl.n}") { ClassShelf(controller, cl, onOpenBook) }
                 }
@@ -201,7 +201,7 @@ private fun ClassChip(label: String, selected: Boolean, onClick: () -> Unit) {
     )
 }
 
-/** One class: a header, a horizontal row of covers, and the wooden plank they stand on. */
+/** One class: a header and a horizontal row of covers, closed by a plain rule. */
 @Composable
 private fun ClassShelf(controller: AppController, cl: ClassInfo, onOpenBook: (BookInfo) -> Unit) {
     Column(modifier = Modifier.fillMaxWidth()) {
@@ -243,21 +243,103 @@ private fun ClassShelf(controller: AppController, cl: ClassInfo, onOpenBook: (Bo
                 )
             }
         }
-        // the wooden plank
+        // a plain neutral rule under each shelf
         Box(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(horizontal = 12.dp)
-                .height(10.dp)
-                .clip(RoundedCornerShape(4.dp))
-                .background(Brush.verticalGradient(listOf(Color(0xFFDDBF91), Color(0xFFB98F58), Color(0xFF9A7040)))),
+                .padding(horizontal = 18.dp, vertical = 8.dp)
+                .height(1.dp)
+                .background(Color(0x1F000000)),
         )
+    }
+}
+
+/** Books with at least one chapter on the phone, newest class first. */
+private fun downloadedBooks(
+    controller: AppController,
+    catalog: com.zahidiubat.offlinepora.core.Catalog,
+    onlyClass: Int?,
+): List<Pair<ClassInfo, BookInfo>> {
+    val out = ArrayList<Pair<ClassInfo, BookInfo>>()
+    for (cl in catalog.classes.sortedByDescending { it.n }) {
+        if (onlyClass != null && cl.n != onlyClass) continue
+        for (book in cl.books) {
+            if (book.chapters.any { it.key.isNotEmpty() && controller.installed.containsKey(it.key) }) {
+                out.add(cl to book)
+            }
+        }
+    }
+    return out
+}
+
+/**
+ * The first shelf: every book that has something downloaded. Each cover carries its class
+ * name underneath, so a book from class 9–10 is never mistaken for one from class 1.
+ */
+@Composable
+private fun DownloadedShelf(
+    controller: AppController,
+    items: List<Pair<ClassInfo, BookInfo>>,
+    onOpenBook: (BookInfo) -> Unit,
+) {
+    Column(modifier = Modifier.fillMaxWidth()) {
+        Text(
+            text = tr("নামানো বই", "Downloaded books"),
+            style = MaterialTheme.typography.titleLarge,
+            color = PoraColors.Ink,
+            modifier = Modifier.padding(start = 18.dp, end = 18.dp, top = 18.dp, bottom = 2.dp),
+        )
+        if (items.isEmpty()) {
+            Text(
+                tr("অধ্যায় নামালে বইটি এখানে দেখা যাবে", "Books you download will appear here"),
+                style = MaterialTheme.typography.bodySmall,
+                color = PoraColors.Ink3,
+                modifier = Modifier.padding(horizontal = 18.dp, vertical = 8.dp),
+            )
+        } else {
+            LazyRow(
+                contentPadding = PaddingValues(start = 18.dp, end = 18.dp, top = 6.dp, bottom = 4.dp),
+                horizontalArrangement = Arrangement.spacedBy(14.dp),
+            ) {
+                itemsIndexed(items, key = { _, p -> "d-${p.second.index}" }) { idx, (cl, book) ->
+                    val (alpha, offset) = appear(idx)
+                    Column(
+                        modifier = Modifier
+                            .width(104.dp)
+                            .graphicsLayer {
+                                this.alpha = alpha
+                                translationY = offset
+                            }
+                            .clip(RoundedCornerShape(16.dp))
+                            .clickable { onOpenBook(book) },
+                        horizontalAlignment = Alignment.CenterHorizontally,
+                    ) {
+                        BookCover(controller, book, width = 104.dp)
+                        Spacer(Modifier.height(6.dp))
+                        Text(
+                            text = classLabel(controller, cl),
+                            style = MaterialTheme.typography.labelSmall,
+                            color = PoraColors.AccentDeep,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
+                        )
+                        Text(
+                            text = bookTitle(controller, book),
+                            style = MaterialTheme.typography.labelMedium,
+                            color = PoraColors.Ink,
+                            maxLines = 2,
+                            overflow = TextOverflow.Ellipsis,
+                        )
+                    }
+                }
+            }
+        }
         Box(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(horizontal = 24.dp)
-                .height(4.dp)
-                .background(Color(0x18000000)),
+                .padding(horizontal = 18.dp, vertical = 8.dp)
+                .height(1.dp)
+                .background(Color(0x1F000000)),
         )
     }
 }

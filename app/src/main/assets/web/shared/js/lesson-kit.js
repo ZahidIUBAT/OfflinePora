@@ -606,38 +606,3 @@ if (typeof document !== 'undefined') {
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go, { once: true }); else go();
 }
 
-/* ---------- 5E switch (user 2026-12-14): সাধারণ | ৫ই পদ্ধতি ----------
-   A chapter can also have a 5E version (Engage → Explore → Explain → Elaborate → Evaluate, docs/26-5e.md). It lives on
-   the DO Spaces CDN at /5e/<same path as book/…/<slug>/>. No DB and no list in the repo: the page asks the bucket for
-   the chapter's marker file 5e.json; only when it exists is the switch shown (answer cached per tab session).
-   Locally (dev server) the same path is read from the repo's 5e/ folder. */
-const FIVE_E_HOSTS = new Set(['porashona.bd', 'www.porashona.bd', 'cdn.porashona.bd']);
-async function fiveEInit() {
-  const ch = chapterOf();
-  if (!ch || document.getElementById('pb-5e')) return;
-  const base = FIVE_E_HOSTS.has(location.hostname) ? 'https://cdn.porashona.bd' : '';
-  const url = `${base}/5e/${ch.id}/`;
-  const key = `pb-5e:${ch.id}`;
-  let has = null;
-  try { has = sessionStorage.getItem(key); } catch { /* private mode */ }
-  if (has === null) {
-    has = await fetch(`${url}5e.json`, { cache: 'no-cache' }).then((r) => (r.ok ? '1' : '0')).catch(() => '0');
-    try { sessionStorage.setItem(key, has); } catch { /* ignore */ }
-  }
-  if (has !== '1') return;
-  if (!document.getElementById('pb-5e-css')) document.head.insertAdjacentHTML('beforeend', `<style id="pb-5e-css">
-#pb-5e{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.4rem 1rem;padding:.45rem 1rem;background:#eef2fc;border-bottom:1px solid #c9d4f2;font-size:1rem;line-height:1.5;color:#23203a}
-#pb-5e .m{display:inline-flex;border:2px solid #2c4fa3;border-radius:999px;overflow:hidden}
-#pb-5e .m a,#pb-5e .m span{padding:.15rem .9rem;text-decoration:none;color:#2c4fa3;font-weight:600}
-#pb-5e .m [aria-current]{background:#2c4fa3;color:#fff}
-#pb-5e .m a:focus-visible{outline:3px solid #f2b705;outline-offset:-3px}</style>`);
-  const bar = document.createElement('div');
-  bar.id = 'pb-5e';
-  bar.innerHTML = `<span>এই অধ্যায়টি নতুন <b>৫ই পদ্ধতিতেও</b> পড়া যায়: আগ্রহ জাগাও, খুঁজে দেখো, বুঝে নাও, আরও জানো, যাচাই করো।</span><nav class="m" aria-label="পড়ার ধরন"><span aria-current="page">সাধারণ</span><a href="${url}index">৫ই পদ্ধতি</a></nav>`;
-  const top = document.querySelector('header.topbar');
-  if (top) top.after(bar); else document.body.prepend(bar);
-}
-if (typeof document !== 'undefined') {
-  const go5 = () => fiveEInit().catch(() => {});
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go5, { once: true }); else go5();
-}

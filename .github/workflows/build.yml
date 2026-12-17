@@ -124,7 +124,7 @@ jobs:
           echo "target line: $TARGET_LINE"
           echo "$MIN_LINE" | grep -q "'36'" || { echo "::error::minSdk is not 36 ($MIN_LINE)"; exit 1; }
           echo "$TARGET_LINE" | grep -q "'36'" || { echo "::error::targetSdk is not 36 ($TARGET_LINE)"; exit 1; }
-          grep -q "package: name='com.zahidiubat.offlinepora'" badging.txt || { echo "::error::unexpected package name"; exit 1; }
+          grep -q "package: name='com.zahid.porashona'" badging.txt || { echo "::error::unexpected package name"; exit 1; }
 
       - name: Upload release APK
         if: startsWith(github.ref, 'refs/tags/v') || inputs.release == true

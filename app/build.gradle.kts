@@ -30,7 +30,7 @@ val ksKeyPassword = System.getenv("OFFLINEPORA_KEY_PASSWORD")?.takeIf { it.isNot
 
 // Version metadata comes from CI (tag name / run number) so the installed APK
 // always matches the release it was downloaded from.
-val vName = (project.findProperty("offlineporaVersionName") as String?)?.takeIf { it.isNotBlank() } ?: "0.1.0"
+val vName = (project.findProperty("offlineporaVersionName") as String?)?.takeIf { it.isNotBlank() } ?: "0.3.0"
 val vCode = (project.findProperty("offlineporaVersionCode") as String?)?.toIntOrNull() ?: 1
 
 extensions.configure<ApplicationExtension> {
@@ -38,7 +38,7 @@ extensions.configure<ApplicationExtension> {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.zahidiubat.offlinepora"
+        applicationId = "com.zahid.porashona"
         // Android 16 (API 36) is the floor, as chosen for this app.
         minSdk = 36
         targetSdk = 36
@@ -131,7 +131,7 @@ dependencies {
 // OfflinePora-<version>-release.apk (the debug build keeps the default name).
 androidComponents {
     onVariants(selector().withBuildType("release")) { variant ->
-        val name = (project.findProperty("offlineporaVersionName") as String?)?.takeIf { it.isNotBlank() } ?: "0.1.0"
+        val name = (project.findProperty("offlineporaVersionName") as String?)?.takeIf { it.isNotBlank() } ?: "0.3.0"
         variant.outputs.forEach { output ->
             val o = output as? com.android.build.api.variant.impl.VariantOutputImpl ?: return@forEach
             o.outputFileName.set("OfflinePora-$name-release.apk")
